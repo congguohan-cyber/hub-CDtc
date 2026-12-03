@@ -1,0 +1,88 @@
+{
+  "method": "biencoder_triplet",
+  "argv": [
+    "biencoder/train.py",
+    "--loss",
+    "triplet",
+    "--epochs",
+    "3",
+    "--num_hidden_layers",
+    "4",
+    "--batch_size",
+    "32",
+    "--seed",
+    "42",
+    "--log_every",
+    "50"
+  ],
+  "args": {
+    "bert_path": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\pretrain_models\\bert-base-chinese",
+    "data_dir": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\week08\\data\\lcqmc",
+    "loss": "triplet",
+    "pool": "mean",
+    "num_hidden_layers": 4,
+    "epochs": 3,
+    "batch_size": 32,
+    "max_length": 64,
+    "lr": 2e-05,
+    "head_lr_mult": 5.0,
+    "warmup_ratio": 0.1,
+    "grad_accum": 1,
+    "margin": 0.3,
+    "balance_train": 0,
+    "tag": "",
+    "seed": 42,
+    "log_every": 50
+  },
+  "env": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-04 02:56:17",
+    "torch": "2.13.0+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "transformers": "5.23.0"
+  },
+  "params": 45564672,
+  "log_every": 50,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.011701,
+      "epoch_time_s": 116.4,
+      "val_acc": 0.692456,
+      "val_f1_weighted": 0.692456,
+      "val_f1_pos": 0.692281,
+      "threshold": 0.9,
+      "lr": 1.4810810810810811e-05
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.005351,
+      "epoch_time_s": 116.4,
+      "val_acc": 0.703704,
+      "val_f1_weighted": 0.703221,
+      "val_f1_pos": 0.691288,
+      "threshold": 0.9,
+      "lr": 7.4054054054054055e-06
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.004344,
+      "epoch_time_s": 127.7,
+      "val_acc": 0.710748,
+      "val_f1_weighted": 0.710709,
+      "val_f1_pos": 0.707424,
+      "threshold": 0.89,
+      "lr": 0.0
+    }
+  ],
+  "total_elapsed_s": 361.4,
+  "finished": true,
+  "train_elapsed_s": 360.5,
+  "best_epoch": 3,
+  "best_val_f1": 0.7107,
+  "threshold": 0.89,
+  "ckpt": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\week08\\outputs\\lcqmc\\checkpoints\\biencoder_triplet_best.pt",
+  "peak_gpu_mb": 1815.4
+}

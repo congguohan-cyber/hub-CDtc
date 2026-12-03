@@ -1,0 +1,14 @@
+﻿[2026-12-04 02:43:18] ================ 全量重跑开始（共 6 步）================
+[2026-12-04 02:43:18] ▶ 开始 1_biencoder_cosine : python biencoder/train.py --loss cosine --epochs 3 --num_hidden_layers 4 --batch_size 32 --seed 42 --log_every 50
+[2026-12-04 02:50:10] ■ 结束 1_biencoder_cosine : exit=0  用时 412s
+[2026-12-04 02:50:10] ▶ 开始 2_biencoder_triplet : python biencoder/train.py --loss triplet --epochs 3 --num_hidden_layers 4 --batch_size 32 --seed 42 --log_every 50
+[2026-12-04 02:56:18] ■ 结束 2_biencoder_triplet : exit=0  用时 367s
+[2026-12-04 02:56:18] ▶ 开始 3_crossencoder : python crossencoder/train.py --epochs 3 --num_hidden_layers 4 --batch_size 32 --seed 42 --log_every 50
+[2026-12-04 03:03:31] ■ 结束 3_crossencoder : exit=0  用时 433s
+[2026-12-04 03:03:31] ▶ 开始 4_eval_biencoder_cosine : python biencoder/evaluate.py --ckpt outputs/lcqmc/checkpoints/biencoder_cosine_best.pt
+[2026-12-04 03:04:03] ■ 结束 4_eval_biencoder_cosine : exit=0  用时 32s
+[2026-12-04 03:04:03] ▶ 开始 5_eval_biencoder_triplet : python biencoder/evaluate.py --ckpt outputs/lcqmc/checkpoints/biencoder_triplet_best.pt
+[2026-12-04 03:04:35] ■ 结束 5_eval_biencoder_triplet : exit=0  用时 32s
+[2026-12-04 03:04:35] ▶ 开始 6_eval_crossencoder : python crossencoder/evaluate.py --ckpt outputs/lcqmc/checkpoints/crossencoder_best.pt
+[2026-12-04 03:04:54] ■ 结束 6_eval_crossencoder : exit=0  用时 19s
+[2026-12-04 03:04:54] ================ 全部步骤成功 ================

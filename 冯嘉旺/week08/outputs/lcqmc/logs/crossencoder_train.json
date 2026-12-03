@@ -1,0 +1,84 @@
+{
+  "method": "crossencoder",
+  "argv": [
+    "crossencoder/train.py",
+    "--epochs",
+    "3",
+    "--num_hidden_layers",
+    "4",
+    "--batch_size",
+    "32",
+    "--seed",
+    "42",
+    "--log_every",
+    "50"
+  ],
+  "args": {
+    "bert_path": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\pretrain_models\\bert-base-chinese",
+    "data_dir": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\week08\\data\\lcqmc",
+    "num_hidden_layers": 4,
+    "epochs": 3,
+    "batch_size": 32,
+    "max_length": 128,
+    "lr": 2e-05,
+    "head_lr_mult": 5.0,
+    "warmup_ratio": 0.1,
+    "grad_accum": 1,
+    "balance_train": 0,
+    "tag": "",
+    "select_metric": "weighted_f1",
+    "seed": 42,
+    "log_every": 50
+  },
+  "env": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-04 03:03:30",
+    "torch": "2.13.0+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "transformers": "5.23.0"
+  },
+  "params": 45566210,
+  "log_every": 50,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.377986,
+      "epoch_time_s": 142.6,
+      "val_acc": 0.789252,
+      "val_f1_weighted": 0.788581,
+      "val_f1_pos": 0.800516,
+      "train_acc": 0.805833,
+      "lr": 1.481247532570075e-05
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.230278,
+      "epoch_time_s": 140.5,
+      "val_acc": 0.802886,
+      "val_f1_weighted": 0.802322,
+      "val_f1_pos": 0.812898,
+      "train_acc": 0.905533,
+      "lr": 7.406237662850375e-06
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.196109,
+      "epoch_time_s": 140.7,
+      "val_acc": 0.812088,
+      "val_f1_weighted": 0.811615,
+      "val_f1_pos": 0.821073,
+      "train_acc": 0.920633,
+      "lr": 0.0
+    }
+  ],
+  "total_elapsed_s": 425.0,
+  "finished": true,
+  "train_elapsed_s": 423.8,
+  "best_epoch": 3,
+  "best_select_metric": "weighted_f1",
+  "best_value": 0.8116,
+  "ckpt": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\week08\\outputs\\lcqmc\\checkpoints\\crossencoder_best.pt",
+  "peak_gpu_mb": 1447.6
+}

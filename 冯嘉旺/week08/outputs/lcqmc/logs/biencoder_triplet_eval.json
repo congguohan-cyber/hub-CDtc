@@ -1,0 +1,40 @@
+{
+  "method": "biencoder_triplet",
+  "argv": [
+    "biencoder/evaluate.py",
+    "--ckpt",
+    "outputs/lcqmc/checkpoints/biencoder_triplet_best.pt"
+  ],
+  "args": {
+    "ckpt": "outputs/lcqmc/checkpoints/biencoder_triplet_best.pt",
+    "data_dir": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\week08\\data\\lcqmc",
+    "bert_path": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\pretrain_models\\bert-base-chinese",
+    "batch_size": 64,
+    "max_length": 64,
+    "split": "validation",
+    "search_threshold": false,
+    "tag": ""
+  },
+  "env": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-04 03:04:34",
+    "torch": "2.13.0+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "transformers": "5.23.0"
+  },
+  "runtime_s": 23.67,
+  "metrics": {
+    "accuracy": 0.710748,
+    "f1_weighted": 0.710709,
+    "f1_pos": 0.707424,
+    "auc": 0.790637,
+    "threshold": 0.89,
+    "n_samples": 8802
+  },
+  "split": "validation",
+  "ckpt": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\week08\\outputs\\lcqmc\\checkpoints\\biencoder_triplet_best.pt",
+  "loss": "triplet",
+  "threshold_source": "checkpoint"
+}
