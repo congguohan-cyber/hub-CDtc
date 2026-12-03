@@ -1,0 +1,109 @@
+  epoch 1 step 50/857 loss=1155.9686
+  epoch 1 step 100/857 loss=1005.1130
+  epoch 1 step 150/857 loss=779.5260
+  epoch 1 step 200/857 loss=633.2669
+  epoch 1 step 250/857 loss=540.7895
+  epoch 1 step 300/857 loss=475.7047
+  epoch 1 step 350/857 loss=427.8293
+  epoch 1 step 400/857 loss=390.2714
+  epoch 1 step 450/857 loss=360.2931
+  epoch 1 step 500/857 loss=335.0665
+  epoch 1 step 550/857 loss=313.6846
+  epoch 1 step 600/857 loss=294.8057
+  epoch 1 step 650/857 loss=278.7583
+  epoch 1 step 700/857 loss=264.6831
+  epoch 1 step 750/857 loss=252.0301
+  epoch 1 step 800/857 loss=241.1577
+  epoch 1 step 850/857 loss=230.9812
+epoch 1/5 | train_loss=229.8346 | inner_loss=63.2291 inner_spanF1=0.4087 | dev_spanF1(监控)=0.3431 | 469s
+  ★ 内层验证最优 → 保存 cmp_bert_crf_512_e5.pt
+  epoch 2 step 50/857 loss=61.7773
+  epoch 2 step 100/857 loss=59.5338
+  epoch 2 step 150/857 loss=61.8709
+  epoch 2 step 200/857 loss=61.6711
+  epoch 2 step 250/857 loss=60.8143
+  epoch 2 step 300/857 loss=60.7246
+  epoch 2 step 350/857 loss=59.6332
+  epoch 2 step 400/857 loss=58.8511
+  epoch 2 step 450/857 loss=57.9915
+  epoch 2 step 500/857 loss=57.2999
+  epoch 2 step 550/857 loss=56.9594
+  epoch 2 step 600/857 loss=56.6805
+  epoch 2 step 650/857 loss=56.1828
+  epoch 2 step 700/857 loss=56.0111
+  epoch 2 step 750/857 loss=55.7515
+  epoch 2 step 800/857 loss=55.7089
+  epoch 2 step 850/857 loss=55.5305
+epoch 2/5 | train_loss=55.4238 | inner_loss=47.4829 inner_spanF1=0.5536 | dev_spanF1(监控)=0.5027 | 488s
+  ★ 内层验证最优 → 保存 cmp_bert_crf_512_e5.pt
+  epoch 3 step 50/857 loss=44.8778
+  epoch 3 step 100/857 loss=45.0677
+  epoch 3 step 150/857 loss=43.0746
+  epoch 3 step 200/857 loss=43.2397
+  epoch 3 step 250/857 loss=42.4454
+  epoch 3 step 300/857 loss=41.6521
+  epoch 3 step 350/857 loss=41.5336
+  epoch 3 step 400/857 loss=40.4785
+  epoch 3 step 450/857 loss=40.3506
+  epoch 3 step 500/857 loss=40.1272
+  epoch 3 step 550/857 loss=40.1267
+  epoch 3 step 600/857 loss=40.4003
+  epoch 3 step 650/857 loss=40.2734
+  epoch 3 step 700/857 loss=40.3989
+  epoch 3 step 750/857 loss=40.2861
+  epoch 3 step 800/857 loss=40.4400
+  epoch 3 step 850/857 loss=40.1530
+epoch 3/5 | train_loss=40.0912 | inner_loss=44.6132 inner_spanF1=0.5841 | dev_spanF1(监控)=0.5497 | 568s
+  ★ 内层验证最优 → 保存 cmp_bert_crf_512_e5.pt
+  epoch 4 step 50/857 loss=30.0988
+  epoch 4 step 100/857 loss=33.7565
+  epoch 4 step 150/857 loss=34.6899
+  epoch 4 step 200/857 loss=33.2536
+  epoch 4 step 250/857 loss=32.6431
+  epoch 4 step 300/857 loss=32.5263
+  epoch 4 step 350/857 loss=31.8066
+  epoch 4 step 400/857 loss=32.1093
+  epoch 4 step 450/857 loss=32.3589
+  epoch 4 step 500/857 loss=32.3214
+  epoch 4 step 550/857 loss=32.1355
+  epoch 4 step 600/857 loss=32.2372
+  epoch 4 step 650/857 loss=32.1747
+  epoch 4 step 700/857 loss=32.1946
+  epoch 4 step 750/857 loss=32.0354
+  epoch 4 step 800/857 loss=32.1134
+  epoch 4 step 850/857 loss=32.0025
+epoch 4/5 | train_loss=31.9468 | inner_loss=44.1923 inner_spanF1=0.6014 | dev_spanF1(监控)=0.5647 | 555s
+  ★ 内层验证最优 → 保存 cmp_bert_crf_512_e5.pt
+  epoch 5 step 50/857 loss=28.4427
+  epoch 5 step 100/857 loss=27.4714
+  epoch 5 step 150/857 loss=27.2210
+  epoch 5 step 200/857 loss=27.2146
+  epoch 5 step 250/857 loss=27.6261
+  epoch 5 step 300/857 loss=27.5207
+  epoch 5 step 350/857 loss=27.6803
+  epoch 5 step 400/857 loss=27.4679
+  epoch 5 step 450/857 loss=27.0817
+  epoch 5 step 500/857 loss=27.1290
+  epoch 5 step 550/857 loss=26.6278
+  epoch 5 step 600/857 loss=26.6627
+  epoch 5 step 650/857 loss=26.4967
+  epoch 5 step 700/857 loss=26.8168
+  epoch 5 step 750/857 loss=26.8994
+  epoch 5 step 800/857 loss=27.1114
+  epoch 5 step 850/857 loss=27.1177
+epoch 5/5 | train_loss=27.0697 | inner_loss=45.4650 inner_spanF1=0.6043 | dev_spanF1(监控)=0.5733 | 536s
+  ★ 内层验证最优 → 保存 cmp_bert_crf_512_e5.pt
+加载最优 checkpoint（epoch 5，内层验证 spanF1=0.6043）
+dev 解码：766 句，其中没抽到触发词 54 句
+样本数 766（缺预测 0 条）
+  trigger      P=0.7612 R=0.7076 F1=0.7334 (tp=542 fp=170 fn=224)
+  argument     P=0.4662 R=0.5413 F1=0.5010 (tp=1290 fp=1477 fn=1093)
+  event_exact  P=0.1362 R=0.1266 F1=0.1313 (tp=97 fp=615 fn=669)
+  type_macro_f1 = 0.5397
+  指标已写入 → C:\Users\fengj\Desktop\ai\hub-CDtc\冯嘉旺\week07\outputs\metrics\disc\cmp_bert_crf_512_e5.json
+
+【非法 BIO 统计（dev，模型原始输出）】
+  序列数 766：含非法序列 314 条（41.0%），其中非法开头 0 处、非法转移 500 处
+  训练集对照：含非法序列 1164 条（34.0%）
+
+训练耗时 2619s | 推理延迟 28.04 ms/句 | 峰值显存 1642 MiB

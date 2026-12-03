@@ -1,0 +1,201 @@
+{
+  "num_samples": 693,
+  "missing_predictions": 0,
+  "trigger": {
+    "precision": 0.8323,
+    "recall": 0.7807,
+    "f1": 0.8057,
+    "tp": 541,
+    "fp": 109,
+    "fn": 152
+  },
+  "argument": {
+    "precision": 0.5077,
+    "recall": 0.5469,
+    "f1": 0.5266,
+    "tp": 1218,
+    "fp": 1181,
+    "fn": 1009
+  },
+  "event_exact": {
+    "precision": 0.1862,
+    "recall": 0.1746,
+    "f1": 0.1802,
+    "tp": 121,
+    "fp": 529,
+    "fn": 572
+  },
+  "per_type": {
+    "Accident": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "Conflict": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    "Deploy": {
+      "precision": 0.916,
+      "recall": 0.8934,
+      "f1": 0.9046,
+      "tp": 327,
+      "fp": 30,
+      "fn": 39
+    },
+    "Exhibit": {
+      "precision": 0.3,
+      "recall": 0.5,
+      "f1": 0.375,
+      "tp": 3,
+      "fp": 7,
+      "fn": 3
+    },
+    "Experiment": {
+      "precision": 0.9447,
+      "recall": 0.8744,
+      "f1": 0.9082,
+      "tp": 188,
+      "fp": 11,
+      "fn": 27
+    },
+    "Manoeuvre": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 6
+    },
+    "Support": {
+      "precision": 0.8333,
+      "recall": 0.7368,
+      "f1": 0.7821,
+      "tp": 70,
+      "fp": 14,
+      "fn": 25
+    }
+  },
+  "per_role": {
+    "Area": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "Content": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 3,
+      "fn": 6
+    },
+    "Date": {
+      "precision": 0.5455,
+      "recall": 0.6818,
+      "f1": 0.6061,
+      "tp": 180,
+      "fp": 150,
+      "fn": 84
+    },
+    "Equipment": {
+      "precision": 0.4819,
+      "recall": 0.4854,
+      "f1": 0.4836,
+      "tp": 133,
+      "fp": 143,
+      "fn": 141
+    },
+    "Location": {
+      "precision": 0.5026,
+      "recall": 0.629,
+      "f1": 0.5587,
+      "tp": 195,
+      "fp": 193,
+      "fn": 115
+    },
+    "Materials": {
+      "precision": 0.4667,
+      "recall": 0.4851,
+      "f1": 0.4757,
+      "tp": 49,
+      "fp": 56,
+      "fn": 52
+    },
+    "Militaryforce": {
+      "precision": 0.3824,
+      "recall": 0.4556,
+      "f1": 0.4158,
+      "tp": 195,
+      "fp": 315,
+      "fn": 233
+    },
+    "Object": {
+      "precision": 0.5273,
+      "recall": 0.5524,
+      "f1": 0.5395,
+      "tp": 58,
+      "fp": 52,
+      "fn": 47
+    },
+    "Result": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 4,
+      "fn": 2
+    },
+    "Subject": {
+      "precision": 0.6062,
+      "recall": 0.5551,
+      "f1": 0.5795,
+      "tp": 408,
+      "fp": 265,
+      "fn": 327
+    }
+  },
+  "type_macro_f1": 0.4243,
+  "method": "cmp_bert_crf_512_e5_test",
+  "gold": "data\\cmnee\\processed\\test_extract.jsonl",
+  "pred": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\week07\\outputs\\disc\\pred_cmp_bert_crf_512_e5_test.jsonl",
+  "meta": {
+    "decoder": "crf",
+    "bert_layers": 0,
+    "max_len": 512,
+    "epochs": 5,
+    "batch_size": 4,
+    "lr": 2e-05,
+    "head_lr_mult": 5.0,
+    "grad_accum": 2,
+    "hard_constraint": false,
+    "seed": 42,
+    "display_name": "BERT-12L+CRF",
+    "train_s": 0,
+    "params_m": 102.3,
+    "ms_per_sentence": 21.34,
+    "best_epoch": 5,
+    "inner_val_span_f1": 0.6043,
+    "illegal_dev": {
+      "illegal_start": 0,
+      "illegal_transition": 406,
+      "total_seqs": 693,
+      "illegal_seqs": 285,
+      "total_illegal": 406,
+      "illegal_seq_rate": 0.4113,
+      "illegal_per_seq": 0.586
+    },
+    "n_truncated": 0,
+    "note": "由 eval_bio_ckpt.py 从 checkpoint 复评（训练已在 train_bio.py 完成）"
+  }
+}

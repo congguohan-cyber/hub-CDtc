@@ -1,0 +1,9 @@
+加载 cmp_bert_crf_512_e5.pt（epoch 5，内层验证 spanF1=0.6043，解码器=crf）
+样本数 693（缺预测 0 条）
+  trigger      P=0.8323 R=0.7807 F1=0.8057 (tp=541 fp=109 fn=152)
+  argument     P=0.5077 R=0.5469 F1=0.5266 (tp=1218 fp=1181 fn=1009)
+  event_exact  P=0.1862 R=0.1746 F1=0.1802 (tp=121 fp=529 fn=572)
+  type_macro_f1 = 0.4243
+  指标已写入 → C:\Users\fengj\Desktop\ai\hub-CDtc\冯嘉旺\week07\outputs\metrics\disc\cmp_bert_crf_512_e5_test.json
+
+非法统计（dev）：含非法序列 285 条（41.1%），非法转移 406 处 / 非法开头 0 处

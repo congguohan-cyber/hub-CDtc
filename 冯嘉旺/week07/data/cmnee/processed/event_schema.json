@@ -1,0 +1,51 @@
+{
+  "Accident": [
+    "Date",
+    "Location",
+    "Result",
+    "Subject"
+  ],
+  "Conflict": [
+    "Date",
+    "Location",
+    "Object",
+    "Subject"
+  ],
+  "Deploy": [
+    "Date",
+    "Location",
+    "Militaryforce",
+    "Subject"
+  ],
+  "Exhibit": [
+    "Date",
+    "Equipment",
+    "Location",
+    "Subject"
+  ],
+  "Experiment": [
+    "Date",
+    "Equipment",
+    "Location",
+    "Subject"
+  ],
+  "Injure": [
+    "Date",
+    "Location",
+    "Quantity",
+    "Subject"
+  ],
+  "Manoeuvre": [
+    "Area",
+    "Content",
+    "Date",
+    "Subject"
+  ],
+  "Support": [
+    "Date",
+    "Materials",
+    "Object",
+    "Subject"
+  ],
+  "__enums__": {}
+}

@@ -1,0 +1,2 @@
+Epoch 1/1 | train_loss=0.1281 val_loss=0.1013 | 1046s（4.34s/step）
+  ✓ LoRA adapter已保存 → C:\Users\fengj\Desktop\ai\hub-CDtc\冯嘉旺\week07\outputs\llm\ckpt\sft_adapter

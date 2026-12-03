@@ -1,0 +1,212 @@
+{
+  "num_samples": 766,
+  "missing_predictions": 0,
+  "trigger": {
+    "precision": 0.7612,
+    "recall": 0.7076,
+    "f1": 0.7334,
+    "tp": 542,
+    "fp": 170,
+    "fn": 224
+  },
+  "argument": {
+    "precision": 0.4662,
+    "recall": 0.5413,
+    "f1": 0.501,
+    "tp": 1290,
+    "fp": 1477,
+    "fn": 1093
+  },
+  "event_exact": {
+    "precision": 0.1362,
+    "recall": 0.1266,
+    "f1": 0.1313,
+    "tp": 97,
+    "fp": 615,
+    "fn": 669
+  },
+  "per_type": {
+    "Accident": {
+      "precision": 0.9167,
+      "recall": 0.44,
+      "f1": 0.5946,
+      "tp": 11,
+      "fp": 1,
+      "fn": 14
+    },
+    "Conflict": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 6
+    },
+    "Deploy": {
+      "precision": 0.7273,
+      "recall": 0.9362,
+      "f1": 0.8186,
+      "tp": 88,
+      "fp": 33,
+      "fn": 6
+    },
+    "Exhibit": {
+      "precision": 0.9111,
+      "recall": 0.8483,
+      "f1": 0.8786,
+      "tp": 123,
+      "fp": 12,
+      "fn": 22
+    },
+    "Experiment": {
+      "precision": 0.9736,
+      "recall": 0.9101,
+      "f1": 0.9408,
+      "tp": 405,
+      "fp": 11,
+      "fn": 40
+    },
+    "Manoeuvre": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 24
+    },
+    "Support": {
+      "precision": 0.5357,
+      "recall": 0.5556,
+      "f1": 0.5455,
+      "tp": 15,
+      "fp": 13,
+      "fn": 12
+    }
+  },
+  "per_role": {
+    "Area": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 15
+    },
+    "Content": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 4,
+      "fn": 29
+    },
+    "Date": {
+      "precision": 0.5916,
+      "recall": 0.705,
+      "f1": 0.6433,
+      "tp": 239,
+      "fp": 165,
+      "fn": 100
+    },
+    "Equipment": {
+      "precision": 0.3862,
+      "recall": 0.4675,
+      "f1": 0.423,
+      "tp": 324,
+      "fp": 515,
+      "fn": 369
+    },
+    "Location": {
+      "precision": 0.4511,
+      "recall": 0.6176,
+      "f1": 0.5214,
+      "tp": 189,
+      "fp": 230,
+      "fn": 117
+    },
+    "Materials": {
+      "precision": 0.2609,
+      "recall": 0.3077,
+      "f1": 0.2824,
+      "tp": 12,
+      "fp": 34,
+      "fn": 27
+    },
+    "Militaryforce": {
+      "precision": 0.2541,
+      "recall": 0.4423,
+      "f1": 0.3228,
+      "tp": 46,
+      "fp": 135,
+      "fn": 58
+    },
+    "Object": {
+      "precision": 0.3023,
+      "recall": 0.3611,
+      "f1": 0.3291,
+      "tp": 13,
+      "fp": 30,
+      "fn": 23
+    },
+    "Result": {
+      "precision": 0.3333,
+      "recall": 0.2222,
+      "f1": 0.2667,
+      "tp": 2,
+      "fp": 4,
+      "fn": 7
+    },
+    "Subject": {
+      "precision": 0.5636,
+      "recall": 0.572,
+      "f1": 0.5678,
+      "tp": 465,
+      "fp": 360,
+      "fn": 348
+    }
+  },
+  "type_macro_f1": 0.5397,
+  "method": "cmp_bert_crf_512_e5",
+  "gold": "data\\cmnee\\processed\\dev_extract.jsonl",
+  "pred": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\week07\\outputs\\disc\\pred_cmp_bert_crf_512_e5.jsonl",
+  "meta": {
+    "display_name": "BERT-12L+CRF",
+    "train_s": 2618.6,
+    "params_m": 102.3,
+    "ms_per_sentence": 28.04,
+    "peak_gpu_mb": 1642.5,
+    "decoder": "crf",
+    "bert_layers": 12,
+    "max_len": 512,
+    "epochs": 5,
+    "lr": 2e-05,
+    "head_lr_mult": 5.0,
+    "batch_size": 4,
+    "grad_accum": 2,
+    "best_epoch": 5,
+    "inner_val_span_f1": 0.6043,
+    "num_labels": 39,
+    "illegal_dev": {
+      "illegal_start": 0,
+      "illegal_transition": 500,
+      "total_seqs": 766,
+      "illegal_seqs": 314,
+      "total_illegal": 500,
+      "illegal_seq_rate": 0.4099,
+      "illegal_per_seq": 0.653
+    },
+    "illegal_train_pred": {
+      "illegal_start": 0,
+      "illegal_transition": 1782,
+      "total_seqs": 3428,
+      "illegal_seqs": 1164,
+      "total_illegal": 1782,
+      "illegal_seq_rate": 0.3396,
+      "illegal_per_seq": 0.52
+    },
+    "n_truncated": 0,
+    "hard_constraint": false,
+    "seed": 42,
+    "selection_note": "按 train 切出的 10% 内层验证集选 epoch；dev 未参与训练与选点"
+  }
+}

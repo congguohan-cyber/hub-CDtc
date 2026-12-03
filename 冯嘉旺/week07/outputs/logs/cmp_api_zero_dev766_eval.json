@@ -1,0 +1,61 @@
+{
+  "method": "cmp_api_zero_dev766",
+  "argv": [
+    "llm_zero_shot\\llm_extract.py",
+    "--backend",
+    "api",
+    "--mode",
+    "zero",
+    "--n",
+    "766",
+    "--tag",
+    "cmp_api_zero_dev766"
+  ],
+  "args": "Namespace(backend='api', mode='zero', n=766, seed=42, data=None, tag='cmp_api_zero_dev766', out='', model='deepseek-v4-flash', model_path=None, max_tokens=512, max_new_tokens=384, gen_batch=8, dtype='auto', max_length=1280, retries=3, dry_run=False, print_prompt=False, no_eval=False, from_raw='')",
+  "env": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-03 16:13:32",
+    "torch": "2.13.0+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "transformers": "5.23.0"
+  },
+  "runtime_s": 535.94,
+  "metrics": {
+    "trigger": 0.3697,
+    "argument": 0.4159,
+    "event_exact": 0.0679
+  },
+  "type_macro_f1": 0.5365,
+  "report": {
+    "tag": "cmp_api_zero_dev766",
+    "backend": "api",
+    "mode": "zero",
+    "n": 766,
+    "model": "deepseek-v4-flash",
+    "seed": 42,
+    "few_shot_examples": 0,
+    "json_valid_rate": 99.87,
+    "parse_fail": 1,
+    "empty_reply": 0,
+    "repaired": 0,
+    "noise_stripped": 0,
+    "type_invalid": 0,
+    "role_invalid": 8,
+    "trigger_not_in_source": 0,
+    "arg_not_in_source": 11,
+    "latency_mean_s": 0.698,
+    "latency_p50_s": 0.662,
+    "total_s": 534.8,
+    "prompt_tokens": 480427,
+    "completion_tokens": 66218,
+    "total_tokens": 546645,
+    "api_errors": 0,
+    "pred_path": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\week07\\outputs\\llm\\pred_cmp_api_zero_dev766.jsonl",
+    "gold_subset": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\week07\\outputs\\llm\\gold_n766.jsonl",
+    "eval_ids": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\week07\\outputs\\llm\\eval_ids.json",
+    "is_mock": false
+  },
+  "notes": "LLM api/zero 事件抽取"
+}

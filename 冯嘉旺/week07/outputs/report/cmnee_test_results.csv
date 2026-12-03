@@ -1,0 +1,7 @@
+﻿id,display,split,n,trigger,argument,event,type_macro,params_m,train_s,latency_s
+rule,规则,test,693,0.3521,0.1038,0.0014,0.2795,0,0,0.0008
+bilstm,BiLSTM-CRF,test,693,0.4667,0.1275,0.0077,0.3037,1.19,0,0.00544
+bert,BERT+CRF,test,693,0.8057,0.5266,0.1802,0.4243,102.3,0,0.02134
+lora,LoRA SFT,test,693,0.6999,0.4427,0.1342,0.4623,598.34,1063.3,0.317
+api_zero,API Zero-shot,test,693,0.5,0.3785,0.0708,0.3749,,,0.657
+api_few,API Few-shot,test,693,0.6141,0.454,0.162,0.3988,,,0.642
