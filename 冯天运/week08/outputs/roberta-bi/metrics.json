@@ -1,0 +1,48 @@
+{
+  "kind": "bi",
+  "base": "chinese-roberta-wwm-ext",
+  "layers": 3,
+  "token_limit": 40,
+  "threshold": 0.8800000000000001,
+  "best_epoch": 2,
+  "training_seconds": 92.39298680000138,
+  "validation": {
+    "epoch": 2,
+    "train_loss": 0.256154484115541,
+    "threshold": 0.8800000000000001,
+    "accuracy": 0.72625,
+    "macro_f1": 0.72622903941083,
+    "weighted_f1": 0.72622903941083,
+    "positive_f1": 0.7238335435056746,
+    "positive_precision": 0.7302798982188295,
+    "positive_recall": 0.7175,
+    "tn": 294,
+    "fp": 106,
+    "fn": 113,
+    "tp": 287
+  },
+  "test": {
+    "accuracy": 0.7855,
+    "macro_f1": 0.7851815854049664,
+    "weighted_f1": 0.7851815854049664,
+    "positive_f1": 0.7934520943668752,
+    "positive_precision": 0.7650882079851439,
+    "positive_recall": 0.824,
+    "tn": 747,
+    "fp": 253,
+    "fn": 176,
+    "tp": 824
+  },
+  "afqmc": {
+    "accuracy": 0.6892956441149212,
+    "macro_f1": 0.4389625526612743,
+    "weighted_f1": 0.581365004962343,
+    "positive_f1": 0.0642009769713887,
+    "positive_precision": 0.4842105263157895,
+    "positive_recall": 0.0343796711509716,
+    "tn": 2929,
+    "fp": 49,
+    "fn": 1292,
+    "tp": 46
+  }
+}

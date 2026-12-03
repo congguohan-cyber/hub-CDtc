@@ -1,0 +1,38 @@
+{
+  "test": {
+    "raw": 12500,
+    "conflict_rows": 0,
+    "overlap_rows": 0,
+    "duplicate_rows": 0,
+    "clean": 12500,
+    "used": 2000,
+    "positive": 1000
+  },
+  "afqmc": {
+    "raw": 4316,
+    "conflict_rows": 0,
+    "overlap_rows": 0,
+    "duplicate_rows": 0,
+    "clean": 4316,
+    "used": 4316,
+    "positive": 1338
+  },
+  "validation": {
+    "raw": 8802,
+    "conflict_rows": 0,
+    "overlap_rows": 7,
+    "duplicate_rows": 2,
+    "clean": 8793,
+    "used": 800,
+    "positive": 400
+  },
+  "train": {
+    "raw": 30000,
+    "conflict_rows": 10,
+    "overlap_rows": 50,
+    "duplicate_rows": 19,
+    "clean": 29921,
+    "used": 2048,
+    "positive": 1195
+  }
+}

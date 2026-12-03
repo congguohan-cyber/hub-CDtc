@@ -1,0 +1,32 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.2896231058984995,
+    "threshold": 0.9299999999999999,
+    "accuracy": 0.705,
+    "macro_f1": 0.7032174498079088,
+    "weighted_f1": 0.7032174498079087,
+    "positive_f1": 0.6802168021680217,
+    "positive_precision": 0.742603550295858,
+    "positive_recall": 0.6275,
+    "tn": 313,
+    "fp": 87,
+    "fn": 149,
+    "tp": 251
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.256154484115541,
+    "threshold": 0.8800000000000001,
+    "accuracy": 0.72625,
+    "macro_f1": 0.72622903941083,
+    "weighted_f1": 0.72622903941083,
+    "positive_f1": 0.7238335435056746,
+    "positive_precision": 0.7302798982188295,
+    "positive_recall": 0.7175,
+    "tn": 294,
+    "fp": 106,
+    "fn": 113,
+    "tp": 287
+  }
+]
