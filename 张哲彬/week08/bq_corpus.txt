@@ -1,0 +1,25 @@
+biencoder
+
+Epoch 1/10 | pos_loss=0.2975 neg_loss=0.3440 | train_loss=0.3208 train_acc=0.6246 | val_acc=0.7159
+Epoch 2/10 | pos_loss=0.1487 neg_loss=0.2441 | train_loss=0.1965 train_acc=0.7512 | val_acc=0.7774
+Epoch 3/10 | pos_loss=0.1123 neg_loss=0.1885 | train_loss=0.1504 train_acc=0.8118 | val_acc=0.8087
+Epoch 4/10 | pos_loss=0.0922 neg_loss=0.1626 | train_loss=0.1274 train_acc=0.8395 | val_acc=0.8282
+Epoch 5/10 | pos_loss=0.0775 neg_loss=0.1413 | train_loss=0.1094 train_acc=0.8638 | val_acc=0.8426
+Epoch 6/10 | pos_loss=0.0675 neg_loss=0.1325 | train_loss=0.1001 train_acc=0.8772 | val_acc=0.8584
+Epoch 7/10 | pos_loss=0.0621 neg_loss=0.1240 | train_loss=0.0931 train_acc=0.8873 | val_acc=0.8645
+Epoch 8/10 | pos_loss=0.0572 neg_loss=0.1195 | train_loss=0.0884 train_acc=0.8947 | val_acc=0.8690
+Epoch 9/10 | pos_loss=0.0550 neg_loss=0.1190 | train_loss=0.0871 train_acc=0.8984 | val_acc=0.8712
+Epoch 10/10 | pos_loss=0.0548 neg_loss=0.1142 | train_loss=0.0846 train_acc=0.9012 | val_acc=0.8724
+
+crossencoder
+
+Epoch 1/10 | pos_loss=0.4747 neg_loss=0.4820 | train_loss=0.4784 train_acc=0.7609 | val_acc=0.8601
+Epoch 2/10 | pos_loss=0.2811 neg_loss=0.2930 | train_loss=0.2871 train_acc=0.8821 | val_acc=0.8997
+Epoch 3/10 | pos_loss=0.1719 neg_loss=0.1828 | train_loss=0.1774 train_acc=0.9318 | val_acc=0.9210
+Epoch 4/10 | pos_loss=0.1076 neg_loss=0.1149 | train_loss=0.1113 train_acc=0.9584 | val_acc=0.9251
+Epoch 5/10 | pos_loss=0.0669 neg_loss=0.0724 | train_loss=0.0697 train_acc=0.9748 | val_acc=0.9335
+Epoch 6/10 | pos_loss=0.0439 neg_loss=0.0486 | train_loss=0.0463 train_acc=0.9839 | val_acc=0.9347
+Epoch 7/10 | pos_loss=0.0293 neg_loss=0.0304 | train_loss=0.0299 train_acc=0.9902 | val_acc=0.9389
+Epoch 8/10 | pos_loss=0.0201 neg_loss=0.0213 | train_loss=0.0207 train_acc=0.9931 | val_acc=0.9412
+Epoch 9/10 | pos_loss=0.0165 neg_loss=0.0152 | train_loss=0.0159 train_acc=0.9950 | val_acc=0.9414
+Epoch 10/10 | pos_loss=0.0149 neg_loss=0.0141 | train_loss=0.0145 train_acc=0.9954 | val_acc=0.9421

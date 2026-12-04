@@ -1,0 +1,26 @@
+biencoder
+
+Epoch 1/10 | pos_loss=0.1551 neg_loss=0.3523 | train_loss=0.2379 train_acc=0.6552 | val_acc=0.6349
+Epoch 2/10 | pos_loss=0.1259 neg_loss=0.2304 | train_loss=0.1697 train_acc=0.7301 | val_acc=0.6621
+Epoch 3/10 | pos_loss=0.1080 neg_loss=0.1957 | train_loss=0.1448 train_acc=0.7683 | val_acc=0.6876
+Epoch 4/10 | pos_loss=0.0966 neg_loss=0.1720 | train_loss=0.1282 train_acc=0.7938 | val_acc=0.6931
+Epoch 5/10 | pos_loss=0.0867 neg_loss=0.1523 | train_loss=0.1143 train_acc=0.8171 | val_acc=0.7122
+Epoch 6/10 | pos_loss=0.0777 neg_loss=0.1381 | train_loss=0.1031 train_acc=0.8393 | val_acc=0.7181
+Epoch 7/10 | pos_loss=0.0703 neg_loss=0.1252 | train_loss=0.0933 train_acc=0.8580 | val_acc=0.7294
+Epoch 8/10 | pos_loss=0.0645 neg_loss=0.1153 | train_loss=0.0858 train_acc=0.8736 | val_acc=0.7339
+Epoch 9/10 | pos_loss=0.0612 neg_loss=0.1093 | train_loss=0.0814 train_acc=0.8845 | val_acc=0.7369
+Epoch 10/10 | pos_loss=0.0596 neg_loss=0.1067 | train_loss=0.0794 train_acc=0.8895 | val_acc=0.7360
+
+
+crossencoder
+
+Epoch 1/10 | pos_loss=0.2209 neg_loss=0.3440 | train_loss=0.2725 train_acc=0.8792 | val_acc=0.8469
+Epoch 2/10 | pos_loss=0.1548 neg_loss=0.2356 | train_loss=0.1887 train_acc=0.9228 | val_acc=0.8689
+Epoch 3/10 | pos_loss=0.1222 neg_loss=0.1884 | train_loss=0.1500 train_acc=0.9405 | val_acc=0.8731
+Epoch 4/10 | pos_loss=0.0935 neg_loss=0.1481 | train_loss=0.1164 train_acc=0.9555 | val_acc=0.8885
+Epoch 5/10 | pos_loss=0.0708 neg_loss=0.1137 | train_loss=0.0888 train_acc=0.9664 | val_acc=0.8851
+Epoch 6/10 | pos_loss=0.0543 neg_loss=0.0878 | train_loss=0.0684 train_acc=0.9739 | val_acc=0.8858
+Epoch 7/10 | pos_loss=0.0415 neg_loss=0.0667 | train_loss=0.0521 train_acc=0.9805 | val_acc=0.8876
+Epoch 8/10 | pos_loss=0.0322 neg_loss=0.0532 | train_loss=0.0410 train_acc=0.9843 | val_acc=0.8863
+Epoch 9/10 | pos_loss=0.0269 neg_loss=0.0432 | train_loss=0.0337 train_acc=0.9872 | val_acc=0.8903
+Epoch 10/10 | pos_loss=0.0240 neg_loss=0.0401 | train_loss=0.0307 train_acc=0.9884 | val_acc=0.8893
