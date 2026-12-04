@@ -1,0 +1,19 @@
+设备: cuda
+Loss 类型: triplet  池化策略: mean  BERT 层数: 4  Epochs: 3
+
+DataLoader 构建中...
+  TripletDataset: 构建 3,000 个三元组
+  triplet train :   3,000 三元组,    94 batch
+  val (pair)    :   1,000 对,        32 batch
+
+构建模型...
+Loading weights:   0%|          | 0/71 [00:00<?, ?it/s]Loading weights: 100%|##########| 71/71 [00:00<00:00, 1019.68it/s]
+模型: BiEncoder (pool=mean, layers=4)
+参数量: 52.8M  (BERT 骨干: 52.8M)
+总训练步数: 282  Warmup 步数: 28
+Epoch 1/3 | train_loss=0.1996 | val_acc=0.7870 val_f1=0.7811 val_f1_pos=0.6134 threshold=0.85 | 27s
+  ✓ 新最优模型已保存 → C:\Users\Qiany\hub-CDtc\张倩瑜\week08\outputs\checkpoints\biencoder_triplet_best.pt  (val_f1=0.7811)
+Epoch 2/3 | train_loss=0.1135 | val_acc=0.8780 val_f1=0.8753 val_f1_pos=0.7821 threshold=0.75 | 27s
+  ✓ 新最优模型已保存 → C:\Users\Qiany\hub-CDtc\张倩瑜\week08\outputs\checkpoints\biencoder_triplet_best.pt  (val_f1=0.8753)
+Epoch 3/3 | train_loss=0.0803 | val_acc=0.8850 val_f1=0.8846 val_f1_pos=0.8061 threshold=0.69 | 27s
+  ✓ 新最优模型已保存 → C:\Users\Qiany\hub-CDtc\张倩瑜\week08\outputs\checkpoints\biencoder_triplet_best.pt  (val_f1=0.8846)

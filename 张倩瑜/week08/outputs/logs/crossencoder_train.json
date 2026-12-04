@@ -1,0 +1,86 @@
+{
+  "method": "crossencoder",
+  "argv": [
+    "crossencoder/train.py",
+    "--epochs",
+    "3",
+    "--num_hidden_layers",
+    "4",
+    "--batch_size",
+    "16",
+    "--max_length",
+    "256",
+    "--seed",
+    "42",
+    "--select_metric",
+    "pos_f1"
+  ],
+  "args": {
+    "bert_path": "C:\\Users\\Qiany\\hub-CDtc\\张倩瑜\\week08\\pretrain_models\\bert-base-uncased",
+    "data_dir": "C:\\Users\\Qiany\\hub-CDtc\\张倩瑜\\week08\\data\\lineage_match",
+    "num_hidden_layers": 4,
+    "epochs": 3,
+    "batch_size": 16,
+    "max_length": 256,
+    "lr": 2e-05,
+    "head_lr_mult": 5.0,
+    "warmup_ratio": 0.1,
+    "grad_accum": 1,
+    "balance_train": 0,
+    "tag": "",
+    "select_metric": "pos_f1",
+    "seed": 42,
+    "log_every": 50
+  },
+  "env": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-04 00:17:01",
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060",
+    "transformers": "5.17.0"
+  },
+  "params": 52780802,
+  "log_every": 50,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.276692,
+      "epoch_time_s": 65.9,
+      "val_acc": 0.947,
+      "val_f1_weighted": 0.946975,
+      "val_f1_pos": 0.911519,
+      "train_acc": 0.8765,
+      "lr": 1.4810426540284362e-05
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.101293,
+      "epoch_time_s": 65.6,
+      "val_acc": 0.983,
+      "val_f1_weighted": 0.983071,
+      "val_f1_pos": 0.972085,
+      "train_acc": 0.958,
+      "lr": 7.405213270142181e-06
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.05549,
+      "epoch_time_s": 65.7,
+      "val_acc": 0.987,
+      "val_f1_weighted": 0.98703,
+      "val_f1_pos": 0.978512,
+      "train_acc": 0.981,
+      "lr": 0.0
+    }
+  ],
+  "total_elapsed_s": 198.2,
+  "finished": true,
+  "train_elapsed_s": 197.2,
+  "best_epoch": 3,
+  "best_select_metric": "pos_f1",
+  "best_value": 0.9785,
+  "ckpt": "C:\\Users\\Qiany\\hub-CDtc\\张倩瑜\\week08\\outputs\\checkpoints\\crossencoder_best.pt",
+  "peak_gpu_mb": 1547.9
+}

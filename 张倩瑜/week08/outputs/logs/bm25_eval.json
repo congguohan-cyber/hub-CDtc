@@ -1,0 +1,38 @@
+{
+  "method": "bm25",
+  "argv": [
+    "baseline/bm25.py",
+    "--split",
+    "validation"
+  ],
+  "args": {
+    "data_dir": "C:\\Users\\Qiany\\hub-CDtc\\张倩瑜\\week08\\data\\lineage_match",
+    "split": "validation",
+    "k1": 1.5,
+    "b": 0.75,
+    "limit": 0
+  },
+  "env": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-04 00:08:57",
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060",
+    "transformers": "5.17.0"
+  },
+  "runtime_s": 1.2,
+  "metrics": {
+    "accuracy": 0.63,
+    "f1": 0.626626728512643,
+    "f1_pos": 0.3642611683848797,
+    "threshold": 4.048610933321462,
+    "score_min": 0.0,
+    "score_max": 67.4768
+  },
+  "n_samples": 1000,
+  "split": "validation",
+  "k1": 1.5,
+  "b": 0.75,
+  "score_ms_per_pair": 0.013
+}

@@ -1,0 +1,63 @@
+{
+  "sources": [
+    "GPT share: LendingClub/IFRS9/RiskEngine code concepts",
+    "FIBO-style semantic types as Ground Truth reference",
+    "OpenLineage Job/Dataset/edge wording",
+    "week07 credit/market risk lineage schema entities"
+  ],
+  "pos_rate_target": 0.3,
+  "train": {
+    "n": 10000,
+    "pos": 3000,
+    "neg": 7000,
+    "pos_rate": 0.3,
+    "by_task": {
+      "dependency": {
+        "n": 4482,
+        "pos": 1345,
+        "pos_rate": 0.3001
+      },
+      "dedup": {
+        "n": 5518,
+        "pos": 1655,
+        "pos_rate": 0.2999
+      }
+    }
+  },
+  "validation": {
+    "n": 1000,
+    "pos": 300,
+    "neg": 700,
+    "pos_rate": 0.3,
+    "by_task": {
+      "dedup": {
+        "n": 569,
+        "pos": 174,
+        "pos_rate": 0.3058
+      },
+      "dependency": {
+        "n": 431,
+        "pos": 126,
+        "pos_rate": 0.2923
+      }
+    }
+  },
+  "test": {
+    "n": 1000,
+    "pos": 300,
+    "neg": 700,
+    "pos_rate": 0.3,
+    "by_task": {
+      "dedup": {
+        "n": 520,
+        "pos": 158,
+        "pos_rate": 0.3038
+      },
+      "dependency": {
+        "n": 480,
+        "pos": 142,
+        "pos_rate": 0.2958
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "method": "edit_distance",
+  "argv": [
+    "baseline/edit_distance.py",
+    "--split",
+    "validation"
+  ],
+  "args": {
+    "data_dir": "C:\\Users\\Qiany\\hub-CDtc\\张倩瑜\\week08\\data\\lineage_match",
+    "split": "validation",
+    "limit": 0
+  },
+  "env": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-04 00:09:02",
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060",
+    "transformers": "5.17.0"
+  },
+  "runtime_s": 2.86,
+  "metrics": {
+    "accuracy": 0.699,
+    "f1": 0.6577812052440234,
+    "f1_pos": 0.3080459770114943,
+    "threshold": 0.68
+  },
+  "primary_variant": "char_jaccard",
+  "variants": {
+    "levenshtein": {
+      "accuracy": 0.7,
+      "f1": 0.5764705882352942,
+      "f1_pos": 0.0,
+      "threshold": 0.6900000000000001
+    },
+    "char_jaccard": {
+      "accuracy": 0.699,
+      "f1": 0.6577812052440234,
+      "f1_pos": 0.3080459770114943,
+      "threshold": 0.68
+    }
+  },
+  "n_samples": 1000,
+  "split": "validation"
+}

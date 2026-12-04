@@ -1,0 +1,10 @@
+outputs/checkpoints/
+outputs/**/*.pt
+__pycache__/
+*.pyc
+.cache/
+pretrain_models/
+*.safetensors
+
+outputs/logs/_baseline_*_run.log
+
