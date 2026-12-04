@@ -1,0 +1,18 @@
+{
+  "kind": "cross",
+  "layers": 3,
+  "epochs": 2,
+  "batch_size": 32,
+  "max_length": 40,
+  "train_limit": 2048,
+  "validation_limit": 800,
+  "test_limit": 2000,
+  "afqmc_limit": 0,
+  "learning_rate": 5e-05,
+  "threads": 6,
+  "seed": 42,
+  "device": "cpu",
+  "base": "chinese-roberta-wwm-ext",
+  "token_limit": 80,
+  "freeze_embeddings": true
+}
