@@ -1,0 +1,18 @@
+{
+  "mode": "cross",
+  "dataset": "LCQMC",
+  "base_model": "bert-base-chinese",
+  "device": "cuda",
+  "train_samples": 2000,
+  "val_samples": 500,
+  "epochs": 1,
+  "layers": 2,
+  "loss": [
+    0.6718821232281034
+  ],
+  "metrics": {
+    "accuracy": 0.498,
+    "f1": 0.6603518267929634
+  },
+  "elapsed_seconds": 1.46
+}
