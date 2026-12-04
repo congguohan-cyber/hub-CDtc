@@ -1,0 +1,83 @@
+================================================================================
+CrossEncoder（交互型）文本匹配 · 训练与评测
+================================================================================
+设备        : cuda  (NVIDIA GeForce RTX 3080 Laptop GPU)
+BERT 路径   : D:\deeplearning\week8\week8-文本匹配\week8-文本匹配\homework\bert-base-chinese
+输出目录    : D:\deeplearning\week8\week8-文本匹配\week8-文本匹配\homework\outputs\crossencoder
+  载入 train     : 10,000 对  (D:\deeplearning\week8\week8-文本匹配\week8-文本匹配\homework\data\train_sample_10k.jsonl)
+  载入 validation: 8,620 对  (D:\deeplearning\week8\week8-文本匹配\week8-文本匹配\homework\data\validation.jsonl)
+  载入 test      : 8,620 对
+
+训练对 16,758 | 校准对（未参与训练）1,862 | 测试对 8,620
+
+Tokenize 中...
+  Tokenize 完成，耗时 5.8s
+
+模型参数量：102.3M  (层数=12, max_length=128)
+总训练步数 1572 | warmup 157 | batch 32 | lr 2e-05 | epochs 3 | 判定阈值 0.5
+  epoch 1/3  step 50/524  loss=0.7278  acc=0.4813  lr=6.37e-06  8s
+  epoch 1/3  step 100/524  loss=0.6764  acc=0.5600  lr=1.27e-05  16s
+  epoch 1/3  step 150/524  loss=0.6369  acc=0.6148  lr=1.91e-05  23s
+  epoch 1/3  step 200/524  loss=0.6111  acc=0.6441  lr=1.94e-05  31s
+  epoch 1/3  step 250/524  loss=0.5938  acc=0.6633  lr=1.87e-05  38s
+  epoch 1/3  step 300/524  loss=0.5758  acc=0.6817  lr=1.80e-05  46s
+  epoch 1/3  step 350/524  loss=0.5606  acc=0.6964  lr=1.73e-05  53s
+  epoch 1/3  step 400/524  loss=0.5480  acc=0.7084  lr=1.66e-05  61s
+  epoch 1/3  step 450/524  loss=0.5368  acc=0.7172  lr=1.59e-05  69s
+  epoch 1/3  step 500/524  loss=0.5269  acc=0.7252  lr=1.52e-05  77s
+  epoch 1/3  step 524/524  loss=0.5238  acc=0.7285  lr=1.48e-05  81s
+
+[epoch 1/3] train_loss=0.5238  train_acc=0.7285  耗时 84s
+  校准集     : Acc=0.8067  P=0.7693  R=0.8766  F1=0.8195  F1w=0.8057  AUC=0.8795
+            混淆矩阵: TP=817  FP=245  FN=115  TN=685
+  ★ 刷新最优，保存 checkpoint
+  epoch 2/3  step 50/524  loss=0.3510  acc=0.8462  lr=1.41e-05  7s
+  epoch 2/3  step 100/524  loss=0.3629  acc=0.8403  lr=1.34e-05  15s
+  epoch 2/3  step 150/524  loss=0.3549  acc=0.8450  lr=1.27e-05  23s
+  epoch 2/3  step 200/524  loss=0.3520  acc=0.8477  lr=1.20e-05  31s
+  epoch 2/3  step 250/524  loss=0.3532  acc=0.8468  lr=1.13e-05  38s
+  epoch 2/3  step 300/524  loss=0.3507  acc=0.8486  lr=1.06e-05  46s
+  epoch 2/3  step 350/524  loss=0.3430  acc=0.8513  lr=9.87e-06  54s
+  epoch 2/3  step 400/524  loss=0.3392  acc=0.8532  lr=9.16e-06  62s
+  epoch 2/3  step 450/524  loss=0.3401  acc=0.8522  lr=8.45e-06  70s
+  epoch 2/3  step 500/524  loss=0.3394  acc=0.8529  lr=7.75e-06  78s
+  epoch 2/3  step 524/524  loss=0.3393  acc=0.8531  lr=7.41e-06  82s
+
+[epoch 2/3] train_loss=0.3393  train_acc=0.8531  耗时 85s
+  校准集     : Acc=0.8383  P=0.8631  R=0.8047  F1=0.8329  F1w=0.8382  AUC=0.9111
+            混淆矩阵: TP=750  FP=119  FN=182  TN=811
+  ★ 刷新最优，保存 checkpoint
+  epoch 3/3  step 50/524  loss=0.2210  acc=0.9100  lr=6.70e-06  8s
+  epoch 3/3  step 100/524  loss=0.2209  acc=0.9106  lr=5.99e-06  16s
+  epoch 3/3  step 150/524  loss=0.2180  acc=0.9110  lr=5.29e-06  23s
+  epoch 3/3  step 200/524  loss=0.2154  acc=0.9141  lr=4.58e-06  31s
+  epoch 3/3  step 250/524  loss=0.2103  acc=0.9156  lr=3.87e-06  39s
+  epoch 3/3  step 300/524  loss=0.2073  acc=0.9176  lr=3.17e-06  47s
+  epoch 3/3  step 350/524  loss=0.2074  acc=0.9178  lr=2.46e-06  55s
+  epoch 3/3  step 400/524  loss=0.2090  acc=0.9166  lr=1.75e-06  63s
+  epoch 3/3  step 450/524  loss=0.2097  acc=0.9167  lr=1.05e-06  71s
+  epoch 3/3  step 500/524  loss=0.2105  acc=0.9164  lr=3.39e-07  79s
+  epoch 3/3  step 524/524  loss=0.2098  acc=0.9163  lr=0.00e+00  82s
+
+[epoch 3/3] train_loss=0.2098  train_acc=0.9163  耗时 86s
+  校准集     : Acc=0.8480  P=0.8523  R=0.8423  F1=0.8473  F1w=0.8480  AUC=0.9158
+            混淆矩阵: TP=785  FP=136  FN=147  TN=794
+  ★ 刷新最优，保存 checkpoint
+
+================================================================================
+训练完成 · 最终结果
+================================================================================
+最佳 epoch : 3/3（校准集 F1=0.8473）
+判定规则   : softmax(相关类概率) >= 0.5
+  校准集     : Acc=0.8480  P=0.8523  R=0.8423  F1=0.8473  F1w=0.8480  AUC=0.9158
+            混淆矩阵: TP=785  FP=136  FN=147  TN=794
+  测试集     : Acc=0.8469  P=0.8520  R=0.8457  F1=0.8488  F1w=0.8469  AUC=0.9251
+            混淆矩阵: TP=3706  FP=644  FN=676  TN=3594
+
+训练总耗时 : 273.4s
+参考线     : 测试集全判相关 Acc=0.5084  F1=0.6741（正例占比 50.84%）
+
+权重   → D:\deeplearning\week8\week8-文本匹配\week8-文本匹配\homework\outputs\crossencoder\crossencoder_best.pt
+结果   → D:\deeplearning\week8\week8-文本匹配\week8-文本匹配\homework\outputs\crossencoder\crossencoder_results.json
+预测   → D:\deeplearning\week8\week8-文本匹配\week8-文本匹配\homework\outputs\crossencoder\crossencoder_test_predictions.jsonl
+日志   → D:\deeplearning\week8\week8-文本匹配\week8-文本匹配\homework\outputs\crossencoder\crossencoder_console.log

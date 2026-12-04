@@ -1,0 +1,160 @@
+{
+  "method": "BiEncoder(triplet)",
+  "loss": "triplet",
+  "init_from": "D:\\deeplearning\\week8\\week8-文本匹配\\week8-文本匹配\\homework\\outputs\\biencoder\\biencoder_best.pt",
+  "bert_path": "D:\\deeplearning\\week8\\week8-文本匹配\\week8-文本匹配\\homework\\bert-base-chinese",
+  "data": {
+    "data_dir": "D:\\deeplearning\\week8\\week8-文本匹配\\week8-文本匹配\\homework\\data",
+    "train_splits": [
+      "train",
+      "validation"
+    ],
+    "n_train_pairs": 16758,
+    "n_calib": 1862,
+    "n_test": 8620,
+    "test_file": "D:\\deeplearning\\week8\\week8-文本匹配\\week8-文本匹配\\homework\\data\\test.jsonl"
+  },
+  "triplet": {
+    "neg_method": "bm25",
+    "neg_topk": 50,
+    "neg_max_sim": 0.85,
+    "n_triplets": 8383,
+    "mining": {
+      "method": "bm25",
+      "corpus": 16221,
+      "positives": 8383,
+      "topk": 50,
+      "max_sim": 0.85,
+      "filtered_high_sim": 246949,
+      "no_safe_fallback": 271
+    }
+  },
+  "config": {
+    "epochs": 3,
+    "batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 1e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_length": 64,
+    "margin": 0.3,
+    "pool": "mean",
+    "num_hidden_layers": 12,
+    "calib_ratio": 0.1,
+    "seed": 42,
+    "n_params": 102267648
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.059709,
+      "calib": {
+        "n": 1862,
+        "accuracy": 0.8195488721804511,
+        "precision": 0.7785046728971963,
+        "recall": 0.8937768240343348,
+        "f1": 0.8321678321678322,
+        "f1_weighted": 0.8185375966413927,
+        "tp": 833,
+        "fp": 237,
+        "tn": 693,
+        "fn": 99
+      },
+      "calib_auc": 0.8888042826157182,
+      "threshold": 0.4947279095649719,
+      "seconds": 77.2,
+      "is_best": true
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.036935,
+      "calib": {
+        "n": 1862,
+        "accuracy": 0.8114930182599356,
+        "precision": 0.7628959276018099,
+        "recall": 0.9045064377682404,
+        "f1": 0.8276877761413843,
+        "f1_weighted": 0.8098322635987081,
+        "tp": 843,
+        "fp": 262,
+        "tn": 668,
+        "fn": 89
+      },
+      "calib_auc": 0.8858992108542156,
+      "threshold": 0.4512007236480713,
+      "seconds": 77.5,
+      "is_best": false
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.026324,
+      "calib": {
+        "n": 1862,
+        "accuracy": 0.8109559613319012,
+        "precision": 0.7645985401459854,
+        "recall": 0.8991416309012875,
+        "f1": 0.826429980276134,
+        "f1_weighted": 0.809459652896256,
+        "tp": 838,
+        "fp": 258,
+        "tn": 672,
+        "fn": 94
+      },
+      "calib_auc": 0.8856603904194934,
+      "threshold": 0.446705162525177,
+      "seconds": 78.0,
+      "is_best": false
+    }
+  ],
+  "init": {
+    "path": "D:\\deeplearning\\week8\\week8-文本匹配\\week8-文本匹配\\homework\\outputs\\biencoder\\biencoder_best.pt",
+    "calib": {
+      "n": 1862,
+      "accuracy": 0.817937701396348,
+      "precision": 0.7967967967967968,
+      "recall": 0.8540772532188842,
+      "f1": 0.8244432936302436,
+      "f1_weighted": 0.8176946034154944,
+      "tp": 796,
+      "fp": 203,
+      "tn": 727,
+      "fn": 136
+    },
+    "threshold": 0.688493013381958,
+    "auc": 0.8872479117633485
+  },
+  "best_epoch": 1,
+  "threshold": 0.4947279095649719,
+  "calib": {
+    "n": 1862,
+    "accuracy": 0.8195488721804511,
+    "precision": 0.7785046728971963,
+    "recall": 0.8937768240343348,
+    "f1": 0.8321678321678322,
+    "f1_weighted": 0.8185375966413927,
+    "auc": 0.8888042826157182,
+    "confusion_matrix": {
+      "tp": 833,
+      "fp": 237,
+      "fn": 99,
+      "tn": 693
+    }
+  },
+  "test": {
+    "n": 8620,
+    "accuracy": 0.824245939675174,
+    "precision": 0.7850467289719626,
+    "recall": 0.9009584664536742,
+    "f1": 0.8390181702263309,
+    "f1_weighted": 0.8230251409567426,
+    "auc": 0.895026152721815,
+    "confusion_matrix": {
+      "tp": 3948,
+      "fp": 1081,
+      "fn": 434,
+      "tn": 3157
+    }
+  },
+  "train_seconds": 257.6,
+  "checkpoint": "D:\\deeplearning\\week8\\week8-文本匹配\\week8-文本匹配\\homework\\outputs\\biencoder\\biencoder_triplet_best.pt"
+}

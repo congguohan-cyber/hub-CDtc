@@ -1,0 +1,88 @@
+================================================================================
+BiEncoder（双塔）文本匹配 · 训练与评测  [loss=triplet]
+================================================================================
+设备        : cuda  (NVIDIA GeForce RTX 3080 Laptop GPU)
+BERT 路径   : D:\deeplearning\week8\week8-文本匹配\week8-文本匹配\homework\bert-base-chinese
+输出目录    : D:\deeplearning\week8\week8-文本匹配\week8-文本匹配\homework\outputs\biencoder
+  载入 train     : 10,000 对  (D:\deeplearning\week8\week8-文本匹配\week8-文本匹配\homework\data\train_sample_10k.jsonl)
+  载入 validation: 8,620 对  (D:\deeplearning\week8\week8-文本匹配\week8-文本匹配\homework\data\validation.jsonl)
+  载入 test      : 8,620 对
+
+训练对 16,758 | 校准对（未参与训练）1,862 | 测试对 8,620
+
+Tokenize 中...
+  校准/测试集 Tokenize 完成，耗时 2.8s
+
+模型参数量：102.3M  (层数=12, pool=mean)
+初始化权重  : D:\deeplearning\week8\week8-文本匹配\week8-文本匹配\homework\outputs\biencoder\biencoder_best.pt（epoch=3, 阈值=0.6885）
+
+构造三元组 ...
+  构建 BM25 索引：16,221 句 ...
+  用当前模型编码 16,221 句，用于过滤假负例 ...
+  开始挖掘 8,383 条负例 ...
+    已处理 1,280/8,383 个正例
+    已处理 2,560/8,383 个正例
+    已处理 3,840/8,383 个正例
+    已处理 5,120/8,383 个正例
+    已处理 6,400/8,383 个正例
+    已处理 7,680/8,383 个正例
+  正例对 8,383 → 三元组 8,383，负例候选语料 16,221 句，耗时 25.9s
+  训练集构造完成，总耗时 32.7s
+总训练步数 786 | warmup 78 | batch 32 | lr 1e-05 | epochs 3 | margin 0.3
+
+初始模型（继续训练前）在 calibration 上的表现：
+  校准集     : Acc=0.8179  P=0.7968  R=0.8541  F1=0.8244  F1w=0.8177  AUC=0.8872
+            混淆矩阵: TP=796  FP=203  FN=136  TN=727
+  阈值=0.6885（作为继续训练的基线）
+  epoch 1/3  step 50/262  loss=0.0755  lr=6.41e-06  14s
+  epoch 1/3  step 100/262  loss=0.0678  lr=9.69e-06  28s
+  epoch 1/3  step 150/262  loss=0.0641  lr=8.98e-06  41s
+  epoch 1/3  step 200/262  loss=0.0621  lr=8.28e-06  55s
+  epoch 1/3  step 250/262  loss=0.0603  lr=7.57e-06  69s
+  epoch 1/3  step 262/262  loss=0.0597  lr=7.40e-06  73s
+
+[epoch 1/3] train_loss=0.0597  耗时 77s
+  校准集     : Acc=0.8195  P=0.7785  R=0.8938  F1=0.8322  F1w=0.8185  AUC=0.8888
+            混淆矩阵: TP=833  FP=237  FN=99  TN=693
+  阈值=0.4947  ★ 刷新最优，保存 checkpoint
+  epoch 2/3  step 50/262  loss=0.0395  lr=6.69e-06  14s
+  epoch 2/3  step 100/262  loss=0.0373  lr=5.99e-06  28s
+  epoch 2/3  step 150/262  loss=0.0372  lr=5.28e-06  42s
+  epoch 2/3  step 200/262  loss=0.0368  lr=4.58e-06  56s
+  epoch 2/3  step 250/262  loss=0.0372  lr=3.87e-06  70s
+  epoch 2/3  step 262/262  loss=0.0369  lr=3.70e-06  73s
+
+[epoch 2/3] train_loss=0.0369  耗时 77s
+  校准集     : Acc=0.8115  P=0.7629  R=0.9045  F1=0.8277  F1w=0.8098  AUC=0.8859
+            混淆矩阵: TP=843  FP=262  FN=89  TN=668
+  阈值=0.4512  未超过历史最优
+  epoch 3/3  step 50/262  loss=0.0262  lr=2.99e-06  14s
+  epoch 3/3  step 100/262  loss=0.0266  lr=2.29e-06  28s
+  epoch 3/3  step 150/262  loss=0.0268  lr=1.58e-06  43s
+  epoch 3/3  step 200/262  loss=0.0269  lr=8.76e-07  56s
+  epoch 3/3  step 250/262  loss=0.0264  lr=1.69e-07  70s
+  epoch 3/3  step 262/262  loss=0.0263  lr=0.00e+00  74s
+
+[epoch 3/3] train_loss=0.0263  耗时 78s
+  校准集     : Acc=0.8110  P=0.7646  R=0.8991  F1=0.8264  F1w=0.8095  AUC=0.8857
+            混淆矩阵: TP=838  FP=258  FN=94  TN=672
+  阈值=0.4467  未超过历史最优
+
+================================================================================
+训练完成 · 最终结果
+================================================================================
+最佳 epoch : 1/3（校准集 F1=0.8322）
+判别阈值   : 0.4947（余弦相似度 >= 阈值 → 判相关）
+初始模型校准 F1=0.8244 → 最终校准 F1=0.8322
+  校准集     : Acc=0.8195  P=0.7785  R=0.8938  F1=0.8322  F1w=0.8185  AUC=0.8888
+            混淆矩阵: TP=833  FP=237  FN=99  TN=693
+  测试集     : Acc=0.8242  P=0.7850  R=0.9010  F1=0.8390  F1w=0.8230  AUC=0.8950
+            混淆矩阵: TP=3948  FP=1081  FN=434  TN=3157
+
+训练总耗时 : 257.6s
+参考线     : 测试集全判相关 Acc=0.5084  F1=0.6741（正例占比 50.84%）
+
+权重   → D:\deeplearning\week8\week8-文本匹配\week8-文本匹配\homework\outputs\biencoder\biencoder_triplet_best.pt
+结果   → D:\deeplearning\week8\week8-文本匹配\week8-文本匹配\homework\outputs\biencoder\biencoder_triplet_results.json
+预测   → D:\deeplearning\week8\week8-文本匹配\week8-文本匹配\homework\outputs\biencoder\biencoder_triplet_test_predictions.jsonl
+日志   → D:\deeplearning\week8\week8-文本匹配\week8-文本匹配\homework\outputs\biencoder\biencoder_triplet_console.log

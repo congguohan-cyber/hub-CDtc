@@ -1,0 +1,126 @@
+{
+  "method": "BiEncoder",
+  "bert_path": "D:\\deeplearning\\week8\\week8-文本匹配\\week8-文本匹配\\homework\\bert-base-chinese",
+  "data": {
+    "data_dir": "D:\\deeplearning\\week8\\week8-文本匹配\\week8-文本匹配\\homework\\data",
+    "train_splits": [
+      "train",
+      "validation"
+    ],
+    "n_train": 16758,
+    "n_calib": 1862,
+    "n_test": 8620,
+    "test_file": "D:\\deeplearning\\week8\\week8-文本匹配\\week8-文本匹配\\homework\\data\\test.jsonl"
+  },
+  "config": {
+    "epochs": 3,
+    "batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_length": 64,
+    "margin": 0.3,
+    "pool": "mean",
+    "num_hidden_layers": 12,
+    "calib_ratio": 0.1,
+    "seed": 42,
+    "n_params": 102267648
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.243117,
+      "calib": {
+        "n": 1862,
+        "accuracy": 0.7653061224489796,
+        "precision": 0.7124463519313304,
+        "recall": 0.8905579399141631,
+        "f1": 0.7916070577014784,
+        "f1_weighted": 0.7615396086728075,
+        "tp": 830,
+        "fp": 335,
+        "tn": 595,
+        "fn": 102
+      },
+      "calib_auc": 0.85944090636393,
+      "threshold": 0.5136876106262207,
+      "seconds": 108.1,
+      "is_best": true
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.179698,
+      "calib": {
+        "n": 1862,
+        "accuracy": 0.7921589688506981,
+        "precision": 0.7339055793991416,
+        "recall": 0.9173819742489271,
+        "f1": 0.8154506437768241,
+        "f1_weighted": 0.7888234063074975,
+        "tp": 855,
+        "fp": 310,
+        "tn": 620,
+        "fn": 77
+      },
+      "calib_auc": 0.8803682680326734,
+      "threshold": 0.49633195996284485,
+      "seconds": 109.6,
+      "is_best": true
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.153609,
+      "calib": {
+        "n": 1862,
+        "accuracy": 0.817937701396348,
+        "precision": 0.7967967967967968,
+        "recall": 0.8540772532188842,
+        "f1": 0.8244432936302436,
+        "f1_weighted": 0.8176946034154944,
+        "tp": 796,
+        "fp": 203,
+        "tn": 727,
+        "fn": 136
+      },
+      "calib_auc": 0.8872479117633485,
+      "threshold": 0.688493013381958,
+      "seconds": 111.2,
+      "is_best": true
+    }
+  ],
+  "best_epoch": 3,
+  "threshold": 0.688493013381958,
+  "calib": {
+    "n": 1862,
+    "accuracy": 0.817937701396348,
+    "precision": 0.7967967967967968,
+    "recall": 0.8540772532188842,
+    "f1": 0.8244432936302436,
+    "f1_weighted": 0.8176946034154944,
+    "auc": 0.8872479117633485,
+    "confusion_matrix": {
+      "tp": 796,
+      "fp": 203,
+      "fn": 136,
+      "tn": 727
+    }
+  },
+  "test": {
+    "n": 8620,
+    "accuracy": 0.8237819025522042,
+    "precision": 0.806991207377225,
+    "recall": 0.858740301232314,
+    "f1": 0.8320619126589276,
+    "f1_weighted": 0.8234979876235905,
+    "auc": 0.8966652210370238,
+    "confusion_matrix": {
+      "tp": 3763,
+      "fp": 900,
+      "fn": 619,
+      "tn": 3338
+    }
+  },
+  "train_seconds": 353.9,
+  "checkpoint": "D:\\deeplearning\\week8\\week8-文本匹配\\week8-文本匹配\\homework\\outputs\\biencoder\\biencoder_best.pt"
+}
