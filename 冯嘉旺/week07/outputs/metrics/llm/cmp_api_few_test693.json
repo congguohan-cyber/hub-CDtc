@@ -1,0 +1,169 @@
+{
+  "num_samples": 693,
+  "missing_predictions": 0,
+  "trigger": {
+    "precision": 0.6271,
+    "recall": 0.6017,
+    "f1": 0.6141,
+    "tp": 417,
+    "fp": 248,
+    "fn": 276
+  },
+  "argument": {
+    "precision": 0.4745,
+    "recall": 0.4351,
+    "f1": 0.454,
+    "tp": 969,
+    "fp": 1073,
+    "fn": 1258
+  },
+  "event_exact": {
+    "precision": 0.1654,
+    "recall": 0.1587,
+    "f1": 0.162,
+    "tp": 110,
+    "fp": 555,
+    "fn": 583
+  },
+  "per_type": {
+    "Accident": {
+      "precision": 0.3333,
+      "recall": 0.5,
+      "f1": 0.4,
+      "tp": 1,
+      "fp": 2,
+      "fn": 1
+    },
+    "Conflict": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 3,
+      "fn": 3
+    },
+    "Deploy": {
+      "precision": 0.7444,
+      "recall": 0.8197,
+      "f1": 0.7802,
+      "tp": 300,
+      "fp": 103,
+      "fn": 66
+    },
+    "Exhibit": {
+      "precision": 0.0968,
+      "recall": 0.5,
+      "f1": 0.1622,
+      "tp": 3,
+      "fp": 28,
+      "fn": 3
+    },
+    "Experiment": {
+      "precision": 0.9648,
+      "recall": 0.6372,
+      "f1": 0.7675,
+      "tp": 137,
+      "fp": 5,
+      "fn": 78
+    },
+    "Manoeuvre": {
+      "precision": 0.1333,
+      "recall": 0.6667,
+      "f1": 0.2222,
+      "tp": 4,
+      "fp": 26,
+      "fn": 2
+    },
+    "Support": {
+      "precision": 0.6415,
+      "recall": 0.3579,
+      "f1": 0.4595,
+      "tp": 34,
+      "fp": 19,
+      "fn": 61
+    }
+  },
+  "per_role": {
+    "Area": {
+      "precision": 0.0833,
+      "recall": 1.0,
+      "f1": 0.1538,
+      "tp": 2,
+      "fp": 22,
+      "fn": 0
+    },
+    "Content": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 26,
+      "fn": 6
+    },
+    "Date": {
+      "precision": 0.4248,
+      "recall": 0.4924,
+      "f1": 0.4561,
+      "tp": 130,
+      "fp": 176,
+      "fn": 134
+    },
+    "Equipment": {
+      "precision": 0.573,
+      "recall": 0.3723,
+      "f1": 0.4513,
+      "tp": 102,
+      "fp": 76,
+      "fn": 172
+    },
+    "Location": {
+      "precision": 0.5675,
+      "recall": 0.6645,
+      "f1": 0.6122,
+      "tp": 206,
+      "fp": 157,
+      "fn": 104
+    },
+    "Materials": {
+      "precision": 0.16,
+      "recall": 0.0792,
+      "f1": 0.106,
+      "tp": 8,
+      "fp": 42,
+      "fn": 93
+    },
+    "Militaryforce": {
+      "precision": 0.3941,
+      "recall": 0.3738,
+      "f1": 0.3837,
+      "tp": 160,
+      "fp": 246,
+      "fn": 268
+    },
+    "Object": {
+      "precision": 0.3818,
+      "recall": 0.2,
+      "f1": 0.2625,
+      "tp": 21,
+      "fp": 34,
+      "fn": 84
+    },
+    "Result": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "fn": 2
+    },
+    "Subject": {
+      "precision": 0.5371,
+      "recall": 0.4626,
+      "f1": 0.4971,
+      "tp": 340,
+      "fp": 293,
+      "fn": 395
+    }
+  },
+  "type_macro_f1": 0.3988
+}

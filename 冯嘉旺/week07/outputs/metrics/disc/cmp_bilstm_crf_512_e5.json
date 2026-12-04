@@ -1,0 +1,201 @@
+{
+  "num_samples": 766,
+  "missing_predictions": 0,
+  "trigger": {
+    "precision": 0.7062,
+    "recall": 0.389,
+    "f1": 0.5017,
+    "tp": 298,
+    "fp": 124,
+    "fn": 468
+  },
+  "argument": {
+    "precision": 0.3084,
+    "recall": 0.1192,
+    "f1": 0.1719,
+    "tp": 284,
+    "fp": 637,
+    "fn": 2099
+  },
+  "event_exact": {
+    "precision": 0.0142,
+    "recall": 0.0078,
+    "f1": 0.0101,
+    "tp": 6,
+    "fp": 416,
+    "fn": 760
+  },
+  "per_type": {
+    "Accident": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 25
+    },
+    "Conflict": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 6
+    },
+    "Deploy": {
+      "precision": 0.766,
+      "recall": 0.383,
+      "f1": 0.5106,
+      "tp": 36,
+      "fp": 11,
+      "fn": 58
+    },
+    "Exhibit": {
+      "precision": 0.8851,
+      "recall": 0.531,
+      "f1": 0.6638,
+      "tp": 77,
+      "fp": 10,
+      "fn": 68
+    },
+    "Experiment": {
+      "precision": 0.9819,
+      "recall": 0.4876,
+      "f1": 0.6517,
+      "tp": 217,
+      "fp": 4,
+      "fn": 228
+    },
+    "Manoeuvre": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 24
+    },
+    "Support": {
+      "precision": 0.3284,
+      "recall": 0.8148,
+      "f1": 0.4681,
+      "tp": 22,
+      "fp": 45,
+      "fn": 5
+    }
+  },
+  "per_role": {
+    "Area": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 15
+    },
+    "Content": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 29
+    },
+    "Date": {
+      "precision": 0.4183,
+      "recall": 0.1888,
+      "f1": 0.2602,
+      "tp": 64,
+      "fp": 89,
+      "fn": 275
+    },
+    "Equipment": {
+      "precision": 0.1576,
+      "recall": 0.0418,
+      "f1": 0.0661,
+      "tp": 29,
+      "fp": 155,
+      "fn": 664
+    },
+    "Location": {
+      "precision": 0.2177,
+      "recall": 0.0882,
+      "f1": 0.1256,
+      "tp": 27,
+      "fp": 97,
+      "fn": 279
+    },
+    "Materials": {
+      "precision": 0.0725,
+      "recall": 0.1282,
+      "f1": 0.0926,
+      "tp": 5,
+      "fp": 64,
+      "fn": 34
+    },
+    "Militaryforce": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 104
+    },
+    "Object": {
+      "precision": 0.2791,
+      "recall": 0.3333,
+      "f1": 0.3038,
+      "tp": 12,
+      "fp": 31,
+      "fn": 24
+    },
+    "Result": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 9
+    },
+    "Subject": {
+      "precision": 0.4224,
+      "recall": 0.1808,
+      "f1": 0.2532,
+      "tp": 147,
+      "fp": 201,
+      "fn": 666
+    }
+  },
+  "type_macro_f1": 0.3277,
+  "method": "cmp_bilstm_crf_512_e5",
+  "gold": "data\\cmnee\\processed\\dev_extract.jsonl",
+  "pred": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\week07\\outputs\\disc\\pred_cmp_bilstm_crf_512_e5.jsonl",
+  "meta": {
+    "display_name": "BiLSTM-CRF（CRF）",
+    "train_s": 123.8,
+    "params_m": 1.19,
+    "ms_per_sentence": 6.83,
+    "peak_gpu_mb": 600.2,
+    "decoder": "crf",
+    "epochs": 5,
+    "max_len": 512,
+    "emb_dim": 128,
+    "hidden": 256,
+    "lr": 0.001,
+    "best_epoch": 5,
+    "inner_val_span_f1": 0.3177,
+    "num_labels": 39,
+    "vocab_size": 2933,
+    "illegal_dev": {
+      "illegal_start": 42,
+      "illegal_transition": 593,
+      "total_seqs": 766,
+      "illegal_seqs": 413,
+      "total_illegal": 635,
+      "illegal_seq_rate": 0.5392,
+      "illegal_per_seq": 0.829
+    },
+    "n_truncated": 0,
+    "pretrained": false,
+    "seed": 42
+  }
+}

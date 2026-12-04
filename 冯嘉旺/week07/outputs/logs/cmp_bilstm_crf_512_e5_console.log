@@ -1,0 +1,21 @@
+epoch 1/5 | train_loss=777.3241 | inner_loss=158.4159 inner_spanF1=0.0000 | 21s
+  ★ 内层验证最优 → 保存 cmp_bilstm_crf_512_e5.pt
+epoch 2/5 | train_loss=138.8496 | inner_loss=111.5038 inner_spanF1=0.0343 | 22s
+  ★ 内层验证最优 → 保存 cmp_bilstm_crf_512_e5.pt
+epoch 3/5 | train_loss=106.2305 | inner_loss=91.1764 inner_spanF1=0.1273 | 22s
+  ★ 内层验证最优 → 保存 cmp_bilstm_crf_512_e5.pt
+epoch 4/5 | train_loss=88.2490 | inner_loss=78.7791 inner_spanF1=0.2338 | 26s
+  ★ 内层验证最优 → 保存 cmp_bilstm_crf_512_e5.pt
+epoch 5/5 | train_loss=77.7009 | inner_loss=69.6328 inner_spanF1=0.3177 | 31s
+  ★ 内层验证最优 → 保存 cmp_bilstm_crf_512_e5.pt
+样本数 766（缺预测 0 条）
+  trigger      P=0.7062 R=0.3890 F1=0.5017 (tp=298 fp=124 fn=468)
+  argument     P=0.3084 R=0.1192 F1=0.1719 (tp=284 fp=637 fn=2099)
+  event_exact  P=0.0142 R=0.0078 F1=0.0101 (tp=6 fp=416 fn=760)
+  type_macro_f1 = 0.3277
+  指标已写入 → C:\Users\fengj\Desktop\ai\hub-CDtc\冯嘉旺\week07\outputs\metrics\disc\cmp_bilstm_crf_512_e5.json
+
+【非法 BIO 统计（dev，模型原始输出）】
+  序列数 766：含非法序列 413 条（53.9%），非法开头 42 处 / 非法转移 593 处
+
+训练耗时 124s | 延迟 6.83 ms/句

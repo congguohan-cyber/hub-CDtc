@@ -1,0 +1,11 @@
+# 本项目运行时依赖（以本机实际安装版本为准，不锁版本）
+# 实测环境：Python 3.12.7 / torch 2.6.0+cu126 / transformers 5.5.3 / RTX 4060 Laptop
+
+# ── 核心：BERT 两种范式 + 基线 ──────────────────────────────────────────
+torch
+transformers
+
+# ── 评估与可视化 ────────────────────────────────────────────────────────
+scikit-learn          # Acc / F1 / classification_report / LinearSVC（baseline/tfidf_svm.py）
+matplotlib            # 相似度分布图、数据探索图、方法对比柱状图
+tqdm                  # 进度条（非终端环境自动关闭，不会刷爆 console.log）

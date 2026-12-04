@@ -1,0 +1,58 @@
+{
+  "method": "llm_lora_eval",
+  "argv": [
+    "llm_lora\\evaluate_sft.py",
+    "--ckpt_dir",
+    "outputs\\llm\\ckpt\\sft_adapter",
+    "--data",
+    "data\\cmnee\\processed\\test_extract.jsonl",
+    "--n",
+    "693",
+    "--gen_batch",
+    "16",
+    "--max_new_tokens",
+    "320",
+    "--tag",
+    "cmp_sft_lora_test693"
+  ],
+  "args": "Namespace(model_path='C:\\\\Users\\\\fengj\\\\Desktop\\\\ai\\\\hub-CDtc\\\\冯嘉旺\\\\pretrain_models\\\\Qwen3-0.6B', ckpt_dir='outputs\\\\llm\\\\ckpt\\\\sft_adapter', data='data\\\\cmnee\\\\processed\\\\test_extract.jsonl', n=693, seed=42, max_new_tokens=320, max_length=1280, gen_batch=16, dtype='auto', tag='cmp_sft_lora_test693')",
+  "env": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-03 16:34:03",
+    "torch": "2.13.0+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "transformers": "5.23.0"
+  },
+  "runtime_s": 222.98,
+  "metrics": {
+    "trigger": 0.6999,
+    "argument": 0.4427,
+    "event_exact": 0.1342
+  },
+  "type_macro_f1": 0.4623,
+  "report": {
+    "tag": "cmp_sft_lora_test693",
+    "backend": "sft",
+    "ckpt_type": "lora",
+    "ckpt_dir": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\week07\\outputs\\llm\\ckpt\\sft_adapter",
+    "model_path": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\pretrain_models\\Qwen3-0.6B",
+    "n": 693,
+    "seed": 42,
+    "json_valid_rate": 100.0,
+    "parse_fail": 0,
+    "empty_reply": 0,
+    "repaired": 0,
+    "noise_stripped": 0,
+    "type_invalid": 0,
+    "role_invalid": 0,
+    "trigger_not_in_source": 4,
+    "arg_not_in_source": 16,
+    "latency_mean_s": 0.317,
+    "latency_p50_s": 0.3,
+    "total_s": 220.5
+  },
+  "ckpt_dir": "outputs\\llm\\ckpt\\sft_adapter",
+  "notes": "LoRA SFT 模型评测（生成式链路）"
+}

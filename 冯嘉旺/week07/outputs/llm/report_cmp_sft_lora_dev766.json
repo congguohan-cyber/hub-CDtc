@@ -1,0 +1,21 @@
+{
+  "tag": "cmp_sft_lora_dev766",
+  "backend": "sft",
+  "ckpt_type": "lora",
+  "ckpt_dir": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\week07\\outputs\\llm\\ckpt\\sft_adapter",
+  "model_path": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\pretrain_models\\Qwen3-0.6B",
+  "n": 766,
+  "seed": 42,
+  "json_valid_rate": 100.0,
+  "parse_fail": 0,
+  "empty_reply": 0,
+  "repaired": 1,
+  "noise_stripped": 0,
+  "type_invalid": 0,
+  "role_invalid": 3,
+  "trigger_not_in_source": 7,
+  "arg_not_in_source": 14,
+  "latency_mean_s": 0.33,
+  "latency_p50_s": 0.303,
+  "total_s": 253.7
+}

@@ -1,0 +1,169 @@
+{
+  "dataset": "CMNEE",
+  "source_url": "https://www.modelscope.cn/datasets/mzzzhu/CMNEE",
+  "license": "Apache License 2.0",
+  "raw_dir": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\week07\\data\\cmnee\\raw\\CMNEE",
+  "processed_dir": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\week07\\data\\cmnee\\processed",
+  "experiment_scope": {
+    "extract": "documents with exactly one event; input text is the full document",
+    "detect": "all documents, including empty/multi-event documents",
+    "docs": "all documents with complete event lists",
+    "dedupe_extract": "exact duplicate document text removed within each output split",
+    "max_input_chars": 512
+  },
+  "schema": {
+    "event_types": 8,
+    "union_roles": 11,
+    "type_role_slots": 32,
+    "roles": [
+      "Area",
+      "Content",
+      "Date",
+      "Equipment",
+      "Location",
+      "Materials",
+      "Militaryforce",
+      "Object",
+      "Quantity",
+      "Result",
+      "Subject"
+    ]
+  },
+  "source_stats": {
+    "train": {
+      "documents": 12000,
+      "events": 19427,
+      "empty_documents": 2716,
+      "single_event_documents": 3808,
+      "multi_event_documents": 5476,
+      "event_type_counts": {
+        "Accident": 704,
+        "Conflict": 386,
+        "Deploy": 2454,
+        "Exhibit": 1544,
+        "Experiment": 7641,
+        "Injure": 439,
+        "Manoeuvre": 627,
+        "Support": 5632
+      },
+      "text_length": {
+        "mean": 332.88,
+        "p50": 336,
+        "p90": 435,
+        "p99": 474,
+        "max": 496
+      }
+    },
+    "valid": {
+      "documents": 2000,
+      "events": 3236,
+      "empty_documents": 394,
+      "single_event_documents": 766,
+      "multi_event_documents": 840,
+      "event_type_counts": {
+        "Accident": 66,
+        "Conflict": 28,
+        "Deploy": 692,
+        "Exhibit": 217,
+        "Experiment": 1585,
+        "Injure": 15,
+        "Manoeuvre": 58,
+        "Support": 575
+      },
+      "text_length": {
+        "mean": 329.33,
+        "p50": 334,
+        "p90": 434,
+        "p99": 476,
+        "max": 490
+      }
+    },
+    "test": {
+      "documents": 3000,
+      "events": 6560,
+      "empty_documents": 273,
+      "single_event_documents": 693,
+      "multi_event_documents": 2034,
+      "event_type_counts": {
+        "Accident": 120,
+        "Conflict": 63,
+        "Deploy": 1647,
+        "Exhibit": 136,
+        "Experiment": 3801,
+        "Injure": 40,
+        "Manoeuvre": 122,
+        "Support": 631
+      },
+      "text_length": {
+        "mean": 318.71,
+        "p50": 319,
+        "p90": 425,
+        "p99": 471,
+        "max": 493
+      }
+    }
+  },
+  "extract_stats": {
+    "train": {
+      "rows": 3808,
+      "event_type_counts": {
+        "Accident": 118,
+        "Conflict": 53,
+        "Deploy": 381,
+        "Exhibit": 447,
+        "Experiment": 924,
+        "Injure": 10,
+        "Manoeuvre": 64,
+        "Support": 1811
+      },
+      "max_text_chars": 493
+    },
+    "dev": {
+      "rows": 766,
+      "event_type_counts": {
+        "Accident": 25,
+        "Conflict": 6,
+        "Deploy": 94,
+        "Exhibit": 145,
+        "Experiment": 445,
+        "Manoeuvre": 24,
+        "Support": 27
+      },
+      "max_text_chars": 490
+    },
+    "test": {
+      "rows": 693,
+      "event_type_counts": {
+        "Accident": 2,
+        "Conflict": 3,
+        "Deploy": 366,
+        "Exhibit": 6,
+        "Experiment": 215,
+        "Manoeuvre": 6,
+        "Support": 95
+      },
+      "max_text_chars": 484
+    }
+  },
+  "duplicate_extract_rows_removed": {
+    "train": 0,
+    "dev": 0,
+    "test": 0
+  },
+  "cross_split_exact_text_overlap": {
+    "train_dev": 0,
+    "train_test": 0,
+    "dev_test": 0
+  },
+  "extract_rows_over_max_input_chars": {
+    "train": 0,
+    "dev": 0,
+    "test": 0
+  },
+  "validation": {
+    "all_spans_checked": true,
+    "all_extract_rows_checked": true,
+    "all_document_rows_checked": true,
+    "status": "ok"
+  }
+}

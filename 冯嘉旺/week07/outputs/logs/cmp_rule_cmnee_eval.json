@@ -1,0 +1,41 @@
+{
+  "method": "cmp_rule_cmnee",
+  "argv": [
+    "rule\\run_rule.py",
+    "--data_dir",
+    "data\\cmnee\\processed",
+    "--name",
+    "cmp_rule_cmnee",
+    "--min_trigger_count",
+    "3"
+  ],
+  "args": null,
+  "env": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-03 14:43:53",
+    "torch": "2.13.0+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "transformers": "5.23.0"
+  },
+  "runtime_s": 1.43,
+  "metrics": {
+    "trigger": 0.2898,
+    "argument": 0.1143,
+    "event_exact": 0.0013
+  },
+  "type_macro_f1": 0.454,
+  "num_triggers": 87,
+  "num_role_dict": 11,
+  "num_role_values": 8691,
+  "trigger_hit_rate": 1.0,
+  "failure_counts": {
+    "wrong_type": 319,
+    "arg_spurious": 220,
+    "wrong_trigger": 225,
+    "arg_missing": 1,
+    "exact": 1
+  },
+  "notes": "L0 规则基线（触发词词典 + 正则论元）"
+}

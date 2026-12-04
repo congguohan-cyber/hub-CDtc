@@ -1,0 +1,143 @@
+{
+  "method": "cmp_bert_crf_512_e5",
+  "argv": [
+    "bert\\train.py",
+    "--data_dir",
+    "data\\cmnee\\processed",
+    "--decoder",
+    "crf",
+    "--max_len",
+    "512",
+    "--epochs",
+    "5",
+    "--batch_size",
+    "4",
+    "--grad_accum",
+    "2",
+    "--seed",
+    "42",
+    "--run_name",
+    "cmp_bert_crf_512_e5"
+  ],
+  "args": {
+    "decoder": "crf",
+    "bert_path": "C:\\Users\\fengj\\Desktop\\ai\\hub-CDtc\\冯嘉旺\\pretrain_models\\bert-base-chinese",
+    "bert_layers": 0,
+    "max_len": 512,
+    "epochs": 5,
+    "batch_size": 4,
+    "lr": 2e-05,
+    "head_lr_mult": 5.0,
+    "warmup_ratio": 0.1,
+    "grad_accum": 2,
+    "max_grad_norm": 1.0,
+    "weight_decay": 0.01,
+    "dropout": 0.1,
+    "inner_val": 0.1,
+    "hard_constraint": false,
+    "device": "",
+    "log_every": 50,
+    "seed": 42,
+    "run_name": "cmp_bert_crf_512_e5",
+    "mock": false,
+    "data_dir": "data\\cmnee\\processed"
+  },
+  "env": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-03 15:29:43",
+    "torch": "2.13.0+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "transformers": "5.23.0"
+  },
+  "params": 102299238,
+  "log_every": 50,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 229.834642,
+      "elapsed_s": 468.6,
+      "val": {
+        "inner_loss": 63.22914372494346,
+        "inner_span_f1": 0.4087403598971723,
+        "dev_span_f1_monitor": 0.34309193631227525
+      },
+      "best_so_far": -1.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 55.423773,
+      "elapsed_s": 488.5,
+      "val": {
+        "inner_loss": 47.48290622108861,
+        "inner_span_f1": 0.55359394703657,
+        "dev_span_f1_monitor": 0.502697235333783
+      },
+      "best_so_far": 0.40874
+    },
+    {
+      "epoch": 3,
+      "train_loss": 40.0912,
+      "elapsed_s": 567.6,
+      "val": {
+        "inner_loss": 44.61319435521176,
+        "inner_span_f1": 0.5841429019116264,
+        "dev_span_f1_monitor": 0.5497305242528172
+      },
+      "best_so_far": 0.553594
+    },
+    {
+      "epoch": 4,
+      "train_loss": 31.946845,
+      "elapsed_s": 555.1,
+      "val": {
+        "inner_loss": 44.19230073627673,
+        "inner_span_f1": 0.6013597033374536,
+        "dev_span_f1_monitor": 0.5646722742421838
+      },
+      "best_so_far": 0.584143
+    },
+    {
+      "epoch": 5,
+      "train_loss": 27.069702,
+      "elapsed_s": 536.0,
+      "val": {
+        "inner_loss": 45.4650051719264,
+        "inner_span_f1": 0.604308055473591,
+        "dev_span_f1_monitor": 0.5733252866626434
+      },
+      "best_so_far": 0.60136
+    }
+  ],
+  "total_elapsed_s": 2618.6,
+  "finished": true,
+  "best_epoch": 5,
+  "best_inner_val_span_f1": 0.604308,
+  "dev_metrics": {
+    "trigger": 0.7334,
+    "argument": 0.501,
+    "event_exact": 0.1313
+  },
+  "inference_latency_ms": 28.04,
+  "peak_gpu_mb": 1642.7,
+  "illegal_dev": {
+    "illegal_start": 0,
+    "illegal_transition": 500,
+    "total_seqs": 766,
+    "illegal_seqs": 314,
+    "total_illegal": 500,
+    "illegal_seq_rate": 0.4099,
+    "illegal_per_seq": 0.653
+  },
+  "illegal_train_pred_sample": {
+    "illegal_start": 0,
+    "illegal_transition": 1782,
+    "total_seqs": 3428,
+    "illegal_seqs": 1164,
+    "total_illegal": 1782,
+    "illegal_seq_rate": 0.3396,
+    "illegal_per_seq": 0.52
+  },
+  "notes": "BERT 序列标注（crf）训练过程"
+}

@@ -1,0 +1,766 @@
+{"id": "cmnee_dev_1235", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 36, "end": 38}, "args": [{"role": "Date", "text": "月6日", "start": 9, "end": 12}]}]}
+{"id": "cmnee_dev_1236", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1237", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1238", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1239", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1240", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1241", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 238, "end": 240}, "args": []}]}
+{"id": "cmnee_dev_1242", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1243", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1244", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1245", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1246", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1247", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1248", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "署", "start": 208, "end": 209}, "args": []}]}
+{"id": "cmnee_dev_1249", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 399, "end": 401}, "args": [{"role": "Date", "text": "年年底", "start": 396, "end": 399}]}]}
+{"id": "cmnee_dev_1250", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1251", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 32, "end": 34}, "args": [{"role": "Object", "text": "加拿大", "start": 29, "end": 32}, {"role": "Materials", "text": "MK-48 Mod 7 先进技术鱼雷升级组件以及相关设备", "start": 37, "end": 65}]}]}
+{"id": "cmnee_dev_1252", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 120, "end": 122}, "args": []}]}
+{"id": "cmnee_dev_1253", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1254", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1255", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1256", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1257", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 32, "end": 34}, "args": [{"role": "Object", "text": "印度尼西亚", "start": 27, "end": 32}, {"role": "Materials", "text": "豹2A6主战坦克", "start": 37, "end": 45}]}]}
+{"id": "cmnee_dev_1258", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 25, "end": 27}, "args": [{"role": "Subject", "text": "波音公司", "start": 18, "end": 22}, {"role": "Materials", "text": "波音737-900ER延程型窄体客机", "start": 32, "end": 50}]}]}
+{"id": "cmnee_dev_1259", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1260", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 25, "end": 27}, "args": []}]}
+{"id": "cmnee_dev_1261", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 40, "end": 42}, "args": [{"role": "Subject", "text": "雷声和康斯堡公司", "start": 0, "end": 8}, {"role": "Object", "text": "军", "start": 39, "end": 40}, {"role": "Materials", "text": "打击导弹", "start": 44, "end": 48}]}]}
+{"id": "cmnee_dev_1262", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 78, "end": 80}, "args": [{"role": "Subject", "text": "雷声公司", "start": 54, "end": 58}, {"role": "Object", "text": "美国海军以及盟军海军", "start": 80, "end": 90}, {"role": "Materials", "text": "斯盾导弹防御系统使用的标准2导弹", "start": 92, "end": 108}]}]}
+{"id": "cmnee_dev_1263", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1264", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 56, "end": 58}, "args": [{"role": "Subject", "text": "美国核", "start": 11, "end": 14}]}]}
+{"id": "cmnee_dev_1265", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1266", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 137, "end": 139}, "args": [{"role": "Subject", "text": "洛克希德・马丁加拿大公司", "start": 0, "end": 12}, {"role": "Materials", "text": "理系统", "start": 98, "end": 101}, {"role": "Date", "text": "0年～2022年", "start": 129, "end": 137}, {"role": "Materials", "text": "海军雷达系统", "start": 278, "end": 284}]}]}
+{"id": "cmnee_dev_1267", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1268", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1269", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1270", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 15, "end": 17}, "args": []}]}
+{"id": "cmnee_dev_1271", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1272", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 26, "end": 28}, "args": [{"role": "Subject", "text": "BAE系统公司", "start": 0, "end": 7}, {"role": "Equipment", "text": "-221先进防御系统", "start": 13, "end": 23}]}]}
+{"id": "cmnee_dev_1273", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 8, "end": 10}, "args": [{"role": "Date", "text": "2005年9月", "start": 0, "end": 7}]}]}
+{"id": "cmnee_dev_1274", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 281, "end": 283}, "args": []}]}
+{"id": "cmnee_dev_1275", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 274, "end": 276}, "args": [{"role": "Subject", "text": "英国轻武器训练系统公司", "start": 0, "end": 11}, {"role": "Subject", "text": "伯・博福斯动力公司", "start": 15, "end": 24}, {"role": "Object", "text": "英国国防部", "start": 269, "end": 274}, {"role": "Materials", "text": "训练系统", "start": 282, "end": 286}]}]}
+{"id": "cmnee_dev_1276", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1277", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1278", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 50, "end": 52}, "args": [{"role": "Subject", "text": "波音-贝尔公司", "start": 29, "end": 36}, {"role": "Object", "text": "美国空军特种作战司令部", "start": 39, "end": 50}, {"role": "Materials", "text": "作战构型的CV-22鱼鹰倾转旋翼机", "start": 56, "end": 73}]}]}
+{"id": "cmnee_dev_1279", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 55, "end": 57}, "args": [{"role": "Subject", "text": "力公司", "start": 11, "end": 14}, {"role": "Materials", "text": "勤保障", "start": 58, "end": 61}]}]}
+{"id": "cmnee_dev_1280", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1281", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1282", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1283", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 69, "end": 71}, "args": [{"role": "Subject", "text": "洛克希德?马丁公", "start": 0, "end": 8}, {"role": "Date", "text": "2009年", "start": 305, "end": 310}]}]}
+{"id": "cmnee_dev_1284", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 80, "end": 82}, "args": [{"role": "Subject", "text": "英国海军", "start": 3, "end": 7}, {"role": "Date", "text": "5月11日", "start": 8, "end": 13}, {"role": "Location", "text": "阿拉伯海举", "start": 14, "end": 19}]}]}
+{"id": "cmnee_dev_1285", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "署", "start": 13, "end": 14}, "args": [{"role": "Subject", "text": "美国陆军", "start": 0, "end": 4}, {"role": "Object", "text": "驻伊拉克部队部", "start": 6, "end": 13}]}]}
+{"id": "cmnee_dev_1286", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 123, "end": 125}, "args": []}]}
+{"id": "cmnee_dev_1287", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 12, "end": 14}, "args": [{"role": "Subject", "text": "EADS公司", "start": 0, "end": 6}, {"role": "Object", "text": "芬兰空军", "start": 8, "end": 12}, {"role": "Materials", "text": "NH90直升机的首套任务规划地面站系统原型机", "start": 18, "end": 40}]}]}
+{"id": "cmnee_dev_1288", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1289", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1290", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1291", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1292", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 61, "end": 63}, "args": [{"role": "Subject", "text": "信系统公司", "start": 18, "end": 23}, {"role": "Object", "text": "美国海军陆战队", "start": 26, "end": 33}, {"role": "Materials", "text": "43套无线点对点链路系统", "start": 63, "end": 75}]}]}
+{"id": "cmnee_dev_1293", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1294", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 145, "end": 147}, "args": []}]}
+{"id": "cmnee_dev_1295", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 65, "end": 67}, "args": [{"role": "Subject", "text": "ltrali", "start": 1, "end": 7}, {"role": "Subject", "text": "atteries", "start": 11, "end": 19}, {"role": "Object", "text": "英军", "start": 63, "end": 65}, {"role": "Materials", "text": "phie热成像器", "start": 69, "end": 77}]}]}
+{"id": "cmnee_dev_1296", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1297", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1298", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1299", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 17, "end": 19}, "args": [{"role": "Subject", "text": "洛・马公司", "start": 0, "end": 5}, {"role": "Object", "text": "美国海军", "start": 19, "end": 23}, {"role": "Materials", "text": "・伯克级驱逐舰", "start": 36, "end": 43}, {"role": "Date", "text": "2007年", "start": 373, "end": 378}]}]}
+{"id": "cmnee_dev_1300", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1301", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 34, "end": 36}, "args": [{"role": "Subject", "text": "希德・马丁公", "start": 11, "end": 17}, {"role": "Object", "text": "英军", "start": 32, "end": 34}, {"role": "Materials", "text": "多管发射火箭系统、升级工具、备件以及", "start": 36, "end": 54}, {"role": "Materials", "text": "MLRS M270B1发射器和制导单体火箭", "start": 64, "end": 85}]}]}
+{"id": "cmnee_dev_1302", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 356, "end": 358}, "args": [{"role": "Date", "text": "2010年", "start": 349, "end": 354}, {"role": "Object", "text": "美国海军", "start": 359, "end": 363}]}]}
+{"id": "cmnee_dev_1303", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1304", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 15, "end": 17}, "args": [{"role": "Object", "text": "美国陆军", "start": 0, "end": 4}, {"role": "Object", "text": "伊拉克和阿富汗的部队", "start": 5, "end": 15}, {"role": "Materials", "text": "配备WANScaler加速器技术的移动卫星通信系统", "start": 17, "end": 42}]}]}
+{"id": "cmnee_dev_1305", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1306", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 76, "end": 78}, "args": []}]}
+{"id": "cmnee_dev_1307", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 11, "end": 13}, "args": [{"role": "Subject", "text": "美国空军", "start": 0, "end": 4}, {"role": "Location", "text": "加利福尼亚州范登堡空军基地", "start": 14, "end": 27}, {"role": "Materials", "text": "监视及安全", "start": 36, "end": 41}, {"role": "Materials", "text": "76直升机", "start": 47, "end": 52}]}]}
+{"id": "cmnee_dev_1308", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1309", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 37, "end": 39}, "args": [{"role": "Subject", "text": "印海军科", "start": 1, "end": 5}, {"role": "Object", "text": "印海军", "start": 39, "end": 42}]}]}
+{"id": "cmnee_dev_1310", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1311", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 95, "end": 97}, "args": [{"role": "Materials", "text": "动狙击手系统", "start": 30, "end": 36}, {"role": "Date", "text": "2007年11月", "start": 82, "end": 90}]}]}
+{"id": "cmnee_dev_1312", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1313", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 144, "end": 146}, "args": [{"role": "Materials", "text": "MK57垂直发", "start": 19, "end": 26}]}]}
+{"id": "cmnee_dev_1314", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 59, "end": 61}, "args": [{"role": "Equipment", "text": "核潜艇诺", "start": 9, "end": 13}]}]}
+{"id": "cmnee_dev_1315", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1316", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 57, "end": 59}, "args": [{"role": "Subject", "text": "罗马研究公司", "start": 0, "end": 6}, {"role": "Object", "text": "美国海军", "start": 28, "end": 32}, {"role": "Object", "text": "美国海军计算机和通信站", "start": 46, "end": 57}]}]}
+{"id": "cmnee_dev_1317", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 94, "end": 96}, "args": []}]}
+{"id": "cmnee_dev_1318", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1319", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 33, "end": 35}, "args": []}]}
+{"id": "cmnee_dev_1320", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1321", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 35, "end": 37}, "args": []}]}
+{"id": "cmnee_dev_1322", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 16, "end": 18}, "args": [{"role": "Materials", "text": "告警服务", "start": 56, "end": 60}]}]}
+{"id": "cmnee_dev_1323", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1324", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1325", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "署", "start": 55, "end": 56}, "args": [{"role": "Equipment", "text": "C Block 52+战", "start": 27, "end": 39}, {"role": "Date", "text": "2010年3月前", "start": 217, "end": 225}]}]}
+{"id": "cmnee_dev_1326", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 61, "end": 63}, "args": [{"role": "Materials", "text": "持机载战场通信节点系统", "start": 69, "end": 80}]}]}
+{"id": "cmnee_dev_1327", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1328", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1329", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 161, "end": 163}, "args": []}]}
+{"id": "cmnee_dev_1330", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "署", "start": 79, "end": 80}, "args": [{"role": "Materials", "text": "N/PRC-117G多频带便携无线电系统、附件工具、遥控和卫星", "start": 35, "end": 66}]}]}
+{"id": "cmnee_dev_1331", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 207, "end": 209}, "args": [{"role": "Subject", "text": "美国空军", "start": 44, "end": 48}, {"role": "Date", "text": "2012年", "start": 199, "end": 204}, {"role": "Object", "text": "美国空军", "start": 238, "end": 242}, {"role": "Materials", "text": "MALD采购资金", "start": 248, "end": 256}, {"role": "Materials", "text": "MALD", "start": 280, "end": 284}]}]}
+{"id": "cmnee_dev_1332", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 29, "end": 31}, "args": []}]}
+{"id": "cmnee_dev_1333", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 55, "end": 57}, "args": []}]}
+{"id": "cmnee_dev_1334", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 10, "end": 12}, "args": []}]}
+{"id": "cmnee_dev_1335", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 68, "end": 70}, "args": [{"role": "Subject", "text": "俄罗斯直升机公司", "start": 0, "end": 8}, {"role": "Object", "text": "air公司", "start": 63, "end": 68}, {"role": "Materials", "text": "-171", "start": 74, "end": 78}, {"role": "Materials", "text": "米-8AMT基础", "start": 80, "end": 88}]}]}
+{"id": "cmnee_dev_1336", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 34, "end": 36}, "args": [{"role": "Subject", "text": "斯国际通信和信息技术公司", "start": 2, "end": 14}, {"role": "Object", "text": "美国军", "start": 19, "end": 22}, {"role": "Materials", "text": "猎鹰II AN/PRC-150高频背负式电台", "start": 36, "end": 58}]}]}
+{"id": "cmnee_dev_1337", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 6, "end": 8}, "args": [{"role": "Subject", "text": "雷神公司", "start": 0, "end": 4}, {"role": "Materials", "text": "多枚AGM-154联合防区外武器", "start": 12, "end": 28}]}]}
+{"id": "cmnee_dev_1338", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1339", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1340", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 28, "end": 30}, "args": [{"role": "Subject", "text": "美国海军", "start": 19, "end": 23}]}]}
+{"id": "cmnee_dev_1341", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 33, "end": 35}, "args": [{"role": "Subject", "text": "BAE系统公司", "start": 0, "end": 7}, {"role": "Object", "text": "英国皇家海军克莱德号巡逻舰", "start": 20, "end": 33}]}]}
+{"id": "cmnee_dev_1342", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1343", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1344", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 30, "end": 32}, "args": [{"role": "Subject", "text": "美国空军", "start": 2, "end": 6}]}]}
+{"id": "cmnee_dev_1345", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1346", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1347", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 17, "end": 19}, "args": [{"role": "Subject", "text": "雷声公司导弹系统公司", "start": 0, "end": 10}, {"role": "Date", "text": "2010年", "start": 11, "end": 16}, {"role": "Materials", "text": "型海麻雀导弹366枚", "start": 21, "end": 31}]}]}
+{"id": "cmnee_dev_1348", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 249, "end": 251}, "args": []}]}
+{"id": "cmnee_dev_1349", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1350", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1351", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1352", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试射", "start": 54, "end": 56}, "args": [{"role": "Date", "text": "2018年9月16日至18日", "start": 0, "end": 14}, {"role": "Subject", "text": "美国海军第五舰队第55联合特遣", "start": 15, "end": 30}, {"role": "Equipment", "text": "导弹和舰炮", "start": 35, "end": 40}]}]}
+{"id": "cmnee_dev_1353", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1354", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1355", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1356", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1357", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 22, "end": 24}, "args": []}]}
+{"id": "cmnee_dev_1358", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1359", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1360", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 318, "end": 320}, "args": [{"role": "Date", "text": "2015年", "start": 312, "end": 317}]}]}
+{"id": "cmnee_dev_1361", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1362", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "署", "start": 214, "end": 215}, "args": []}]}
+{"id": "cmnee_dev_1363", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1364", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1365", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1366", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 46, "end": 48}, "args": [{"role": "Subject", "text": "美国海军", "start": 0, "end": 4}, {"role": "Equipment", "text": "无人潜航器", "start": 16, "end": 21}, {"role": "Subject", "text": "海军", "start": 21, "end": 23}, {"role": "Equipment", "text": "创新样", "start": 23, "end": 26}, {"role": "Location", "text": "海军联盟主办的海空天展会", "start": 29, "end": 41}, {"role": "Date", "text": "2016年", "start": 212, "end": 217}, {"role": "Location", "text": "FSF-1海", "start": 218, "end": 224}, {"role": "Location", "text": "国家度假会", "start": 421, "end": 426}]}]}
+{"id": "cmnee_dev_1367", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1368", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1369", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 13, "end": 15}, "args": [{"role": "Date", "text": "0日", "start": 102, "end": 104}]}]}
+{"id": "cmnee_dev_1370", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1371", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1372", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 132, "end": 134}, "args": [{"role": "Subject", "text": "American Shipping公司", "start": 11, "end": 30}, {"role": "Object", "text": "美海军海上补给司令部", "start": 32, "end": 42}]}]}
+{"id": "cmnee_dev_1373", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1374", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 56, "end": 58}, "args": []}]}
+{"id": "cmnee_dev_1375", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 34, "end": 36}, "args": [{"role": "Date", "text": "2013年", "start": 120, "end": 125}]}]}
+{"id": "cmnee_dev_1376", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1377", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 32, "end": 34}, "args": [{"role": "Object", "text": "潜艇部队", "start": 28, "end": 32}]}]}
+{"id": "cmnee_dev_1378", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 9, "end": 11}, "args": []}]}
+{"id": "cmnee_dev_1379", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 145, "end": 147}, "args": []}]}
+{"id": "cmnee_dev_1380", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 17, "end": 19}, "args": []}]}
+{"id": "cmnee_dev_1381", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1382", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1383", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1384", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1385", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1386", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 37, "end": 39}, "args": [{"role": "Subject", "text": "诺斯罗普・格鲁曼公司", "start": 0, "end": 10}, {"role": "Equipment", "text": "NING G4型先进瞄准吊舱", "start": 15, "end": 29}]}]}
+{"id": "cmnee_dev_1387", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1388", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1389", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "演示", "start": 61, "end": 63}, "args": [{"role": "Subject", "text": "陆军通信电子司", "start": 21, "end": 28}, {"role": "Date", "text": "2001年4", "start": 256, "end": 262}, {"role": "Subject", "text": "中央司", "start": 266, "end": 269}, {"role": "Date", "text": "2003", "start": 281, "end": 285}]}]}
+{"id": "cmnee_dev_1390", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 266, "end": 268}, "args": [{"role": "Date", "text": "2月16日", "start": 0, "end": 5}]}]}
+{"id": "cmnee_dev_1391", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1392", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1393", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1394", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 101, "end": 103}, "args": [{"role": "Subject", "text": "C激光公司", "start": 27, "end": 32}, {"role": "Subject", "text": "诺斯罗普・格鲁曼公司", "start": 35, "end": 45}, {"role": "Location", "text": "州圣何塞举办的西部光子学展览会", "start": 82, "end": 97}]}]}
+{"id": "cmnee_dev_1395", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1396", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 33, "end": 35}, "args": [{"role": "Location", "text": "北试验基地", "start": 11, "end": 16}]}]}
+{"id": "cmnee_dev_1397", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 63, "end": 65}, "args": []}]}
+{"id": "cmnee_dev_1398", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 46, "end": 48}, "args": [{"role": "Subject", "text": "美海军", "start": 0, "end": 3}, {"role": "Date", "text": "2017年8月22日", "start": 4, "end": 14}, {"role": "Equipment", "text": "战斗舰科罗纳多号发射捕鲸叉Block 1C导弹", "start": 22, "end": 45}, {"role": "Date", "text": "2016", "start": 116, "end": 120}]}]}
+{"id": "cmnee_dev_1399", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 37, "end": 39}, "args": [{"role": "Date", "text": "10月29日", "start": 0, "end": 6}, {"role": "Subject", "text": "美国陆军研发与工程司", "start": 7, "end": 17}, {"role": "Equipment", "text": "列模块化主动防护系统", "start": 27, "end": 37}, {"role": "Materials", "text": "动防护系统基", "start": 79, "end": 85}]}]}
+{"id": "cmnee_dev_1400", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 260, "end": 262}, "args": [{"role": "Subject", "text": "诺斯罗普•格鲁曼公司", "start": 11, "end": 21}, {"role": "Equipment", "text": "车辆主动防护系统", "start": 60, "end": 68}, {"role": "Subject", "text": "诺斯罗普", "start": 129, "end": 133}]}]}
+{"id": "cmnee_dev_1401", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 25, "end": 27}, "args": [{"role": "Subject", "text": "意大利DRASS公司", "start": 0, "end": 10}, {"role": "Object", "text": "国海军", "start": 22, "end": 25}, {"role": "Materials", "text": "紧凑型、经济型的潜艇方案", "start": 27, "end": 39}, {"role": "Location", "text": "尔摩", "start": 80, "end": 82}]}]}
+{"id": "cmnee_dev_1402", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1403", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 64, "end": 66}, "args": [{"role": "Subject", "text": "诺斯罗普・格鲁曼公司", "start": 20, "end": 30}, {"role": "Location", "text": "弹靶场", "start": 51, "end": 54}, {"role": "Subject", "text": "诺斯罗普・格", "start": 72, "end": 78}]}]}
+{"id": "cmnee_dev_1404", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1405", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1406", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 146, "end": 148}, "args": [{"role": "Subject", "text": "美国海军", "start": 0, "end": 4}]}]}
+{"id": "cmnee_dev_1407", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 110, "end": 112}, "args": [{"role": "Date", "text": "月22日至24日", "start": 21, "end": 29}]}]}
+{"id": "cmnee_dev_1408", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 21, "end": 23}, "args": [{"role": "Subject", "text": "美国", "start": 3, "end": 5}, {"role": "Subject", "text": "导弹防御司", "start": 10, "end": 15}]}]}
+{"id": "cmnee_dev_1409", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测", "start": 69, "end": 70}, "args": [{"role": "Subject", "text": "诺・格公司", "start": 0, "end": 5}, {"role": "Subject", "text": "海军系统商业", "start": 8, "end": 14}, {"role": "Equipment", "text": "N/AQS-24水雷探测系统", "start": 53, "end": 67}]}]}
+{"id": "cmnee_dev_1410", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 41, "end": 43}, "args": [{"role": "Subject", "text": "波音公司", "start": 0, "end": 4}, {"role": "Equipment", "text": "术电台系统", "start": 18, "end": 23}]}]}
+{"id": "cmnee_dev_1411", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "演示", "start": 22, "end": 24}, "args": [{"role": "Equipment", "text": "III型无人机", "start": 15, "end": 22}, {"role": "Location", "text": "尼亚Dam", "start": 279, "end": 284}]}]}
+{"id": "cmnee_dev_1412", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 45, "end": 47}, "args": []}]}
+{"id": "cmnee_dev_1413", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1414", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 64, "end": 66}, "args": [{"role": "Date", "text": "22日", "start": 2, "end": 5}, {"role": "Subject", "text": "美", "start": 6, "end": 7}, {"role": "Equipment", "text": "-37B试验空间飞行器", "start": 37, "end": 48}]}]}
+{"id": "cmnee_dev_1415", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 54, "end": 56}, "args": [{"role": "Subject", "text": "塞莱斯伽利略公司", "start": 28, "end": 36}]}]}
+{"id": "cmnee_dev_1416", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1417", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1418", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 18, "end": 20}, "args": [{"role": "Subject", "text": "古德里奇公司", "start": 0, "end": 6}, {"role": "Date", "text": "2011年4月11日至14日", "start": 53, "end": 67}, {"role": "Location", "text": "美国科泉市", "start": 68, "end": 73}, {"role": "Equipment", "text": "太空-1卫星模型", "start": 100, "end": 108}]}]}
+{"id": "cmnee_dev_1419", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 37, "end": 39}, "args": [{"role": "Date", "text": "今年5月23日至6月3日", "start": 1, "end": 13}, {"role": "Location", "text": "利桑那州瓦丘卡堡", "start": 14, "end": 22}, {"role": "Subject", "text": "雷神公司", "start": 33, "end": 37}]}]}
+{"id": "cmnee_dev_1420", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 210, "end": 212}, "args": [{"role": "Subject", "text": "俄罗斯联合造船公司和国防产品出口公司", "start": 0, "end": 18}, {"role": "Object", "text": "利亚海军", "start": 49, "end": 53}, {"role": "Materials", "text": "虎级轻护", "start": 64, "end": 68}, {"role": "Location", "text": "际海事防务展", "start": 202, "end": 208}]}]}
+{"id": "cmnee_dev_1421", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 35, "end": 37}, "args": [{"role": "Subject", "text": "通用动力公司", "start": 0, "end": 6}]}]}
+{"id": "cmnee_dev_1422", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "评估", "start": 40, "end": 42}, "args": [{"role": "Subject", "text": "美国雷声公司", "start": 0, "end": 6}, {"role": "Equipment", "text": "打击战斗机", "start": 17, "end": 22}]}]}
+{"id": "cmnee_dev_1423", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 171, "end": 173}, "args": []}]}
+{"id": "cmnee_dev_1424", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 129, "end": 131}, "args": [{"role": "Subject", "text": "俄罗斯苏霍伊飞机制造公司", "start": 0, "end": 12}, {"role": "Equipment", "text": "型苏-35S侧卫-E多用途战斗机", "start": 31, "end": 47}]}]}
+{"id": "cmnee_dev_1425", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试射", "start": 30, "end": 32}, "args": [{"role": "Equipment", "text": "双模硫磺石导弹", "start": 0, "end": 7}, {"role": "Date", "text": "2012年6月25日", "start": 8, "end": 18}, {"role": "Equipment", "text": "攻击快", "start": 25, "end": 28}]}]}
+{"id": "cmnee_dev_1426", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 43, "end": 45}, "args": [{"role": "Subject", "text": "美国空军与雷神公司", "start": 0, "end": 9}, {"role": "Equipment", "text": "GBU-53/B小直径炸弹II与F-35联合攻击机", "start": 14, "end": 39}]}]}
+{"id": "cmnee_dev_1427", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 40, "end": 42}, "args": [{"role": "Subject", "text": "BAE系统公司和洛•马公司", "start": 0, "end": 13}, {"role": "Equipment", "text": "系列155毫米远程对陆攻击弹药制导飞", "start": 21, "end": 39}]}]}
+{"id": "cmnee_dev_1428", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 64, "end": 66}, "args": [{"role": "Date", "text": "2001年11月3", "start": 9, "end": 18}, {"role": "Subject", "text": "美国空军", "start": 23, "end": 27}, {"role": "Location", "text": "新墨西哥白沙导弹试验场", "start": 30, "end": 41}, {"role": "Equipment", "text": "新型AGM-86D常规空射巡航导弹", "start": 44, "end": 61}]}]}
+{"id": "cmnee_dev_1429", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1430", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1431", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 367, "end": 369}, "args": [{"role": "Subject", "text": "葡萄牙海军", "start": 0, "end": 5}]}]}
+{"id": "cmnee_dev_1432", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试", "start": 20, "end": 21}, "args": [{"role": "Subject", "text": "印度", "start": 0, "end": 2}, {"role": "Equipment", "text": "新型塔尔沃号导弹护卫舰", "start": 4, "end": 15}]}]}
+{"id": "cmnee_dev_1433", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 36, "end": 38}, "args": [{"role": "Subject", "text": "美国海军", "start": 2, "end": 6}, {"role": "Subject", "text": "音公司", "start": 10, "end": 13}, {"role": "Equipment", "text": "84N鱼叉Block2+反舰导弹的实弹", "start": 17, "end": 36}]}]}
+{"id": "cmnee_dev_1434", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1435", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 231, "end": 233}, "args": [{"role": "Object", "text": "美国陆军", "start": 91, "end": 95}]}]}
+{"id": "cmnee_dev_1436", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1437", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 61, "end": 63}, "args": [{"role": "Subject", "text": "德国亨索尔特公司", "start": 23, "end": 31}, {"role": "Equipment", "text": "新型机载多任务监视雷达PrecISR", "start": 38, "end": 56}, {"role": "Subject", "text": "etiQ公司", "start": 129, "end": 135}, {"role": "Materials", "text": "ISR 1000雷", "start": 143, "end": 152}]}]}
+{"id": "cmnee_dev_1438", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1439", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1440", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 22, "end": 24}, "args": [{"role": "Subject", "text": "雷神公司", "start": 0, "end": 4}]}]}
+{"id": "cmnee_dev_1441", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 55, "end": 57}, "args": [{"role": "Subject", "text": "国诺贝尔公司和Verseidag-Indutex公司", "start": 1, "end": 27}, {"role": "Materials", "text": "装药武器", "start": 61, "end": 65}]}]}
+{"id": "cmnee_dev_1442", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 25, "end": 27}, "args": [{"role": "Subject", "text": "波音公司", "start": 0, "end": 4}, {"role": "Equipment", "text": "光末制导的联合直接攻击弹药", "start": 10, "end": 23}, {"role": "Date", "text": "2007年", "start": 203, "end": 208}]}]}
+{"id": "cmnee_dev_1443", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 82, "end": 84}, "args": [{"role": "Equipment", "text": "攻击战斗机", "start": 64, "end": 69}]}]}
+{"id": "cmnee_dev_1444", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 30, "end": 32}, "args": [{"role": "Equipment", "text": "塔-2机器人准备", "start": 15, "end": 23}, {"role": "Date", "text": "今年年", "start": 24, "end": 27}]}]}
+{"id": "cmnee_dev_1445", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1446", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1447", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 236, "end": 238}, "args": []}]}
+{"id": "cmnee_dev_1448", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "发射", "start": 30, "end": 32}, "args": [{"role": "Subject", "text": "雷声公司", "start": 0, "end": 4}]}]}
+{"id": "cmnee_dev_1449", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 24, "end": 26}, "args": [{"role": "Subject", "text": "雷声公司", "start": 0, "end": 4}, {"role": "Equipment", "text": "新型陶式导弹", "start": 7, "end": 13}, {"role": "Location", "text": "美国红石兵工厂", "start": 14, "end": 21}]}]}
+{"id": "cmnee_dev_1450", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1451", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 128, "end": 130}, "args": [{"role": "Date", "text": "023", "start": 112, "end": 115}, {"role": "Materials", "text": "战略打击武器系统", "start": 159, "end": 167}]}]}
+{"id": "cmnee_dev_1452", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 35, "end": 37}, "args": [{"role": "Date", "text": "8月18日", "start": 0, "end": 5}, {"role": "Subject", "text": "美军", "start": 6, "end": 8}, {"role": "Location", "text": "加利福尼亚州圣尼古拉斯岛对战斧陆地", "start": 9, "end": 26}, {"role": "Equipment", "text": "攻击巡航导弹", "start": 26, "end": 32}]}]}
+{"id": "cmnee_dev_1453", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 28, "end": 30}, "args": [{"role": "Subject", "text": "美国陆军对芬兰帕特里亚公司", "start": 0, "end": 13}, {"role": "Equipment", "text": "新型尼莫迫击炮系统", "start": 16, "end": 25}]}]}
+{"id": "cmnee_dev_1454", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1455", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 45, "end": 47}, "args": [{"role": "Subject", "text": "lk3工程研", "start": 14, "end": 20}, {"role": "Subject", "text": "诺格公司", "start": 28, "end": 32}]}]}
+{"id": "cmnee_dev_1456", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 75, "end": 77}, "args": [{"role": "Subject", "text": "美国陆军", "start": 38, "end": 42}]}]}
+{"id": "cmnee_dev_1457", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 260, "end": 262}, "args": [{"role": "Equipment", "text": "新型S-500防空导弹系统近", "start": 3, "end": 17}, {"role": "Location", "text": "斯京亚尔靶场", "start": 21, "end": 27}, {"role": "Date", "text": "2025年", "start": 255, "end": 260}]}]}
+{"id": "cmnee_dev_1458", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1459", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1460", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1461", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 39, "end": 41}, "args": [{"role": "Equipment", "text": "PAWS系统", "start": 0, "end": 6}]}]}
+{"id": "cmnee_dev_1462", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 67, "end": 69}, "args": [{"role": "Location", "text": "南加利福尼亚州美国海", "start": 1, "end": 11}, {"role": "Subject", "text": "军空中系统司", "start": 11, "end": 17}, {"role": "Subject", "text": "雷声公司", "start": 28, "end": 32}, {"role": "Equipment", "text": "术战斧巡航导弹代号为DT-7的第三次技", "start": 43, "end": 62}]}]}
+{"id": "cmnee_dev_1463", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 62, "end": 64}, "args": [{"role": "Subject", "text": "美国波音公司", "start": 0, "end": 6}, {"role": "Equipment", "text": "巡航导弹弹体技术验证", "start": 23, "end": 33}, {"role": "Date", "text": "2005年底或2006年", "start": 43, "end": 55}]}]}
+{"id": "cmnee_dev_1464", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 26, "end": 28}, "args": [{"role": "Subject", "text": "俄罗斯苏霍伊公司", "start": 0, "end": 8}, {"role": "Equipment", "text": "-25SMK强击机", "start": 16, "end": 25}]}]}
+{"id": "cmnee_dev_1465", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1466", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1467", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 156, "end": 158}, "args": [{"role": "Subject", "text": "洛克希德・马丁公司", "start": 15, "end": 24}]}]}
+{"id": "cmnee_dev_1468", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 67, "end": 69}, "args": [{"role": "Subject", "text": "美国哈里斯公司", "start": 0, "end": 7}]}]}
+{"id": "cmnee_dev_1469", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 44, "end": 46}, "args": [{"role": "Subject", "text": "美国洛克希德•马丁公司导弹与火控分", "start": 0, "end": 17}]}]}
+{"id": "cmnee_dev_1470", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 25, "end": 27}, "args": [{"role": "Subject", "text": "波音公司", "start": 0, "end": 4}]}]}
+{"id": "cmnee_dev_1471", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 80, "end": 82}, "args": [{"role": "Subject", "text": "美国国防", "start": 0, "end": 4}, {"role": "Subject", "text": "美国", "start": 13, "end": 15}]}]}
+{"id": "cmnee_dev_1472", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 42, "end": 44}, "args": [{"role": "Subject", "text": "洛克希德・马丁公司", "start": 0, "end": 9}, {"role": "Equipment", "text": "F-16战斗机", "start": 35, "end": 42}]}]}
+{"id": "cmnee_dev_1473", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1474", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 50, "end": 52}, "args": [{"role": "Subject", "text": "美国洛克希德・马丁公司", "start": 8, "end": 19}, {"role": "Equipment", "text": "强型爆破战斗", "start": 28, "end": 34}, {"role": "Equipment", "text": "体式战斗部制导火箭弹", "start": 37, "end": 47}]}]}
+{"id": "cmnee_dev_1475", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 32, "end": 34}, "args": [{"role": "Date", "text": "9月5日", "start": 0, "end": 4}, {"role": "Subject", "text": "美国海军对雷声公司", "start": 5, "end": 14}, {"role": "Equipment", "text": "-6增程防空导 弹", "start": 17, "end": 26}]}]}
+{"id": "cmnee_dev_1476", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1477", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 76, "end": 78}, "args": [{"role": "Subject", "text": "洛克西德・马丁公司", "start": 19, "end": 28}, {"role": "Subject", "text": "火力控制分部", "start": 31, "end": 37}, {"role": "Equipment", "text": "射系统的精确攻击导弹", "start": 60, "end": 70}]}]}
+{"id": "cmnee_dev_1478", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 43, "end": 45}, "args": [{"role": "Date", "text": "月26日和27日", "start": 1, "end": 9}, {"role": "Subject", "text": "普・惠公司", "start": 10, "end": 15}, {"role": "Equipment", "text": "动机装备F-35闪电-II飞机", "start": 21, "end": 36}]}]}
+{"id": "cmnee_dev_1479", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 34, "end": 36}, "args": [{"role": "Subject", "text": "洛克希德・马丁公司", "start": 0, "end": 9}, {"role": "Equipment", "text": "光电瞄准系统", "start": 21, "end": 27}]}]}
+{"id": "cmnee_dev_1480", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "评估", "start": 57, "end": 59}, "args": [{"role": "Subject", "text": "诺斯罗普・格鲁曼公司", "start": 0, "end": 10}, {"role": "Subject", "text": "美国海军陆战队", "start": 11, "end": 18}, {"role": "Subject", "text": "格公司", "start": 23, "end": 26}, {"role": "Equipment", "text": "空作业导", "start": 45, "end": 49}]}]}
+{"id": "cmnee_dev_1481", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 4, "end": 6}, "args": []}]}
+{"id": "cmnee_dev_1482", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 29, "end": 31}, "args": [{"role": "Subject", "text": "美国海军", "start": 0, "end": 4}, {"role": "Date", "text": "11月17日", "start": 14, "end": 20}, {"role": "Equipment", "text": "扫描鹰无人机", "start": 23, "end": 29}]}]}
+{"id": "cmnee_dev_1483", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1484", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 93, "end": 95}, "args": [{"role": "Date", "text": "2011年", "start": 82, "end": 87}]}]}
+{"id": "cmnee_dev_1485", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 62, "end": 64}, "args": [{"role": "Location", "text": "加州中国湖靶场", "start": 3, "end": 10}, {"role": "Subject", "text": "美国海军", "start": 24, "end": 28}, {"role": "Equipment", "text": "两架AV-8B鹞式战斗机", "start": 43, "end": 55}, {"role": "Subject", "text": "军陆战队", "start": 96, "end": 100}, {"role": "Subject", "text": "克希德・马丁公", "start": 102, "end": 109}]}]}
+{"id": "cmnee_dev_1486", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 46, "end": 48}, "args": [{"role": "Subject", "text": "以色列航空工业公司", "start": 0, "end": 9}, {"role": "Equipment", "text": "巴拉克－1舰载点防御系统", "start": 12, "end": 24}]}]}
+{"id": "cmnee_dev_1487", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 28, "end": 30}, "args": [{"role": "Date", "text": "1月15日", "start": 0, "end": 5}, {"role": "Location", "text": "中国湖的美国海军空战中心", "start": 9, "end": 21}]}]}
+{"id": "cmnee_dev_1488", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1489", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 65, "end": 67}, "args": [{"role": "Subject", "text": "波音公司", "start": 0, "end": 4}, {"role": "Materials", "text": "小直径炸弹的机械和电子器件、试验设备", "start": 67, "end": 85}]}]}
+{"id": "cmnee_dev_1490", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1491", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 244, "end": 246}, "args": [{"role": "Subject", "text": "美国TRW公司", "start": 23, "end": 30}]}]}
+{"id": "cmnee_dev_1492", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1493", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 48, "end": 50}, "args": [{"role": "Date", "text": "月17日", "start": 1, "end": 5}, {"role": "Location", "text": "州尤马靶", "start": 11, "end": 15}, {"role": "Subject", "text": "洛克希德・马丁公司", "start": 17, "end": 26}]}]}
+{"id": "cmnee_dev_1494", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 288, "end": 290}, "args": [{"role": "Materials", "text": "MOD 2战术激光系统", "start": 53, "end": 64}]}]}
+{"id": "cmnee_dev_1495", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 83, "end": 85}, "args": [{"role": "Subject", "text": "美国雷神公司和洛克希德・马丁公司的合资企业标枪公司", "start": 32, "end": 57}, {"role": "Location", "text": "罗里达州的格林空军基地对标枪导弹", "start": 61, "end": 77}]}]}
+{"id": "cmnee_dev_1496", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "署", "start": 17, "end": 18}, "args": [{"role": "Date", "text": "2013年7月1日", "start": 0, "end": 9}, {"role": "Location", "text": "装备总", "start": 14, "end": 17}, {"role": "Equipment", "text": "巡航导弹", "start": 26, "end": 30}]}]}
+{"id": "cmnee_dev_1497", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 27, "end": 29}, "args": [{"role": "Date", "text": "2021年", "start": 0, "end": 5}, {"role": "Location", "text": "阿布扎比国际地面防务展", "start": 5, "end": 16}, {"role": "Subject", "text": "阿联酋亚达斯公司", "start": 19, "end": 27}]}]}
+{"id": "cmnee_dev_1498", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 36, "end": 38}, "args": [{"role": "Equipment", "text": "座KEPD 350远程", "start": 13, "end": 24}]}]}
+{"id": "cmnee_dev_1499", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1500", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 153, "end": 155}, "args": [{"role": "Subject", "text": "美国空军和空中国民警卫队", "start": 0, "end": 12}, {"role": "Equipment", "text": "C-130攻击型部署使用头盔提示系统", "start": 37, "end": 55}, {"role": "Date", "text": "29日至8月3日", "start": 135, "end": 143}]}]}
+{"id": "cmnee_dev_1501", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1502", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1503", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1504", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1505", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1506", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1507", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 51, "end": 53}, "args": [{"role": "Subject", "text": "英国海军", "start": 16, "end": 20}]}]}
+{"id": "cmnee_dev_1508", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 63, "end": 65}, "args": [{"role": "Subject", "text": "美国空军", "start": 40, "end": 44}, {"role": "Equipment", "text": "武器系统", "start": 108, "end": 112}]}]}
+{"id": "cmnee_dev_1509", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 240, "end": 242}, "args": []}]}
+{"id": "cmnee_dev_1510", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1511", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1512", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 34, "end": 36}, "args": [{"role": "Subject", "text": "波音公司", "start": 0, "end": 4}, {"role": "Equipment", "text": "瞄准吊舱", "start": 22, "end": 26}, {"role": "Location", "text": "加州爱德华兹空军基地", "start": 40, "end": 50}]}]}
+{"id": "cmnee_dev_1513", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试射", "start": 43, "end": 45}, "args": [{"role": "Date", "text": "月9日", "start": 20, "end": 23}, {"role": "Equipment", "text": "新型M-51弹道导弹", "start": 30, "end": 40}]}]}
+{"id": "cmnee_dev_1514", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试射", "start": 44, "end": 46}, "args": [{"role": "Subject", "text": "法国国防部", "start": 11, "end": 16}, {"role": "Date", "text": "1月9日", "start": 22, "end": 26}, {"role": "Equipment", "text": "新型M-51弹道导弹", "start": 31, "end": 41}, {"role": "Location", "text": "西洋南海岸", "start": 64, "end": 69}]}]}
+{"id": "cmnee_dev_1515", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1516", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1517", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "估", "start": 55, "end": 56}, "args": []}]}
+{"id": "cmnee_dev_1518", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 48, "end": 50}, "args": [{"role": "Subject", "text": "美国陆", "start": 0, "end": 3}]}]}
+{"id": "cmnee_dev_1519", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1520", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1521", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 281, "end": 283}, "args": [{"role": "Subject", "text": "德国宇航中心", "start": 0, "end": 6}, {"role": "Date", "text": "2022年", "start": 268, "end": 273}]}]}
+{"id": "cmnee_dev_1522", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1523", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1524", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 30, "end": 32}, "args": [{"role": "Subject", "text": "美国ThinKom 公司", "start": 0, "end": 12}, {"role": "Object", "text": "美国陆军装甲旅战斗队动中通试", "start": 13, "end": 27}, {"role": "Materials", "text": "相控阵卫星终端", "start": 32, "end": 39}, {"role": "Subject", "text": "用动力公司", "start": 190, "end": 195}, {"role": "Date", "text": "2023", "start": 423, "end": 427}]}]}
+{"id": "cmnee_dev_1525", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1526", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 61, "end": 63}, "args": [{"role": "Subject", "text": "美国海军陆战队", "start": 22, "end": 29}, {"role": "Equipment", "text": "MTU发动机", "start": 40, "end": 46}]}]}
+{"id": "cmnee_dev_1527", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 39, "end": 41}, "args": [{"role": "Subject", "text": "雷神公司和阿连特技术公司", "start": 0, "end": 12}, {"role": "Equipment", "text": "固体转向与姿态控制系统", "start": 19, "end": 30}]}]}
+{"id": "cmnee_dev_1528", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 40, "end": 42}, "args": []}]}
+{"id": "cmnee_dev_1529", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 29, "end": 31}, "args": [{"role": "Subject", "text": "美国特种作战司", "start": 0, "end": 7}, {"role": "Equipment", "text": "新型MC-130W的机", "start": 15, "end": 26}, {"role": "Equipment", "text": "PS制导", "start": 40, "end": 44}, {"role": "Materials", "text": "力支援", "start": 62, "end": 65}]}]}
+{"id": "cmnee_dev_1530", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 176, "end": 178}, "args": [{"role": "Date", "text": "2012年12月", "start": 168, "end": 176}]}]}
+{"id": "cmnee_dev_1531", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1532", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1533", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1534", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 53, "end": 55}, "args": [{"role": "Subject", "text": "欧洲导弹集团德国分公", "start": 11, "end": 21}, {"role": "Materials", "text": "MEOS II IR光", "start": 182, "end": 193}]}]}
+{"id": "cmnee_dev_1535", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 43, "end": 45}, "args": [{"role": "Date", "text": "2016年6月2～5日", "start": 0, "end": 11}, {"role": "Location", "text": "阿斯塔纳举", "start": 13, "end": 18}, {"role": "Location", "text": "萨克斯坦国际防务展", "start": 21, "end": 30}, {"role": "Subject", "text": "土耳其MKE公司", "start": 32, "end": 40}]}]}
+{"id": "cmnee_dev_1536", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1537", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 159, "end": 161}, "args": [{"role": "Equipment", "text": "弹射击、机动性", "start": 144, "end": 151}]}]}
+{"id": "cmnee_dev_1538", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1539", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 27, "end": 29}, "args": [{"role": "Materials", "text": "足够浓缩铀用于制造核武器", "start": 38, "end": 50}]}]}
+{"id": "cmnee_dev_1540", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1541", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1542", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1543", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 16, "end": 18}, "args": [{"role": "Subject", "text": "诺・格公司", "start": 0, "end": 5}, {"role": "Equipment", "text": "-8B火力侦察兵垂直起降战术无人", "start": 35, "end": 51}, {"role": "Date", "text": "月19日", "start": 207, "end": 211}, {"role": "Subject", "text": "海岸警卫队", "start": 266, "end": 271}]}]}
+{"id": "cmnee_dev_1544", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 23, "end": 25}, "args": [{"role": "Subject", "text": "BAE系统公司", "start": 0, "end": 7}, {"role": "Date", "text": "2012年", "start": 10, "end": 15}, {"role": "Location", "text": "非洲航空防务展", "start": 15, "end": 22}]}]}
+{"id": "cmnee_dev_1545", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 18, "end": 20}, "args": [{"role": "Date", "text": "2013年8月10日", "start": 0, "end": 10}]}]}
+{"id": "cmnee_dev_1546", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1547", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 22, "end": 24}, "args": [{"role": "Date", "text": "2016年", "start": 1, "end": 6}, {"role": "Location", "text": "法国防务展", "start": 6, "end": 11}, {"role": "Subject", "text": "以色列军事工业公司", "start": 13, "end": 22}, {"role": "Equipment", "text": "型铁拳系统", "start": 31, "end": 36}]}]}
+{"id": "cmnee_dev_1548", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1549", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 32, "end": 34}, "args": [{"role": "Date", "text": "2017年", "start": 6, "end": 11}, {"role": "Location", "text": "国际防务", "start": 11, "end": 15}, {"role": "Subject", "text": "BAE系统公司", "start": 25, "end": 32}]}]}
+{"id": "cmnee_dev_1550", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1551", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 93, "end": 95}, "args": [{"role": "Subject", "text": "兰尼翁集团与乌克兰装甲公司", "start": 4, "end": 17}]}]}
+{"id": "cmnee_dev_1552", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 35, "end": 37}, "args": [{"role": "Subject", "text": "美国海军", "start": 0, "end": 4}, {"role": "Equipment", "text": "训练支", "start": 17, "end": 20}, {"role": "Date", "text": "18日", "start": 23, "end": 26}, {"role": "Location", "text": "克港", "start": 32, "end": 34}]}]}
+{"id": "cmnee_dev_1553", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1554", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 25, "end": 27}, "args": [{"role": "Subject", "text": "Elbit系统公司", "start": 0, "end": 9}]}]}
+{"id": "cmnee_dev_1555", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 334, "end": 336}, "args": [{"role": "Subject", "text": "英国BAE系统公", "start": 10, "end": 18}, {"role": "Location", "text": "务展", "start": 331, "end": 333}]}]}
+{"id": "cmnee_dev_1556", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 30, "end": 32}, "args": [{"role": "Subject", "text": "deciBel研究公司", "start": 0, "end": 11}]}]}
+{"id": "cmnee_dev_1557", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1558", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1559", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1560", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 29, "end": 31}, "args": [{"role": "Subject", "text": "AZ国防技术与安全公司", "start": 5, "end": 16}, {"role": "Materials", "text": "高级单兵便携式遥控系统", "start": 31, "end": 42}]}]}
+{"id": "cmnee_dev_1561", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1562", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测", "start": 103, "end": 104}, "args": [{"role": "Object", "text": "国海军", "start": 85, "end": 88}]}]}
+{"id": "cmnee_dev_1563", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "演示", "start": 11, "end": 13}, "args": []}]}
+{"id": "cmnee_dev_1564", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 64, "end": 66}, "args": [{"role": "Subject", "text": "美国空军", "start": 0, "end": 4}, {"role": "Date", "text": "0月2日", "start": 14, "end": 18}, {"role": "Location", "text": "福尼亚州爱德华兹空军基", "start": 21, "end": 32}, {"role": "Equipment", "text": "-35 雷电II战斗机", "start": 51, "end": 62}]}]}
+{"id": "cmnee_dev_1565", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 376, "end": 378}, "args": [{"role": "Subject", "text": "以色列埃尔比特公司", "start": 22, "end": 31}, {"role": "Object", "text": "美国军", "start": 32, "end": 35}]}]}
+{"id": "cmnee_dev_1566", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 38, "end": 40}, "args": [{"role": "Subject", "text": "雷神公司", "start": 0, "end": 4}, {"role": "Materials", "text": "度视景", "start": 43, "end": 46}]}]}
+{"id": "cmnee_dev_1567", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1568", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 63, "end": 65}, "args": [{"role": "Object", "text": "国防和商业用户", "start": 56, "end": 63}]}]}
+{"id": "cmnee_dev_1569", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1570", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试", "start": 69, "end": 70}, "args": [{"role": "Date", "text": "8日至10月2日", "start": 37, "end": 45}, {"role": "Subject", "text": "美国海岸警卫队", "start": 46, "end": 53}, {"role": "Date", "text": "1月初", "start": 162, "end": 165}, {"role": "Date", "text": "2009年5月8日", "start": 294, "end": 303}]}]}
+{"id": "cmnee_dev_1571", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 36, "end": 38}, "args": [{"role": "Subject", "text": "美国海军", "start": 0, "end": 4}, {"role": "Date", "text": "9月3日和4日", "start": 5, "end": 12}, {"role": "Equipment", "text": "三叉戟IID5潜射战略导弹", "start": 19, "end": 32}]}]}
+{"id": "cmnee_dev_1572", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试射", "start": 48, "end": 50}, "args": [{"role": "Subject", "text": "美国国家核军", "start": 0, "end": 6}, {"role": "Date", "text": "2007年", "start": 68, "end": 73}]}]}
+{"id": "cmnee_dev_1573", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "示", "start": 48, "end": 49}, "args": [{"role": "Subject", "text": "由", "start": 14, "end": 15}, {"role": "Subject", "text": "泰利斯公司和澳大利亚科学与", "start": 15, "end": 28}, {"role": "Equipment", "text": "告警机", "start": 39, "end": 42}]}]}
+{"id": "cmnee_dev_1574", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 41, "end": 43}, "args": [{"role": "Subject", "text": "诺斯罗普・格鲁门公司", "start": 0, "end": 10}, {"role": "Subject", "text": "伯航空系统公司", "start": 14, "end": 21}, {"role": "Materials", "text": "商用货架产品LCR-100姿态和航向参考系统", "start": 43, "end": 65}, {"role": "Date", "text": "2012年3", "start": 194, "end": 200}]}]}
+{"id": "cmnee_dev_1575", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 87, "end": 89}, "args": [{"role": "Subject", "text": "美国瑞通公司", "start": 47, "end": 53}]}]}
+{"id": "cmnee_dev_1576", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1577", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 35, "end": 37}, "args": [{"role": "Subject", "text": "印度", "start": 13, "end": 15}, {"role": "Location", "text": "东部海岸", "start": 16, "end": 20}, {"role": "Equipment", "text": "中程弹道导弹", "start": 29, "end": 35}]}]}
+{"id": "cmnee_dev_1578", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 47, "end": 49}, "args": [{"role": "Subject", "text": "美国核军", "start": 0, "end": 4}, {"role": "Subject", "text": "洛斯阿拉莫 斯国家", "start": 11, "end": 20}, {"role": "Equipment", "text": "武器部件实体模型的双视点", "start": 30, "end": 42}]}]}
+{"id": "cmnee_dev_1579", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1580", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 72, "end": 74}, "args": [{"role": "Subject", "text": "俄罗斯科学家及军事工程师", "start": 22, "end": 34}, {"role": "Location", "text": "印度东海岸的Chandipur山脉", "start": 37, "end": 54}, {"role": "Equipment", "text": "SA-8壁虎低空地空导弹", "start": 57, "end": 69}]}]}
+{"id": "cmnee_dev_1581", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 362, "end": 364}, "args": [{"role": "Subject", "text": "美国Agiltron公", "start": 0, "end": 11}, {"role": "Materials", "text": "纤连接器", "start": 230, "end": 234}]}]}
+{"id": "cmnee_dev_1582", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 50, "end": 52}, "args": [{"role": "Subject", "text": "阿连特技术系统公司", "start": 0, "end": 9}, {"role": "Equipment", "text": "NASA猎户座乘员探", "start": 14, "end": 24}, {"role": "Equipment", "text": "器发射异常中断系统的全尺寸姿态控制发动机", "start": 27, "end": 47}, {"role": "Date", "text": "月15日", "start": 59, "end": 63}]}]}
+{"id": "cmnee_dev_1583", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 42, "end": 44}, "args": [{"role": "Subject", "text": "俄罗斯国家射频委员", "start": 0, "end": 9}, {"role": "Date", "text": "12月", "start": 11, "end": 14}, {"role": "Location", "text": "俄罗斯空军机场", "start": 18, "end": 25}, {"role": "Equipment", "text": "新型近距无线电导航系统设", "start": 27, "end": 39}]}]}
+{"id": "cmnee_dev_1584", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1585", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 153, "end": 155}, "args": []}]}
+{"id": "cmnee_dev_1586", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1587", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1588", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验验", "start": 16, "end": 19}, "args": [{"role": "Subject", "text": "诺•格公司", "start": 0, "end": 5}]}]}
+{"id": "cmnee_dev_1589", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1590", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 140, "end": 142}, "args": [{"role": "Subject", "text": "线航空公司", "start": 4, "end": 9}]}]}
+{"id": "cmnee_dev_1591", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 43, "end": 45}, "args": [{"role": "Subject", "text": "洛・马公司", "start": 0, "end": 5}, {"role": "Location", "text": "州白沙导弹靶场", "start": 10, "end": 17}, {"role": "Equipment", "text": "强型PAC-3导弹的战术弹道导弹", "start": 23, "end": 39}]}]}
+{"id": "cmnee_dev_1592", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1593", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1594", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1595", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 52, "end": 54}, "args": [{"role": "Subject", "text": "alileo公", "start": 19, "end": 26}, {"role": "Materials", "text": "新一代ECLIPSE指示跟踪器和160型红外对抗激光器", "start": 54, "end": 81}, {"role": "Materials", "text": "示跟踪器", "start": 316, "end": 320}]}]}
+{"id": "cmnee_dev_1596", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1597", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 42, "end": 44}, "args": [{"role": "Subject", "text": "通用武器技术产品公司", "start": 25, "end": 35}, {"role": "Object", "text": "波音公司", "start": 38, "end": 42}, {"role": "Materials", "text": "F-15宽带天线罩", "start": 47, "end": 56}, {"role": "Date", "text": "2011年4月", "start": 404, "end": 411}]}]}
+{"id": "cmnee_dev_1598", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1599", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 63, "end": 65}, "args": [{"role": "Subject", "text": "美", "start": 3, "end": 4}, {"role": "Subject", "text": "Galileo公司和诺斯罗普・格鲁曼公司", "start": 14, "end": 34}, {"role": "Equipment", "text": "ECLIPSE新型红外对抗系统", "start": 39, "end": 54}]}]}
+{"id": "cmnee_dev_1600", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1601", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 99, "end": 101}, "args": [{"role": "Date", "text": "2011年", "start": 52, "end": 57}]}]}
+{"id": "cmnee_dev_1602", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 36, "end": 38}, "args": [{"role": "Equipment", "text": "I导弹", "start": 19, "end": 22}]}]}
+{"id": "cmnee_dev_1603", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 71, "end": 73}, "args": []}]}
+{"id": "cmnee_dev_1604", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1605", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "射", "start": 30, "end": 31}, "args": [{"role": "Equipment", "text": "米诺陶-4火箭目", "start": 0, "end": 8}, {"role": "Date", "text": "月20日", "start": 13, "end": 17}, {"role": "Location", "text": "登堡空军基地", "start": 19, "end": 25}]}]}
+{"id": "cmnee_dev_1606", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1607", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 185, "end": 187}, "args": [{"role": "Subject", "text": "马尼亚空", "start": 1, "end": 5}]}]}
+{"id": "cmnee_dev_1608", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1609", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1610", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 44, "end": 46}, "args": [{"role": "Subject", "text": "雷声公司", "start": 0, "end": 4}, {"role": "Equipment", "text": "eaVue雷达――扩展使命能力版", "start": 13, "end": 29}, {"role": "Equipment", "text": "MQ-9捕食者无人机", "start": 30, "end": 40}]}]}
+{"id": "cmnee_dev_1611", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1612", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1613", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1614", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 35, "end": 37}, "args": [{"role": "Subject", "text": "阿莱尼亚・马基公司", "start": 11, "end": 20}]}]}
+{"id": "cmnee_dev_1615", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 42, "end": 44}, "args": [{"role": "Subject", "text": "阿莱尼亚・马基公司", "start": 0, "end": 9}, {"role": "Equipment", "text": "46喷气教练机", "start": 20, "end": 27}, {"role": "Equipment", "text": "新头盔显示器", "start": 31, "end": 37}]}]}
+{"id": "cmnee_dev_1616", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1617", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1618", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1619", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "海试", "start": 42, "end": 44}, "args": [{"role": "Subject", "text": "纳凡蒂亚船", "start": 0, "end": 5}, {"role": "Date", "text": "5月24日到6月2日", "start": 7, "end": 17}, {"role": "Location", "text": "西班牙海军生产的卡洛斯一世号两栖攻击舰", "start": 20, "end": 39}]}]}
+{"id": "cmnee_dev_1620", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1621", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1622", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1623", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 44, "end": 46}, "args": [{"role": "Subject", "text": "诺斯罗普•格鲁曼公司", "start": 0, "end": 10}, {"role": "Date", "text": "2010年6月21日", "start": 11, "end": 21}, {"role": "Equipment", "text": "-波段雷", "start": 31, "end": 35}]}]}
+{"id": "cmnee_dev_1624", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1625", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1626", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试验", "start": 193, "end": 196}, "args": []}]}
+{"id": "cmnee_dev_1627", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1628", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1629", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1630", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试", "start": 222, "end": 223}, "args": [{"role": "Date", "text": "月23日", "start": 1, "end": 5}, {"role": "Date", "text": "2010年晚些时", "start": 206, "end": 214}]}]}
+{"id": "cmnee_dev_1631", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 68, "end": 70}, "args": [{"role": "Subject", "text": "美国雷声公司", "start": 23, "end": 29}, {"role": "Date", "text": "2010年7月26日", "start": 30, "end": 40}, {"role": "Subject", "text": "克希德•马丁公司", "start": 97, "end": 105}, {"role": "Date", "text": "今年6月29日", "start": 114, "end": 121}]}]}
+{"id": "cmnee_dev_1632", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1633", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "验", "start": 125, "end": 126}, "args": [{"role": "Date", "text": "2008年", "start": 115, "end": 120}]}]}
+{"id": "cmnee_dev_1634", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 230, "end": 232}, "args": []}]}
+{"id": "cmnee_dev_1635", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1636", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1637", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 33, "end": 35}, "args": [{"role": "Subject", "text": "美国洛克希德・马丁公司", "start": 0, "end": 11}, {"role": "Equipment", "text": "5战斗机瞄准系统", "start": 14, "end": 22}, {"role": "Equipment", "text": "新型传感器", "start": 23, "end": 28}]}]}
+{"id": "cmnee_dev_1638", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 56, "end": 58}, "args": [{"role": "Subject", "text": "DRS声呐系统公司", "start": 0, "end": 9}, {"role": "Object", "text": "美国海军", "start": 35, "end": 39}, {"role": "Materials", "text": "拖曳式主动子系统", "start": 58, "end": 66}, {"role": "Date", "text": "2012年", "start": 89, "end": 94}]}]}
+{"id": "cmnee_dev_1639", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 67, "end": 69}, "args": [{"role": "Subject", "text": "美国陆军和洛克希德・马丁导弹火控公司", "start": 16, "end": 34}, {"role": "Location", "text": "西哥州白沙靶场", "start": 37, "end": 44}, {"role": "Equipment", "text": "制导型MLRS火箭弹的第二次弹", "start": 49, "end": 64}]}]}
+{"id": "cmnee_dev_1640", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 30, "end": 32}, "args": [{"role": "Object", "text": "海战斗舰", "start": 26, "end": 30}, {"role": "Materials", "text": "拖曳式主动声纳子系统", "start": 32, "end": 42}, {"role": "Date", "text": "2012财年", "start": 208, "end": 214}]}]}
+{"id": "cmnee_dev_1641", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 34, "end": 36}, "args": [{"role": "Subject", "text": "RS声纳系统公司", "start": 14, "end": 22}, {"role": "Object", "text": "美海军近海战斗舰", "start": 26, "end": 34}, {"role": "Materials", "text": "主动拖曳子系统", "start": 36, "end": 43}, {"role": "Date", "text": "2012年", "start": 224, "end": 229}]}]}
+{"id": "cmnee_dev_1642", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 259, "end": 261}, "args": [{"role": "Subject", "text": "美国通用动力公司", "start": 0, "end": 8}]}]}
+{"id": "cmnee_dev_1643", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 183, "end": 185}, "args": [{"role": "Subject", "text": "波音公司", "start": 0, "end": 4}]}]}
+{"id": "cmnee_dev_1644", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 19, "end": 21}, "args": [{"role": "Equipment", "text": "民兵III洲际弹道导弹的未装弹", "start": 2, "end": 17}, {"role": "Date", "text": "2010年9月15日凌晨3点01分至上午9点01分", "start": 32, "end": 57}, {"role": "Location", "text": "登堡", "start": 61, "end": 63}]}]}
+{"id": "cmnee_dev_1645", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1646", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 22, "end": 24}, "args": [{"role": "Subject", "text": "尼卡集团阿古斯塔韦斯特兰公司", "start": 6, "end": 20}, {"role": "Materials", "text": "新一代座舱显示系统的AW101直升机", "start": 42, "end": 60}, {"role": "Date", "text": "2009年10月", "start": 69, "end": 77}]}]}
+{"id": "cmnee_dev_1647", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1648", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 53, "end": 55}, "args": [{"role": "Subject", "text": "洛克希德・马丁公司", "start": 22, "end": 31}, {"role": "Equipment", "text": "光器红外搜索跟踪系统", "start": 40, "end": 50}]}]}
+{"id": "cmnee_dev_1649", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 75, "end": 77}, "args": [{"role": "Equipment", "text": "使用航天飞机", "start": 32, "end": 38}]}]}
+{"id": "cmnee_dev_1650", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1651", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1652", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1653", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1654", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1655", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 48, "end": 50}, "args": [{"role": "Subject", "text": "德里奇公司", "start": 33, "end": 38}]}]}
+{"id": "cmnee_dev_1656", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1657", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1658", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1659", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1660", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1661", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 39, "end": 41}, "args": [{"role": "Subject", "text": "BAE系统公司", "start": 0, "end": 7}, {"role": "Object", "text": "美国海军标准导弹项目", "start": 29, "end": 39}, {"role": "Materials", "text": "标准导弹", "start": 63, "end": 67}]}]}
+{"id": "cmnee_dev_1662", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 90, "end": 92}, "args": [{"role": "Subject", "text": "诺斯罗普・格鲁曼公司", "start": 0, "end": 10}, {"role": "Equipment", "text": "Mode S", "start": 65, "end": 71}]}]}
+{"id": "cmnee_dev_1663", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 42, "end": 44}, "args": [{"role": "Subject", "text": "美国特克斯特朗防务系统公司", "start": 0, "end": 13}, {"role": "Date", "text": "2月6日", "start": 15, "end": 19}, {"role": "Location", "text": "亚利桑那州尤马靶场", "start": 23, "end": 32}]}]}
+{"id": "cmnee_dev_1664", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1665", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 99, "end": 101}, "args": [{"role": "Subject", "text": "洛・马公司", "start": 0, "end": 5}, {"role": "Subject", "text": "・马公司", "start": 90, "end": 94}, {"role": "Materials", "text": "作战系统工程、舰", "start": 103, "end": 111}]}]}
+{"id": "cmnee_dev_1666", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1667", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 36, "end": 38}, "args": [{"role": "Subject", "text": "罗公司", "start": 16, "end": 19}, {"role": "Subject", "text": "国际公司", "start": 24, "end": 28}, {"role": "Materials", "text": "第二代FADEC用的实时仿真器", "start": 43, "end": 58}]}]}
+{"id": "cmnee_dev_1668", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 47, "end": 49}, "args": [{"role": "Subject", "text": "ATK公司", "start": 0, "end": 5}, {"role": "Object", "text": "美", "start": 22, "end": 23}, {"role": "Materials", "text": "热控制子系统", "start": 49, "end": 55}]}]}
+{"id": "cmnee_dev_1669", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1670", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 50, "end": 52}, "args": [{"role": "Subject", "text": "洲导弹", "start": 1, "end": 4}, {"role": "Date", "text": "2013年", "start": 45, "end": 50}, {"role": "Subject", "text": "洲导弹公司", "start": 67, "end": 72}]}]}
+{"id": "cmnee_dev_1671", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 29, "end": 31}, "args": [{"role": "Object", "text": "美国海军", "start": 17, "end": 21}, {"role": "Location", "text": "德克萨斯州圣", "start": 335, "end": 341}]}]}
+{"id": "cmnee_dev_1672", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 113, "end": 115}, "args": [{"role": "Materials", "text": "未来士兵系统组件", "start": 26, "end": 34}]}]}
+{"id": "cmnee_dev_1673", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1674", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1675", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1676", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1677", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 28, "end": 30}, "args": [{"role": "Subject", "text": "空客", "start": 0, "end": 2}, {"role": "Location", "text": "Filton工厂", "start": 7, "end": 15}]}]}
+{"id": "cmnee_dev_1678", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 118, "end": 120}, "args": [{"role": "Subject", "text": "美国阿连特技术系统公司", "start": 0, "end": 11}, {"role": "Subject", "text": "TK公司", "start": 85, "end": 89}]}]}
+{"id": "cmnee_dev_1679", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1680", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1681", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1682", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1683", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1684", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 70, "end": 72}, "args": [{"role": "Equipment", "text": "度光辉轻型战斗机", "start": 23, "end": 31}]}]}
+{"id": "cmnee_dev_1685", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 240, "end": 242}, "args": [{"role": "Subject", "text": "诺斯罗普・格鲁门公司", "start": 0, "end": 10}, {"role": "Equipment", "text": "UH -1N直升机", "start": 27, "end": 36}]}]}
+{"id": "cmnee_dev_1686", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1687", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1688", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1689", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "示", "start": 31, "end": 32}, "args": [{"role": "Equipment", "text": "微卫星", "start": 4, "end": 7}, {"role": "Equipment", "text": "SA猎户座", "start": 11, "end": 16}, {"role": "Location", "text": "亚轨", "start": 16, "end": 18}]}]}
+{"id": "cmnee_dev_1690", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 18, "end": 20}, "args": [{"role": "Subject", "text": "Aerojet公司", "start": 0, "end": 9}, {"role": "Materials", "text": "标准导弹Blk IIB拦截器的上升和转换阶段及姿态控制系统动力设备", "start": 28, "end": 61}]}]}
+{"id": "cmnee_dev_1691", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1692", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 37, "end": 39}, "args": [{"role": "Subject", "text": "雷神公司", "start": 17, "end": 21}, {"role": "Materials", "text": "指导", "start": 78, "end": 80}]}]}
+{"id": "cmnee_dev_1693", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 109, "end": 111}, "args": [{"role": "Subject", "text": "科学公司", "start": 2, "end": 6}, {"role": "Equipment", "text": "Star-2卫星", "start": 67, "end": 75}, {"role": "Subject", "text": "学公司", "start": 85, "end": 88}]}]}
+{"id": "cmnee_dev_1694", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 53, "end": 55}, "args": [{"role": "Subject", "text": "拉斐尔先进防御系统公司", "start": 0, "end": 11}, {"role": "Date", "text": "5月31日", "start": 17, "end": 22}, {"role": "Date", "text": "2011", "start": 23, "end": 27}, {"role": "Equipment", "text": "反导系统", "start": 42, "end": 46}]}]}
+{"id": "cmnee_dev_1695", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "验证试验", "start": 68, "end": 72}, "args": [{"role": "Subject", "text": "普・惠洛克达因公司", "start": 0, "end": 9}, {"role": "Equipment", "text": "NASA下一代载人", "start": 16, "end": 25}, {"role": "Equipment", "text": "-2X上面级发动机", "start": 33, "end": 42}, {"role": "Date", "text": "月", "start": 52, "end": 53}, {"role": "Location", "text": "斯坦尼斯太空中心", "start": 56, "end": 64}]}]}
+{"id": "cmnee_dev_1696", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 44, "end": 46}, "args": [{"role": "Date", "text": "2011年6月23日", "start": 0, "end": 10}, {"role": "Subject", "text": "美国", "start": 26, "end": 28}]}]}
+{"id": "cmnee_dev_1697", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1698", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 55, "end": 57}, "args": [{"role": "Subject", "text": "美国陆军", "start": 0, "end": 4}]}]}
+{"id": "cmnee_dev_1699", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1700", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 326, "end": 328}, "args": [{"role": "Subject", "text": "阿斯特里姆太空运输公司", "start": 0, "end": 11}, {"role": "Object", "text": "法国国防部", "start": 14, "end": 19}, {"role": "Date", "text": "2016年", "start": 154, "end": 159}, {"role": "Subject", "text": "特里姆公司", "start": 295, "end": 300}]}]}
+{"id": "cmnee_dev_1701", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 271, "end": 273}, "args": [{"role": "Object", "text": "美国海", "start": 38, "end": 41}, {"role": "Materials", "text": "od 2战术激光系统", "start": 53, "end": 63}, {"role": "Date", "text": "2010年", "start": 249, "end": 254}]}]}
+{"id": "cmnee_dev_1702", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1703", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 282, "end": 284}, "args": [{"role": "Subject", "text": "雷神公司", "start": 0, "end": 4}]}]}
+{"id": "cmnee_dev_1704", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1705", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 38, "end": 40}, "args": [{"role": "Subject", "text": "乌克兰Luch设", "start": 0, "end": 8}, {"role": "Date", "text": "2011年在5月17日", "start": 11, "end": 22}, {"role": "Equipment", "text": "尔反坦克导弹", "start": 29, "end": 35}]}]}
+{"id": "cmnee_dev_1706", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1707", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1708", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "示", "start": 31, "end": 32}, "args": [{"role": "Subject", "text": "诺・格公司", "start": 23, "end": 28}, {"role": "Materials", "text": "GMTI数据和SAR图", "start": 46, "end": 57}]}]}
+{"id": "cmnee_dev_1709", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 43, "end": 45}, "args": [{"role": "Subject", "text": "美国航空电子系统公司和GPS资源开发公司", "start": 0, "end": 20}, {"role": "Equipment", "text": "哨兵无线电台的空投", "start": 32, "end": 41}]}]}
+{"id": "cmnee_dev_1710", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 50, "end": 52}, "args": [{"role": "Subject", "text": "美国雷声公司与波音公司组", "start": 0, "end": 12}, {"role": "Subject", "text": "空对地导弹研制团队", "start": 16, "end": 25}, {"role": "Equipment", "text": "二轮联合空对地导弹单火箭发动机方", "start": 31, "end": 47}]}]}
+{"id": "cmnee_dev_1711", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1712", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1713", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 220, "end": 222}, "args": [{"role": "Subject", "text": "美国空军", "start": 0, "end": 4}]}]}
+{"id": "cmnee_dev_1714", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1715", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 32, "end": 34}, "args": [{"role": "Subject", "text": "萨博公司", "start": 0, "end": 4}, {"role": "Subject", "text": "美国sensi分公司", "start": 7, "end": 17}, {"role": "Object", "text": "美海军近海战斗舰项目", "start": 22, "end": 32}, {"role": "Materials", "text": "长颈鹿多任务海军监视雷达", "start": 36, "end": 48}]}]}
+{"id": "cmnee_dev_1716", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1717", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1718", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1719", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 95, "end": 97}, "args": [{"role": "Subject", "text": "俄罗斯东部", "start": 31, "end": 36}, {"role": "Equipment", "text": "战术侦察无人机", "start": 58, "end": 65}, {"role": "Equipment", "text": "A65姆斯塔-B 152毫米牵引榴弹炮", "start": 67, "end": 86}]}]}
+{"id": "cmnee_dev_1720", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 19, "end": 21}, "args": []}]}
+{"id": "cmnee_dev_1721", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 63, "end": 65}, "args": [{"role": "Subject", "text": "洛克希德・马丁公司", "start": 0, "end": 9}, {"role": "Location", "text": "华空军基地", "start": 18, "end": 23}, {"role": "Equipment", "text": "新型多用途杀伤性飞行器", "start": 44, "end": 55}]}]}
+{"id": "cmnee_dev_1722", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1723", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 45, "end": 47}, "args": [{"role": "Date", "text": "1月19日", "start": 0, "end": 5}, {"role": "Location", "text": "新", "start": 7, "end": 8}, {"role": "Location", "text": "墨西哥州白沙导弹靶场", "start": 8, "end": 18}, {"role": "Equipment", "text": "感器及弹药系统", "start": 25, "end": 32}, {"role": "Equipment", "text": "轮全程实弹", "start": 38, "end": 43}]}]}
+{"id": "cmnee_dev_1724", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 117, "end": 119}, "args": [{"role": "Date", "text": "2011年12月12日～2011年12月14日", "start": 11, "end": 34}, {"role": "Location", "text": "展会", "start": 104, "end": 106}, {"role": "Subject", "text": "国防工", "start": 112, "end": 115}, {"role": "Equipment", "text": "武器产品", "start": 123, "end": 127}, {"role": "Equipment", "text": "器和火炮系统、近程武器系统", "start": 132, "end": 145}]}]}
+{"id": "cmnee_dev_1725", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 17, "end": 19}, "args": [{"role": "Date", "text": "2月1日至11日", "start": 47, "end": 55}]}]}
+{"id": "cmnee_dev_1726", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 19, "end": 21}, "args": [{"role": "Subject", "text": "洛克希德•马丁公司", "start": 0, "end": 9}, {"role": "Location", "text": "加坡航展", "start": 14, "end": 18}]}]}
+{"id": "cmnee_dev_1727", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 82, "end": 84}, "args": [{"role": "Date", "text": "2012年5月", "start": 1, "end": 8}, {"role": "Location", "text": "洛伐克国际防务装备展", "start": 12, "end": 22}, {"role": "Subject", "text": "洛伐克EVPU公司", "start": 25, "end": 34}, {"role": "Equipment", "text": "新型30毫米TURRA 30遥控武器", "start": 35, "end": 53}, {"role": "Equipment", "text": "BMP-1履带式步兵战", "start": 67, "end": 78}]}]}
+{"id": "cmnee_dev_1728", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 58, "end": 60}, "args": [{"role": "Subject", "text": "由西班牙Indra公司", "start": 0, "end": 11}, {"role": "Date", "text": "月9日", "start": 45, "end": 48}, {"role": "Location", "text": "罗航空展", "start": 53, "end": 57}]}]}
+{"id": "cmnee_dev_1729", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 11, "end": 13}, "args": [{"role": "Location", "text": "范保罗航展", "start": 5, "end": 10}]}]}
+{"id": "cmnee_dev_1730", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 31, "end": 33}, "args": [{"role": "Subject", "text": "美国柯蒂斯赖特国防解决方案公司", "start": 0, "end": 15}, {"role": "Location", "text": "美国拉斯维加斯州国际直升机展", "start": 16, "end": 30}]}]}
+{"id": "cmnee_dev_1731", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 41, "end": 43}, "args": [{"role": "Date", "text": "月6日", "start": 1, "end": 4}, {"role": "Equipment", "text": "战术链的SAMP / T反战术弹道导弹成功", "start": 12, "end": 33}]}]}
+{"id": "cmnee_dev_1732", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1733", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 27, "end": 29}, "args": [{"role": "Location", "text": "巴西首都里约热内卢举", "start": 2, "end": 12}, {"role": "Location", "text": "巴西国际防务展览会", "start": 14, "end": 23}]}]}
+{"id": "cmnee_dev_1734", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 30, "end": 32}, "args": [{"role": "Subject", "text": "以色列埃尔比特系统公司的子公司埃利斯拉公司", "start": 0, "end": 21}, {"role": "Location", "text": "法国巴黎航展", "start": 23, "end": 29}, {"role": "Equipment", "text": "无人机系统", "start": 36, "end": 41}, {"role": "Equipment", "text": "防御电子战系统", "start": 43, "end": 50}]}]}
+{"id": "cmnee_dev_1735", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1736", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1737", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 26, "end": 28}, "args": [{"role": "Location", "text": "范堡罗国际航空展", "start": 4, "end": 12}, {"role": "Subject", "text": "瑞典萨博电子防务系统公司", "start": 14, "end": 26}]}]}
+{"id": "cmnee_dev_1738", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1739", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1740", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1741", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 58, "end": 60}, "args": [{"role": "Date", "text": "2014年10月28日", "start": 15, "end": 26}]}]}
+{"id": "cmnee_dev_1742", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 283, "end": 285}, "args": [{"role": "Subject", "text": "俄罗斯国防出口公司", "start": 0, "end": 9}, {"role": "Date", "text": "2015年", "start": 25, "end": 30}, {"role": "Location", "text": "国际海事防务", "start": 30, "end": 36}, {"role": "Location", "text": "海事防务展", "start": 276, "end": 281}]}]}
+{"id": "cmnee_dev_1743", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1744", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 27, "end": 29}, "args": [{"role": "Subject", "text": "音公", "start": 2, "end": 4}, {"role": "Subject", "text": "波音公司", "start": 23, "end": 27}]}]}
+{"id": "cmnee_dev_1745", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 45, "end": 47}, "args": [{"role": "Location", "text": "柏林航空", "start": 21, "end": 25}, {"role": "Subject", "text": "俄罗斯苏霍伊公司", "start": 35, "end": 43}]}]}
+{"id": "cmnee_dev_1746", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 258, "end": 260}, "args": [{"role": "Subject", "text": "通用动力公司", "start": 0, "end": 6}]}]}
+{"id": "cmnee_dev_1747", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 6, "end": 8}, "args": []}]}
+{"id": "cmnee_dev_1748", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1749", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1750", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展", "start": 43, "end": 44}, "args": [{"role": "Date", "text": "月25日", "start": 18, "end": 22}, {"role": "Location", "text": "本派出高规格代表队参加了本届柏林航", "start": 26, "end": 43}, {"role": "Equipment", "text": "川崎P-1海上巡逻机", "start": 49, "end": 59}]}]}
+{"id": "cmnee_dev_1751", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1752", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1753", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 116, "end": 118}, "args": [{"role": "Location", "text": "阿联酋首都阿布扎比国家展", "start": 22, "end": 34}, {"role": "Subject", "text": "国防科技工业局组织9家军贸公", "start": 44, "end": 58}, {"role": "Equipment", "text": "-600L多用途武器系统", "start": 122, "end": 134}, {"role": "Equipment", "text": "程反舰导弹武器", "start": 141, "end": 148}]}]}
+{"id": "cmnee_dev_1754", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 41, "end": 43}, "args": [{"role": "Subject", "text": "国皇家空军", "start": 26, "end": 31}, {"role": "Location", "text": "新加坡航展", "start": 35, "end": 40}, {"role": "Equipment", "text": "-5TH战斗", "start": 55, "end": 61}]}]}
+{"id": "cmnee_dev_1755", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 148, "end": 150}, "args": [{"role": "Subject", "text": "俄罗斯国防部", "start": 23, "end": 29}, {"role": "Subject", "text": "俄北方舰队", "start": 39, "end": 44}, {"role": "Subject", "text": "诺夫海军", "start": 47, "end": 51}, {"role": "Location", "text": "巴伦支海", "start": 58, "end": 62}, {"role": "Equipment", "text": "枚口径反潜导弹", "start": 73, "end": 80}]}]}
+{"id": "cmnee_dev_1756", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1757", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1758", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1759", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 46, "end": 48}, "args": [{"role": "Subject", "text": "诺格公司", "start": 2, "end": 6}, {"role": "Location", "text": "美国多地飞", "start": 39, "end": 44}]}]}
+{"id": "cmnee_dev_1760", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 151, "end": 153}, "args": [{"role": "Subject", "text": "德国亨索尔特公司", "start": 23, "end": 31}, {"role": "Equipment", "text": "新型无人机探测和规避雷达系统", "start": 36, "end": 50}]}]}
+{"id": "cmnee_dev_1761", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 67, "end": 69}, "args": [{"role": "Subject", "text": "俄罗斯国防出口公司", "start": 21, "end": 30}, {"role": "Equipment", "text": "Prima雷达", "start": 52, "end": 59}, {"role": "Equipment", "text": "模型", "start": 74, "end": 76}, {"role": "Location", "text": "国际防务展", "start": 87, "end": 92}]}]}
+{"id": "cmnee_dev_1762", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 298, "end": 300}, "args": []}]}
+{"id": "cmnee_dev_1763", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 13, "end": 15}, "args": [{"role": "Subject", "text": "莱茵金属公司", "start": 0, "end": 6}, {"role": "Location", "text": "本届防务展上", "start": 7, "end": 13}, {"role": "Equipment", "text": "门L51式130mm滑膛坦克炮技术演示样", "start": 17, "end": 37}]}]}
+{"id": "cmnee_dev_1764", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 28, "end": 30}, "args": [{"role": "Location", "text": "-2017国际军事技术论坛", "start": 3, "end": 16}, {"role": "Subject", "text": "俄罗斯", "start": 18, "end": 21}, {"role": "Equipment", "text": "用型工程保障", "start": 32, "end": 38}]}]}
+{"id": "cmnee_dev_1765", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 24, "end": 26}, "args": [{"role": "Date", "text": "2017年", "start": 1, "end": 6}, {"role": "Location", "text": "英国国际防务展", "start": 6, "end": 13}, {"role": "Subject", "text": "洛克希德•马丁公司", "start": 15, "end": 24}, {"role": "Equipment", "text": "者轻型无人机", "start": 29, "end": 35}, {"role": "Subject", "text": "国维尔斯研究", "start": 58, "end": 64}]}]}
+{"id": "cmnee_dev_1766", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 255, "end": 257}, "args": [{"role": "Object", "text": "美国陆军", "start": 32, "end": 36}]}]}
+{"id": "cmnee_dev_1767", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 34, "end": 36}, "args": [{"role": "Equipment", "text": "BVP M-80A步", "start": 12, "end": 22}]}]}
+{"id": "cmnee_dev_1768", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 22, "end": 24}, "args": [{"role": "Location", "text": "萨托里防务展", "start": 4, "end": 10}, {"role": "Subject", "text": "阿尔维斯・维克斯公司", "start": 12, "end": 22}]}]}
+{"id": "cmnee_dev_1769", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 23, "end": 25}, "args": [{"role": "Date", "text": "2004年", "start": 0, "end": 5}, {"role": "Location", "text": "AAD展览会", "start": 5, "end": 11}, {"role": "Subject", "text": "尼尔航空航天司", "start": 16, "end": 23}]}]}
+{"id": "cmnee_dev_1770", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 42, "end": 44}, "args": [{"role": "Date", "text": "2007年7月11~14日", "start": 0, "end": 13}, {"role": "Subject", "text": "俄罗斯无人驾驶系统公司", "start": 13, "end": 24}, {"role": "Location", "text": "吉尔举", "start": 27, "end": 30}, {"role": "Location", "text": "防卫-2007展会", "start": 32, "end": 41}, {"role": "Equipment", "text": "无人机", "start": 51, "end": 54}]}]}
+{"id": "cmnee_dev_1771", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 36, "end": 38}, "args": [{"role": "Date", "text": "2011年", "start": 6, "end": 11}, {"role": "Location", "text": "美国西部博览会", "start": 11, "end": 18}, {"role": "Subject", "text": "Falcon公司", "start": 20, "end": 28}]}]}
+{"id": "cmnee_dev_1772", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 63, "end": 65}, "args": [{"role": "Date", "text": "2011年", "start": 0, "end": 5}, {"role": "Date", "text": "2011年10月18日～2011年10月21日", "start": 16, "end": 39}, {"role": "Location", "text": "国巴黎", "start": 43, "end": 46}, {"role": "Subject", "text": "比利时FN赫斯塔尔公司", "start": 51, "end": 62}]}]}
+{"id": "cmnee_dev_1773", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 27, "end": 29}, "args": [{"role": "Subject", "text": "意大利奥托梅莱拉公司", "start": 0, "end": 10}, {"role": "Date", "text": "2013年", "start": 11, "end": 16}, {"role": "Location", "text": "土耳其国际防务展", "start": 16, "end": 24}]}]}
+{"id": "cmnee_dev_1774", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1775", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1776", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1777", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1778", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1779", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 56, "end": 58}, "args": [{"role": "Date", "text": "近日", "start": 0, "end": 2}, {"role": "Location", "text": "非洲航空航天与防务展", "start": 6, "end": 16}, {"role": "Location", "text": "南非茨瓦", "start": 17, "end": 21}, {"role": "Subject", "text": "中国北方工业公司", "start": 25, "end": 33}]}]}
+{"id": "cmnee_dev_1780", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1781", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1782", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 83, "end": 85}, "args": [{"role": "Date", "text": "月24日", "start": 12, "end": 16}, {"role": "Location", "text": "西哥航空展", "start": 21, "end": 26}, {"role": "Location", "text": "圣塔露西亚空军基地", "start": 34, "end": 43}, {"role": "Subject", "text": "国航空工业集团有限", "start": 52, "end": 61}]}]}
+{"id": "cmnee_dev_1783", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 25, "end": 27}, "args": [{"role": "Subject", "text": "美国阿连特技术系统公司", "start": 0, "end": 11}, {"role": "Date", "text": "2016年", "start": 12, "end": 17}, {"role": "Location", "text": "欧洲国际防务展", "start": 17, "end": 24}, {"role": "Equipment", "text": "W-25遥", "start": 33, "end": 38}]}]}
+{"id": "cmnee_dev_1784", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 26, "end": 28}, "args": [{"role": "Subject", "text": "法国EGA集团", "start": 0, "end": 7}, {"role": "Location", "text": "国国际防务展", "start": 19, "end": 25}]}]}
+{"id": "cmnee_dev_1785", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 239, "end": 241}, "args": [{"role": "Subject", "text": "克希德・马", "start": 203, "end": 208}, {"role": "Date", "text": "2015年3月", "start": 226, "end": 233}]}]}
+{"id": "cmnee_dev_1786", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 32, "end": 34}, "args": [{"role": "Date", "text": "月6-11日", "start": 89, "end": 95}]}]}
+{"id": "cmnee_dev_1787", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 39, "end": 41}, "args": [{"role": "Date", "text": "5日", "start": 4, "end": 6}, {"role": "Subject", "text": "TMD技术公司", "start": 32, "end": 39}]}]}
+{"id": "cmnee_dev_1788", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 23, "end": 25}, "args": [{"role": "Subject", "text": "俄科学", "start": 0, "end": 3}, {"role": "Equipment", "text": "微风无人机", "start": 17, "end": 22}]}]}
+{"id": "cmnee_dev_1789", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1790", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1791", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1792", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1793", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 46, "end": 48}, "args": [{"role": "Date", "text": "2017年5月9~12日", "start": 0, "end": 12}, {"role": "Location", "text": "伊斯坦布尔举", "start": 14, "end": 20}, {"role": "Date", "text": "2017年", "start": 22, "end": 27}, {"role": "Location", "text": "土耳其国际防务展", "start": 27, "end": 35}, {"role": "Subject", "text": "土耳其阿瑟尔桑公司", "start": 37, "end": 46}, {"role": "Equipment", "text": "新型ASYA外骨骼系统", "start": 53, "end": 64}]}]}
+{"id": "cmnee_dev_1794", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 36, "end": 38}, "args": [{"role": "Date", "text": "6月12～14日", "start": 3, "end": 11}, {"role": "Location", "text": "日本东京举办了一场国际防务展", "start": 12, "end": 26}, {"role": "Location", "text": "多武器", "start": 30, "end": 33}, {"role": "Location", "text": "商", "start": 35, "end": 36}]}]}
+{"id": "cmnee_dev_1795", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1796", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 22, "end": 24}, "args": [{"role": "Subject", "text": "美国轨道ATK公司", "start": 0, "end": 9}, {"role": "Date", "text": "2017", "start": 10, "end": 14}, {"role": "Location", "text": "波兰国际防务展", "start": 14, "end": 21}, {"role": "Equipment", "text": "AARGM导弹", "start": 25, "end": 32}]}]}
+{"id": "cmnee_dev_1797", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1798", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1799", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1800", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展", "start": 28, "end": 29}, "args": [{"role": "Date", "text": "2018年5月8日~10日", "start": 0, "end": 13}, {"role": "Subject", "text": "特种作战部队", "start": 18, "end": 24}, {"role": "Location", "text": "阿卜杜拉一世空军基地", "start": 32, "end": 42}, {"role": "Subject", "text": "俄罗斯国防产品出口公", "start": 48, "end": 58}, {"role": "Subject", "text": "俄罗斯国防产品出口公司", "start": 82, "end": 93}, {"role": "Subject", "text": "俄国防产品出口公司", "start": 199, "end": 208}]}]}
+{"id": "cmnee_dev_1801", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "发射", "start": 28, "end": 30}, "args": [{"role": "Subject", "text": "美国空军", "start": 0, "end": 4}, {"role": "Equipment", "text": "双LRASM", "start": 22, "end": 28}, {"role": "Location", "text": "利福尼亚州穆古角海上靶场", "start": 56, "end": 68}]}]}
+{"id": "cmnee_dev_1802", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 27, "end": 29}, "args": [{"role": "Equipment", "text": "新型匕首高超声速导弹正搭载图-22M3远程轰炸", "start": 1, "end": 24}]}]}
+{"id": "cmnee_dev_1803", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1804", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 30, "end": 32}, "args": [{"role": "Date", "text": "2018年", "start": 1, "end": 6}, {"role": "Location", "text": "英国范堡罗国际航空航天展览", "start": 6, "end": 19}, {"role": "Subject", "text": "英国钢岩技术公司", "start": 22, "end": 30}, {"role": "Equipment", "text": "无人机", "start": 35, "end": 38}]}]}
+{"id": "cmnee_dev_1805", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1806", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 30, "end": 32}, "args": [{"role": "Date", "text": "2019年10月15", "start": 0, "end": 10}, {"role": "Subject", "text": "BAE系统公司", "start": 11, "end": 18}, {"role": "Location", "text": "美国陆军协会年会上", "start": 19, "end": 28}, {"role": "Equipment", "text": "机器人", "start": 34, "end": 37}]}]}
+{"id": "cmnee_dev_1807", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 72, "end": 74}, "args": [{"role": "Subject", "text": "俄罗斯军方", "start": 60, "end": 65}, {"role": "Object", "text": "美国核", "start": 66, "end": 69}]}]}
+{"id": "cmnee_dev_1808", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "演示", "start": 29, "end": 31}, "args": [{"role": "Subject", "text": "微软公司", "start": 7, "end": 11}]}]}
+{"id": "cmnee_dev_1809", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 176, "end": 178}, "args": [{"role": "Subject", "text": "美国柯林斯航宇系统公", "start": 6, "end": 16}, {"role": "Date", "text": "2018年", "start": 156, "end": 161}, {"role": "Location", "text": "罗航空展", "start": 163, "end": 167}, {"role": "Subject", "text": "林斯公司", "start": 170, "end": 174}]}]}
+{"id": "cmnee_dev_1810", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1811", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1812", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1813", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 95, "end": 97}, "args": [{"role": "Subject", "text": "初创公司", "start": 36, "end": 40}]}]}
+{"id": "cmnee_dev_1814", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1815", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 229, "end": 231}, "args": [{"role": "Subject", "text": "美国波音公", "start": 0, "end": 5}, {"role": "Date", "text": "2019", "start": 116, "end": 120}, {"role": "Date", "text": "2019年9", "start": 152, "end": 158}]}]}
+{"id": "cmnee_dev_1816", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 37, "end": 39}, "args": [{"role": "Subject", "text": "韩国韩华防务公司", "start": 0, "end": 8}, {"role": "Equipment", "text": "-21赤背蜘蛛履带式步兵战车", "start": 15, "end": 29}]}]}
+{"id": "cmnee_dev_1817", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 38, "end": 40}, "args": [{"role": "Subject", "text": "俄罗斯国防出口公司", "start": 0, "end": 9}, {"role": "Date", "text": "2021年2月21日至25日", "start": 11, "end": 25}, {"role": "Location", "text": "举办的阿布扎比国际防务展", "start": 25, "end": 37}, {"role": "Equipment", "text": "无人机电子战系统", "start": 43, "end": 51}]}]}
+{"id": "cmnee_dev_1818", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 77, "end": 79}, "args": []}]}
+{"id": "cmnee_dev_1819", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 122, "end": 124}, "args": [{"role": "Equipment", "text": "SDM1 两栖轻型坦克", "start": 6, "end": 17}]}]}
+{"id": "cmnee_dev_1820", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 26, "end": 28}, "args": [{"role": "Subject", "text": "俄罗斯技术集团电子控股公司", "start": 0, "end": 13}, {"role": "Date", "text": "2021年", "start": 15, "end": 20}, {"role": "Location", "text": "莫斯科航展上", "start": 20, "end": 26}, {"role": "Equipment", "text": "-57战斗", "start": 32, "end": 37}]}]}
+{"id": "cmnee_dev_1821", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 49, "end": 51}, "args": [{"role": "Subject", "text": "美国空军", "start": 3, "end": 7}, {"role": "Equipment", "text": "-15C鹰式战斗机使用红外搜索与跟踪系统引导导弹", "start": 18, "end": 42}, {"role": "Equipment", "text": "实弹射击", "start": 45, "end": 49}]}]}
+{"id": "cmnee_dev_1822", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 48, "end": 50}, "args": [{"role": "Date", "text": "2021年8月22日至28日", "start": 0, "end": 14}, {"role": "Location", "text": "莫斯科举", "start": 16, "end": 20}, {"role": "Subject", "text": "俄罗斯战术导弹公司", "start": 39, "end": 48}]}]}
+{"id": "cmnee_dev_1823", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 190, "end": 192}, "args": []}]}
+{"id": "cmnee_dev_1824", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1825", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 75, "end": 77}, "args": [{"role": "Subject", "text": "美国洛克希德・马丁公司", "start": 33, "end": 44}, {"role": "Equipment", "text": "M270A1式多管火箭炮系统", "start": 49, "end": 63}, {"role": "Equipment", "text": "型发射器可靠性", "start": 66, "end": 73}, {"role": "Date", "text": "2001年5月", "start": 94, "end": 101}]}]}
+{"id": "cmnee_dev_1826", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 45, "end": 47}, "args": [{"role": "Subject", "text": "西班牙海军", "start": 0, "end": 5}, {"role": "Subject", "text": "国海军", "start": 14, "end": 17}, {"role": "Equipment", "text": "联合作战系统", "start": 35, "end": 41}]}]}
+{"id": "cmnee_dev_1827", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1828", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1829", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1830", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 35, "end": 37}, "args": [{"role": "Subject", "text": "以色列Elbit系统公司", "start": 0, "end": 12}, {"role": "Date", "text": "2005年", "start": 13, "end": 18}, {"role": "Location", "text": "土耳其举办的国际防务展", "start": 18, "end": 29}, {"role": "Location", "text": "拉国际防务展", "start": 400, "end": 406}]}]}
+{"id": "cmnee_dev_1831", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试射", "start": 185, "end": 187}, "args": [{"role": "Date", "text": "2006年", "start": 0, "end": 5}, {"role": "Location", "text": "北部普列谢茨克航天中", "start": 11, "end": 21}]}]}
+{"id": "cmnee_dev_1832", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1833", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 55, "end": 57}, "args": [{"role": "Equipment", "text": "-2A型反辐射导弹已", "start": 21, "end": 31}]}]}
+{"id": "cmnee_dev_1834", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 26, "end": 28}, "args": [{"role": "Subject", "text": "美国加利福尼亚州航宇环境公司", "start": 0, "end": 14}, {"role": "Location", "text": "本届法国萨托利防务展上", "start": 15, "end": 26}, {"role": "Equipment", "text": "Q-11大乌鸦无人机", "start": 30, "end": 40}]}]}
+{"id": "cmnee_dev_1835", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 23, "end": 25}, "args": [{"role": "Date", "text": "2006年", "start": 1, "end": 6}, {"role": "Location", "text": "欧洲萨托里防务展", "start": 6, "end": 14}, {"role": "Subject", "text": "南非迪奈尔公司", "start": 16, "end": 23}, {"role": "Equipment", "text": "新型NTW-20式20毫米反器材", "start": 27, "end": 43}]}]}
+{"id": "cmnee_dev_1836", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 207, "end": 209}, "args": [{"role": "Subject", "text": "美国海军", "start": 0, "end": 4}]}]}
+{"id": "cmnee_dev_1837", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展出", "start": 16, "end": 18}, "args": [{"role": "Subject", "text": "俄罗斯", "start": 0, "end": 3}, {"role": "Location", "text": "九届阿布扎比国际防务展", "start": 4, "end": 15}]}]}
+{"id": "cmnee_dev_1838", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1839", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1840", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1841", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 56, "end": 58}, "args": [{"role": "Equipment", "text": "-35歼击机", "start": 23, "end": 29}]}]}
+{"id": "cmnee_dev_1842", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 24, "end": 26}, "args": [{"role": "Date", "text": "2010年6月6日", "start": 1, "end": 10}, {"role": "Location", "text": "美国导弹防御局", "start": 10, "end": 17}, {"role": "Subject", "text": "诺斯罗普•格鲁门公司", "start": 29, "end": 39}, {"role": "Equipment", "text": "踪监视系统示范卫星", "start": 50, "end": 59}]}]}
+{"id": "cmnee_dev_1843", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 29, "end": 31}, "args": [{"role": "Subject", "text": "雷声/波音公司联合团队", "start": 2, "end": 13}, {"role": "Equipment", "text": "地导弹", "start": 21, "end": 24}]}]}
+{"id": "cmnee_dev_1844", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 125, "end": 127}, "args": [{"role": "Subject", "text": "波音公司", "start": 0, "end": 4}, {"role": "Date", "text": "2011年", "start": 132, "end": 137}]}]}
+{"id": "cmnee_dev_1845", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1846", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1847", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1848", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 28, "end": 30}, "args": []}]}
+{"id": "cmnee_dev_1849", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1850", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1851", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 91, "end": 93}, "args": [{"role": "Subject", "text": "诺斯罗普・格鲁曼公司", "start": 24, "end": 34}, {"role": "Subject", "text": "美国海军", "start": 35, "end": 39}]}]}
+{"id": "cmnee_dev_1852", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1853", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1854", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1855", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1856", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1857", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 38, "end": 40}, "args": [{"role": "Subject", "text": "Mercury计算机公司", "start": 0, "end": 12}, {"role": "Materials", "text": "视觉显示器", "start": 42, "end": 47}]}]}
+{"id": "cmnee_dev_1858", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "演示", "start": 48, "end": 50}, "args": [{"role": "Subject", "text": "弹和防御系统制造商Diehl BGT防务公司", "start": 11, "end": 33}, {"role": "Location", "text": "南非OTB测试靶场", "start": 34, "end": 43}, {"role": "Equipment", "text": "新型IRIS-T SLS短程防空系统", "start": 52, "end": 70}]}]}
+{"id": "cmnee_dev_1859", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1860", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 388, "end": 390}, "args": []}]}
+{"id": "cmnee_dev_1861", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 78, "end": 80}, "args": []}]}
+{"id": "cmnee_dev_1862", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 159, "end": 161}, "args": [{"role": "Date", "text": "2012年3月", "start": 143, "end": 150}]}]}
+{"id": "cmnee_dev_1863", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 47, "end": 49}, "args": [{"role": "Subject", "text": "美国海", "start": 0, "end": 3}]}]}
+{"id": "cmnee_dev_1864", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1865", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1866", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 88, "end": 90}, "args": [{"role": "Subject", "text": "洛马公司", "start": 2, "end": 6}, {"role": "Location", "text": "克萨斯州Dyess空军基地", "start": 25, "end": 38}, {"role": "Subject", "text": "美国空军", "start": 39, "end": 43}, {"role": "Equipment", "text": "架B-1B轰炸机", "start": 52, "end": 60}, {"role": "Location", "text": "穆古角海上试", "start": 63, "end": 69}, {"role": "Equipment", "text": "产型远程反舰导弹第", "start": 75, "end": 84}]}]}
+{"id": "cmnee_dev_1867", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1868", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 42, "end": 44}, "args": [{"role": "Subject", "text": "国防部", "start": 0, "end": 3}]}]}
+{"id": "cmnee_dev_1869", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 35, "end": 37}, "args": [{"role": "Subject", "text": "雷神导弹与防御公司", "start": 0, "end": 9}, {"role": "Equipment", "text": "非动能巡飞弹攻击无人机蜂群", "start": 19, "end": 32}]}]}
+{"id": "cmnee_dev_1870", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1871", "sent_id": "0", "events": [{"type": "Deploy", "trigger": {"text": "部署", "start": 205, "end": 207}, "args": [{"role": "Materials", "text": "-1B捕食者无人", "start": 54, "end": 62}, {"role": "Equipment", "text": "-9捕食者B无人", "start": 68, "end": 76}]}]}
+{"id": "cmnee_dev_1872", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1873", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "展示", "start": 59, "end": 61}, "args": [{"role": "Subject", "text": "刚石-安泰防空康采恩股份公司", "start": 28, "end": 42}, {"role": "Location", "text": "-2018国际军事技术论坛", "start": 45, "end": 58}, {"role": "Date", "text": "2018年", "start": 268, "end": 273}]}]}
+{"id": "cmnee_dev_1874", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1875", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 22, "end": 24}, "args": [{"role": "Subject", "text": "美国海", "start": 0, "end": 3}]}]}
+{"id": "cmnee_dev_1876", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 31, "end": 33}, "args": [{"role": "Subject", "text": "雷神公司", "start": 0, "end": 4}, {"role": "Equipment", "text": "攻击巡航导弹联合防御空中组网传感器系统最", "start": 6, "end": 26}]}]}
+{"id": "cmnee_dev_1877", "sent_id": "0", "events": [{"type": "Exhibit", "trigger": {"text": "演示", "start": 14, "end": 16}, "args": [{"role": "Date", "text": "2012年6月", "start": 0, "end": 7}, {"role": "Subject", "text": "雷声公司", "start": 8, "end": 12}]}]}
+{"id": "cmnee_dev_1878", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1879", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 45, "end": 47}, "args": [{"role": "Subject", "text": "英国皇家海军", "start": 0, "end": 6}, {"role": "Equipment", "text": "核潜艇机警号", "start": 12, "end": 18}, {"role": "Subject", "text": "AE系统公司巴罗", "start": 22, "end": 30}]}]}
+{"id": "cmnee_dev_1880", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 136, "end": 138}, "args": [{"role": "Subject", "text": "泰利斯公司", "start": 0, "end": 5}, {"role": "Subject", "text": "塞尔森防务公司", "start": 10, "end": 17}, {"role": "Date", "text": "2015年", "start": 109, "end": 114}, {"role": "Location", "text": "比防务展", "start": 118, "end": 122}]}]}
+{"id": "cmnee_dev_1881", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1882", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 40, "end": 42}, "args": [{"role": "Subject", "text": "俄罗斯海军", "start": 8, "end": 13}, {"role": "Equipment", "text": "护级护卫舰开展了卡-27直升机着舰", "start": 23, "end": 40}]}]}
+{"id": "cmnee_dev_1883", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "提供", "start": 111, "end": 113}, "args": [{"role": "Materials", "text": "S-500", "start": 113, "end": 118}]}]}
+{"id": "cmnee_dev_1884", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 34, "end": 36}, "args": [{"role": "Equipment", "text": "-M1式弹炮结", "start": 10, "end": 17}, {"role": "Equipment", "text": "空系统", "start": 21, "end": 24}]}]}
+{"id": "cmnee_dev_1885", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1886", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 84, "end": 86}, "args": [{"role": "Subject", "text": "雷声公司", "start": 48, "end": 52}, {"role": "Equipment", "text": "战斧导弹", "start": 76, "end": 80}]}]}
+{"id": "cmnee_dev_1887", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1888", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 58, "end": 60}, "args": [{"role": "Date", "text": "月9日", "start": 1, "end": 4}, {"role": "Subject", "text": "美", "start": 5, "end": 6}, {"role": "Subject", "text": "卫星", "start": 23, "end": 25}, {"role": "Subject", "text": "洛克希德・马丁公司", "start": 26, "end": 35}, {"role": "Location", "text": "尼亚州的卫星制造工厂", "start": 40, "end": 50}]}]}
+{"id": "cmnee_dev_1889", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1890", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 36, "end": 38}, "args": [{"role": "Subject", "text": "美国空军", "start": 0, "end": 4}]}]}
+{"id": "cmnee_dev_1891", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 49, "end": 51}, "args": [{"role": "Subject", "text": "空军研究实", "start": 14, "end": 19}, {"role": "Date", "text": "2020年底", "start": 25, "end": 31}, {"role": "Location", "text": "国网络化协同攻击弹药", "start": 36, "end": 46}]}]}
+{"id": "cmnee_dev_1892", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 107, "end": 109}, "args": [{"role": "Date", "text": "2020年10月15日至11月10日", "start": 32, "end": 50}, {"role": "Equipment", "text": "MQ-9B无人机", "start": 60, "end": 68}, {"role": "Subject", "text": "装载雷声公司", "start": 68, "end": 74}, {"role": "Equipment", "text": "N/DAS-4多光谱瞄准系统", "start": 90, "end": 104}]}]}
+{"id": "cmnee_dev_1893", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 52, "end": 54}, "args": [{"role": "Subject", "text": "澳大利亚 Sentient视觉系统公司", "start": 0, "end": 19}, {"role": "Equipment", "text": "测距系统ViDAR VMS-5成功完", "start": 29, "end": 47}, {"role": "Date", "text": "2021年上半年", "start": 262, "end": 270}]}]}
+{"id": "cmnee_dev_1894", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 81, "end": 83}, "args": []}]}
+{"id": "cmnee_dev_1895", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1896", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1897", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 405, "end": 407}, "args": [{"role": "Subject", "text": "格鲁曼公", "start": 5, "end": 9}]}]}
+{"id": "cmnee_dev_1898", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试飞", "start": 66, "end": 68}, "args": [{"role": "Subject", "text": "诺思洛普・格鲁曼公司", "start": 19, "end": 29}, {"role": "Equipment", "text": "传感器和系统", "start": 32, "end": 38}, {"role": "Equipment", "text": "代有源电子扫瞄阵", "start": 45, "end": 53}]}]}
+{"id": "cmnee_dev_1899", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1900", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1901", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1902", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 22, "end": 24}, "args": [{"role": "Date", "text": "2007年1月25日", "start": 1, "end": 11}, {"role": "Equipment", "text": "弹射程设", "start": 15, "end": 19}]}]}
+{"id": "cmnee_dev_1903", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 44, "end": 46}, "args": [{"role": "Subject", "text": "达信系统公司的子公司AAI公司", "start": 0, "end": 15}, {"role": "Equipment", "text": "战术无人机系统激光指", "start": 29, "end": 39}]}]}
+{"id": "cmnee_dev_1904", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1905", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 142, "end": 144}, "args": [{"role": "Subject", "text": "雷声公司", "start": 0, "end": 4}, {"role": "Date", "text": "2006年", "start": 127, "end": 132}]}]}
+{"id": "cmnee_dev_1906", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1907", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1908", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1909", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 95, "end": 97}, "args": [{"role": "Subject", "text": "德国迪尔BGT防务公司", "start": 0, "end": 11}, {"role": "Date", "text": "2010年11月10~11日", "start": 12, "end": 26}]}]}
+{"id": "cmnee_dev_1910", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1911", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 81, "end": 83}, "args": [{"role": "Subject", "text": "美国雷神公司", "start": 0, "end": 6}]}]}
+{"id": "cmnee_dev_1912", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 200, "end": 202}, "args": []}]}
+{"id": "cmnee_dev_1913", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 50, "end": 52}, "args": [{"role": "Subject", "text": "波音公司", "start": 0, "end": 4}, {"role": "Subject", "text": "美国空军", "start": 5, "end": 9}, {"role": "Equipment", "text": "高功率微波先进导弹", "start": 19, "end": 28}, {"role": "Date", "text": "年年", "start": 35, "end": 37}, {"role": "Materials", "text": "率系统", "start": 284, "end": 287}]}]}
+{"id": "cmnee_dev_1914", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 43, "end": 45}, "args": [{"role": "Subject", "text": "美国雷声公司", "start": 0, "end": 6}, {"role": "Equipment", "text": "攻击巡航导弹防御用网络传感器系统", "start": 11, "end": 27}]}]}
+{"id": "cmnee_dev_1915", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 19, "end": 21}, "args": []}]}
+{"id": "cmnee_dev_1916", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1917", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1918", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1919", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1920", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1921", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1922", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1923", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1924", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1925", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1926", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1927", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1928", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1929", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1930", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1931", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1932", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1933", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1934", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1935", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1936", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1937", "sent_id": "0", "events": [{"type": "Support", "trigger": {"text": "交付", "start": 355, "end": 357}, "args": [{"role": "Date", "text": "007年", "start": 350, "end": 354}]}]}
+{"id": "cmnee_dev_1938", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1939", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1940", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1941", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试射", "start": 33, "end": 35}, "args": [{"role": "Subject", "text": "德国国防军武器与弹药技", "start": 2, "end": 13}, {"role": "Equipment", "text": "轻型多用途导弹系统", "start": 23, "end": 32}]}]}
+{"id": "cmnee_dev_1942", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1943", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 33, "end": 35}, "args": [{"role": "Subject", "text": "美国海军", "start": 3, "end": 7}, {"role": "Subject", "text": "雷声公司", "start": 11, "end": 15}, {"role": "Equipment", "text": "制导型幼畜导弹", "start": 20, "end": 27}]}]}
+{"id": "cmnee_dev_1944", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1945", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试射", "start": 62, "end": 64}, "args": [{"role": "Subject", "text": "俄罗斯海军", "start": 13, "end": 18}, {"role": "Equipment", "text": "新型Kalibr-NK导弹系统中", "start": 46, "end": 62}]}]}
+{"id": "cmnee_dev_1946", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 40, "end": 42}, "args": [{"role": "Subject", "text": "通用原子航空系统公司", "start": 0, "end": 10}, {"role": "Equipment", "text": "Nightlighter机载成像系统", "start": 19, "end": 37}]}]}
+{"id": "cmnee_dev_1947", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 20, "end": 22}, "args": [{"role": "Subject", "text": "美国海军", "start": 0, "end": 4}]}]}
+{"id": "cmnee_dev_1948", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1949", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 18, "end": 20}, "args": [{"role": "Location", "text": "美国犹他州沙漠上", "start": 3, "end": 11}, {"role": "Subject", "text": "美国空军", "start": 77, "end": 81}]}]}
+{"id": "cmnee_dev_1950", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 39, "end": 41}, "args": [{"role": "Subject", "text": "美国洛克希德・马丁公司", "start": 0, "end": 11}, {"role": "Equipment", "text": "地防区外导弹", "start": 19, "end": 25}]}]}
+{"id": "cmnee_dev_1951", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "验", "start": 289, "end": 290}, "args": [{"role": "Subject", "text": "欧洲导弹公司", "start": 0, "end": 6}, {"role": "Date", "text": "2014年", "start": 276, "end": 281}]}]}
+{"id": "cmnee_dev_1952", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1953", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 360, "end": 362}, "args": [{"role": "Subject", "text": "泰勒斯雷神系统公", "start": 0, "end": 8}]}]}
+{"id": "cmnee_dev_1954", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1955", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1956", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1957", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1958", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 62, "end": 64}, "args": [{"role": "Subject", "text": "俄罗斯军事工业公司", "start": 0, "end": 9}, {"role": "Equipment", "text": "LE轻型遥控武器", "start": 35, "end": 43}, {"role": "Location", "text": "俄罗斯开展", "start": 48, "end": 53}]}]}
+{"id": "cmnee_dev_1959", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1960", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1961", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 213, "end": 215}, "args": []}]}
+{"id": "cmnee_dev_1962", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1963", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 344, "end": 346}, "args": []}]}
+{"id": "cmnee_dev_1964", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1965", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 19, "end": 21}, "args": [{"role": "Subject", "text": "美国空军", "start": 0, "end": 4}]}]}
+{"id": "cmnee_dev_1966", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 359, "end": 361}, "args": []}]}
+{"id": "cmnee_dev_1967", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 349, "end": 351}, "args": [{"role": "Date", "text": "2001年11", "start": 326, "end": 333}]}]}
+{"id": "cmnee_dev_1968", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 457, "end": 459}, "args": [{"role": "Subject", "text": "国防高级研究", "start": 140, "end": 146}, {"role": "Subject", "text": "罗拉飞行公司", "start": 431, "end": 437}, {"role": "Date", "text": "2018", "start": 440, "end": 444}]}]}
+{"id": "cmnee_dev_1969", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 54, "end": 56}, "args": [{"role": "Subject", "text": "通用原子电磁系统公司", "start": 10, "end": 20}, {"role": "Date", "text": "2016年3月7～9日", "start": 23, "end": 34}, {"role": "Location", "text": "美国陆军杜格威试验场", "start": 41, "end": 51}]}]}
+{"id": "cmnee_dev_1970", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 54, "end": 56}, "args": [{"role": "Subject", "text": "美国五角", "start": 12, "end": 16}, {"role": "Subject", "text": "美国军方", "start": 20, "end": 24}, {"role": "Date", "text": "5月29日", "start": 25, "end": 30}, {"role": "Location", "text": "太平洋中部夸贾林环", "start": 31, "end": 40}, {"role": "Equipment", "text": "代爱国者导弹", "start": 46, "end": 52}]}]}
+{"id": "cmnee_dev_1971", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 102, "end": 104}, "args": [{"role": "Subject", "text": "　由雷声公司和", "start": 23, "end": 30}, {"role": "Subject", "text": "洛克希德·马丁公司联合组", "start": 30, "end": 42}, {"role": "Subject", "text": "火有限责任公司", "start": 45, "end": 52}, {"role": "Date", "text": "2月16日", "start": 53, "end": 58}, {"role": "Location", "text": "埃格林空军基地的试验靶场", "start": 59, "end": 71}, {"role": "Equipment", "text": "视线发射系统中的精确攻击导弹的弹", "start": 79, "end": 95}]}]}
+{"id": "cmnee_dev_1972", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 119, "end": 121}, "args": [{"role": "Subject", "text": "斯卡莫夫股", "start": 44, "end": 49}, {"role": "Subject", "text": "阿尔谢尼耶夫进步航空公司", "start": 67, "end": 79}, {"role": "Materials", "text": "侦察攻击武装直升机卡-52", "start": 92, "end": 105}]}]}
+{"id": "cmnee_dev_1973", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 64, "end": 66}, "args": [{"role": "Subject", "text": "空军作战司", "start": 18, "end": 23}]}]}
+{"id": "cmnee_dev_1974", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 78, "end": 80}, "args": [{"role": "Subject", "text": "澳大利亚弗林德斯海", "start": 0, "end": 9}]}]}
+{"id": "cmnee_dev_1975", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1976", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 45, "end": 47}, "args": [{"role": "Subject", "text": "洛克希德・马丁公司", "start": 3, "end": 12}, {"role": "Location", "text": "格林空军基地", "start": 14, "end": 20}, {"role": "Equipment", "text": "本自主攻击系统", "start": 31, "end": 38}]}]}
+{"id": "cmnee_dev_1977", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1978", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1979", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1980", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 304, "end": 306}, "args": []}]}
+{"id": "cmnee_dev_1981", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 26, "end": 28}, "args": [{"role": "Date", "text": "2005年5月", "start": 0, "end": 7}, {"role": "Location", "text": "加利福尼亚州的中国湖靶场", "start": 9, "end": 21}, {"role": "Equipment", "text": "BU-12增强型宝石路I", "start": 51, "end": 63}]}]}
+{"id": "cmnee_dev_1982", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 8, "end": 10}, "args": [{"role": "Subject", "text": "美国雷声公司", "start": 12, "end": 18}, {"role": "Equipment", "text": "型反辐射导弹", "start": 26, "end": 32}]}]}
+{"id": "cmnee_dev_1983", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1984", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 26, "end": 28}, "args": [{"role": "Subject", "text": "波音公司", "start": 0, "end": 4}, {"role": "Equipment", "text": "型防区外对陆攻击导弹", "start": 13, "end": 23}]}]}
+{"id": "cmnee_dev_1985", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1986", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试", "start": 44, "end": 45}, "args": [{"role": "Subject", "text": "英国皇家海军", "start": 0, "end": 6}]}]}
+{"id": "cmnee_dev_1987", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1988", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 292, "end": 294}, "args": [{"role": "Subject", "text": "美国海军从波音公司", "start": 0, "end": 9}, {"role": "Equipment", "text": "战斧武器系统", "start": 20, "end": 26}]}]}
+{"id": "cmnee_dev_1989", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1990", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 75, "end": 77}, "args": [{"role": "Subject", "text": "美国雷神公司", "start": 20, "end": 26}, {"role": "Equipment", "text": "型号--AGM-154C", "start": 47, "end": 59}]}]}
+{"id": "cmnee_dev_1991", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 67, "end": 69}, "args": [{"role": "Subject", "text": "波音公司", "start": 22, "end": 26}, {"role": "Equipment", "text": "人战斗机验证机X-45A", "start": 30, "end": 42}, {"role": "Location", "text": "NASA德莱顿飞", "start": 46, "end": 54}, {"role": "Location", "text": "研究中心", "start": 55, "end": 59}]}]}
+{"id": "cmnee_dev_1992", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1993", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 33, "end": 35}, "args": [{"role": "Date", "text": "2017年6月16日", "start": 0, "end": 10}, {"role": "Subject", "text": "俄罗斯国防", "start": 11, "end": 16}, {"role": "Equipment", "text": "导弹防御系统", "start": 25, "end": 31}, {"role": "Location", "text": "克斯坦", "start": 66, "end": 69}, {"role": "Location", "text": "萨里-沙", "start": 70, "end": 74}]}]}
+{"id": "cmnee_dev_1994", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1995", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 114, "end": 116}, "args": [{"role": "Equipment", "text": "风洞对高超声速", "start": 101, "end": 108}, {"role": "Date", "text": "2003年", "start": 151, "end": 156}]}]}
+{"id": "cmnee_dev_1996", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_1997", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "测试", "start": 54, "end": 56}, "args": [{"role": "Subject", "text": "轨道ATK公司", "start": 0, "end": 7}, {"role": "Subject", "text": "美国海军", "start": 8, "end": 12}, {"role": "Equipment", "text": "射导弹软件", "start": 19, "end": 24}, {"role": "Date", "text": "2017年", "start": 32, "end": 37}]}]}
+{"id": "cmnee_dev_1998", "sent_id": "0", "events": [{"type": "Experiment", "trigger": {"text": "试验", "start": 349, "end": 351}, "args": []}]}
+{"id": "cmnee_dev_1999", "sent_id": "0", "events": []}
+{"id": "cmnee_dev_2000", "sent_id": "0", "events": []}

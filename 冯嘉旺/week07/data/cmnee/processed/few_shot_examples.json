@@ -1,0 +1,58 @@
+[
+  {
+    "text": "2021年7月31日，在哈巴罗夫斯克边疆区鄂霍次克海的一次演习中，一架俄罗斯空军Su-35战斗机发动机出现故障后坠毁，飞行员安全弹射，并很快被搜救小组发现。俄罗斯东部军区的一个委员会正在对此次事件进行调查。",
+    "target": "{\"events\":[{\"type\":\"Accident\",\"trigger\":{\"text\":\"坠毁\"},\"arguments\":[{\"role\":\"Date\",\"argument\":\"2021年7月31日\"},{\"role\":\"Location\",\"argument\":\"哈巴罗夫斯克边疆区鄂霍次克海\"},{\"role\":\"Subject\",\"argument\":\"俄罗斯空军Su-35战斗机\"},{\"role\":\"Result\",\"argument\":\"飞行员安全弹射，并很快被搜救小组发现\"}]}]}",
+    "event_type": "Accident",
+    "source": "CMNEE",
+    "raw_id": "10065"
+  },
+  {
+    "text": "据俄罗斯的通讯社报道,事件发生在星期四,该艘排水量约一千五百吨的日本渔船,在堪察加半岛以东的科曼多尔群岛非法捕鱼,被俄罗斯边防人员发现,渔船企图逃离现场,俄方船只于是开火,将渔船截获,现时正在东部一个港口接受调查。报道说,事件中渔船并无严重损毁,船上亦无人受伤。",
+    "target": "{\"events\":[{\"type\":\"Conflict\",\"trigger\":{\"text\":\"开火\"},\"arguments\":[{\"role\":\"Date\",\"argument\":\"星期四\"},{\"role\":\"Object\",\"argument\":\"日本渔船\"},{\"role\":\"Location\",\"argument\":\"加半岛以东的科曼多尔群岛\"},{\"role\":\"Subject\",\"argument\":\"俄罗斯\"}]}]}",
+    "event_type": "Conflict",
+    "source": "CMNEE",
+    "raw_id": "10642"
+  },
+  {
+    "text": "美海军授予诺斯罗普・格鲁曼公司合同，对部署在珍珠港基地的潜艇进行维护、修理和现代化改装。 合同价值1.404亿美元，诺斯罗普・格鲁曼公司下属AMSEC公司将协助珍珠港海军造船厂为潜艇的作战准备状态提供维修和修理服务。合同工作将为珍珠港进行，并预计于2014年12月完成。",
+    "target": "{\"events\":[{\"type\":\"Deploy\",\"trigger\":{\"text\":\"部署\"},\"arguments\":[{\"role\":\"Subject\",\"argument\":\"美海军\"},{\"role\":\"Location\",\"argument\":\"珍珠港基地\"},{\"role\":\"Militaryforce\",\"argument\":\"潜艇\"}]}]}",
+    "event_type": "Deploy",
+    "source": "CMNEE",
+    "raw_id": "9174"
+  },
+  {
+    "text": "【美国防务博客网站2021年5月22日报道】伊朗伊斯兰革命卫队近期公开了其开发的3种新型国防装备，其中一型便是具备探测和打击隐身飞机能力的 圣城",
+    "target": "{\"events\":[{\"type\":\"Exhibit\",\"trigger\":{\"text\":\"公开\"},\"arguments\":[{\"role\":\"Subject\",\"argument\":\"伊朗伊斯兰革命卫队\"},{\"role\":\"Date\",\"argument\":\"近期\"},{\"role\":\"Equipment\",\"argument\":\"新型国防装备\"}]}]}",
+    "event_type": "Exhibit",
+    "source": "CMNEE",
+    "raw_id": "9581"
+  },
+  {
+    "text": "简氏防卫周刊9月5日报道，美国海军已于上月底在加州中国湖成功进行「先进反辐射导引导弹」的飞行测试。这次测试系首次以该型制导导弹攻击一个模拟防空雷达。",
+    "target": "{\"events\":[{\"type\":\"Experiment\",\"trigger\":{\"text\":\"测试\"},\"arguments\":[{\"role\":\"Subject\",\"argument\":\"美国海军\"},{\"role\":\"Date\",\"argument\":\"上月\"},{\"role\":\"Location\",\"argument\":\"加州中国湖\"},{\"role\":\"Equipment\",\"argument\":\"先进反辐射导引导弹\"}]}]}",
+    "event_type": "Experiment",
+    "source": "CMNEE",
+    "raw_id": "9726"
+  },
+  {
+    "text": "美国空军和美国海军都在研究将干扰机安装到无人机上，以对付伊拉克反抗武装使用的简易爆炸装置。  有消息称，海军计划投资800万美元研制一种称为猛虎的干扰机构造，可以适用于无人机和其他平台。海军认为可以用射频干扰机摧毁或压制IED。空军则有意花费75万美元在某种小型无人机上安装干扰机，之后将开展飞行试验并部署部队。  IED已造成驻伊拉克美军数百人死亡，促使美军方正在寻找各种办法对付这种攻击武器。",
+    "target": "{\"events\":[{\"type\":\"Injure\",\"trigger\":{\"text\":\"死亡\"},\"arguments\":[{\"role\":\"Location\",\"argument\":\"伊拉克\"},{\"role\":\"Subject\",\"argument\":\"美军\"},{\"role\":\"Quantity\",\"argument\":\"数百人\"}]}]}",
+    "event_type": "Injure",
+    "source": "CMNEE",
+    "raw_id": "10720"
+  },
+  {
+    "text": "图为综合补给舰洪湖舰为导弹驱逐舰长沙舰进行补给。 王健 摄近日，正在亚丁湾、索马里海域执行护航任务的海军第37批护航编队组织海上航行补给，为舰艇连续执行护航任务提供可靠续航支持。 来源：国防部网",
+    "target": "{\"events\":[{\"type\":\"Manoeuvre\",\"trigger\":{\"text\":\"执行\"},\"arguments\":[{\"role\":\"Area\",\"argument\":\"亚丁湾、索马里海域\"},{\"role\":\"Content\",\"argument\":\"护航任务\"},{\"role\":\"Subject\",\"argument\":\"第37批护航编队\"}]}]}",
+    "event_type": "Manoeuvre",
+    "source": "CMNEE",
+    "raw_id": "11720"
+  },
+  {
+    "text": "大洋网9月19日消息:德国联邦议院19日以压倒性多数的票数通过一项支持美国打击恐怖主义的决议。根据该决议，德国将向遭受恐怖袭击的美国提供军事支持。 ",
+    "target": "{\"events\":[{\"type\":\"Support\",\"trigger\":{\"text\":\"提供\"},\"arguments\":[{\"role\":\"Subject\",\"argument\":\"德国\"},{\"role\":\"Object\",\"argument\":\"美国\"},{\"role\":\"Materials\",\"argument\":\"军事支持\"}]}]}",
+    "event_type": "Support",
+    "source": "CMNEE",
+    "raw_id": "2622"
+  }
+]

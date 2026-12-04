@@ -1,0 +1,124 @@
+{
+  "method": "cmp_bilstm_crf_512_e5",
+  "argv": [
+    "bilstm_crf\\train.py",
+    "--data_dir",
+    "data\\cmnee\\processed",
+    "--epochs",
+    "5",
+    "--max_len",
+    "512",
+    "--batch_size",
+    "64",
+    "--seed",
+    "42",
+    "--run_name",
+    "cmp_bilstm_crf_512_e5"
+  ],
+  "args": {
+    "decoder": "crf",
+    "max_len": 512,
+    "epochs": 5,
+    "batch_size": 64,
+    "emb_dim": 128,
+    "hidden": 256,
+    "num_layers": 1,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.3,
+    "max_grad_norm": 5.0,
+    "warmup_steps": 100,
+    "inner_val": 0.1,
+    "hard_constraint": false,
+    "device": "",
+    "log_every": 50,
+    "seed": 42,
+    "run_name": "cmp_bilstm_crf_512_e5",
+    "mock": false,
+    "data_dir": "data\\cmnee\\processed"
+  },
+  "env": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-03 15:32:36",
+    "torch": "2.13.0+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "transformers": "5.23.0"
+  },
+  "params": 1187558,
+  "log_every": 50,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 777.32414,
+      "elapsed_s": 21.4,
+      "val": {
+        "inner_loss": 158.41594950358072,
+        "inner_span_f1": 0.0
+      },
+      "best_so_far": -1.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 138.849579,
+      "elapsed_s": 22.0,
+      "val": {
+        "inner_loss": 111.50376892089844,
+        "inner_span_f1": 0.0343445907269605
+      },
+      "best_so_far": 0.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 106.230501,
+      "elapsed_s": 22.2,
+      "val": {
+        "inner_loss": 91.1764030456543,
+        "inner_span_f1": 0.12725450901803606
+      },
+      "best_so_far": 0.034345
+    },
+    {
+      "epoch": 4,
+      "train_loss": 88.248998,
+      "elapsed_s": 26.2,
+      "val": {
+        "inner_loss": 78.77906545003255,
+        "inner_span_f1": 0.2338113863537592
+      },
+      "best_so_far": 0.127255
+    },
+    {
+      "epoch": 5,
+      "train_loss": 77.700857,
+      "elapsed_s": 31.0,
+      "val": {
+        "inner_loss": 69.63281504313152,
+        "inner_span_f1": 0.3177041228779305
+      },
+      "best_so_far": 0.233811
+    }
+  ],
+  "total_elapsed_s": 123.8,
+  "finished": true,
+  "best_epoch": 5,
+  "best_inner_val_span_f1": 0.317704,
+  "dev_metrics": {
+    "trigger": 0.5017,
+    "argument": 0.1719,
+    "event_exact": 0.0101
+  },
+  "inference_latency_ms": 6.83,
+  "peak_gpu_mb": 600.2,
+  "illegal_dev": {
+    "illegal_start": 42,
+    "illegal_transition": 593,
+    "total_seqs": 766,
+    "illegal_seqs": 413,
+    "total_illegal": 635,
+    "illegal_seq_rate": 0.5392,
+    "illegal_per_seq": 0.829
+  },
+  "notes": "BiLSTM-CRF（字符级，无预训练）训练过程"
+}

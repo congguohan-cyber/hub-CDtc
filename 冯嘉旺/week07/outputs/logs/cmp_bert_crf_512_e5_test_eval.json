@@ -1,0 +1,45 @@
+{
+  "method": "cmp_bert_crf_512_e5_test",
+  "argv": [
+    "bert\\evaluate.py",
+    "--ckpt",
+    "outputs\\checkpoints\\cmp_bert_crf_512_e5.pt",
+    "--data_dir",
+    "data\\cmnee\\processed",
+    "--split",
+    "test",
+    "--run_name",
+    "cmp_bert_crf_512_e5_test",
+    "--batch_size",
+    "16"
+  ],
+  "args": "Namespace(ckpt='outputs\\\\checkpoints\\\\cmp_bert_crf_512_e5.pt', run_name='cmp_bert_crf_512_e5_test', data_dir='data\\\\cmnee\\\\processed', split='test', batch_size=16, train_sample=0, device='')",
+  "env": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-03 16:30:08",
+    "torch": "2.13.0+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "transformers": "5.23.0"
+  },
+  "runtime_s": 14.91,
+  "metrics": {
+    "trigger": 0.8057,
+    "argument": 0.5266,
+    "event_exact": 0.1802
+  },
+  "type_macro_f1": 0.4243,
+  "illegal_dev": {
+    "illegal_start": 0,
+    "illegal_transition": 406,
+    "total_seqs": 693,
+    "illegal_seqs": 285,
+    "total_illegal": 406,
+    "illegal_seq_rate": 0.4113,
+    "illegal_per_seq": 0.586
+  },
+  "inference_latency_ms": 21.34,
+  "ckpt": "outputs\\checkpoints\\cmp_bert_crf_512_e5.pt",
+  "notes": "纯评测：从 checkpoint 复评 dev（不训练）"
+}

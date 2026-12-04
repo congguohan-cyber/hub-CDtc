@@ -1,0 +1,16 @@
+触发词炼成：87 条（自动 87 + 人工 0，含去重）
+角色论元词典：11 个角色，8691 个值
+推理完成：693 句，耗时 0.55s（0.800 ms/句，纯 CPU）
+样本数 693（缺预测 0 条）
+  trigger      P=0.3521 R=0.3521 F1=0.3521 (tp=244 fp=449 fn=449)
+  argument     P=0.0993 R=0.1087 F1=0.1038 (tp=242 fp=2196 fn=1985)
+  event_exact  P=0.0014 R=0.0014 F1=0.0014 (tp=1 fp=692 fn=692)
+  type_macro_f1 = 0.2795
+  指标已写入 → C:\Users\fengj\Desktop\ai\hub-CDtc\冯嘉旺\week07\outputs\metrics\disc\cmp_rule_cmnee_test.json
+
+【规则基线失败分析】
+  wrong_type       313 条 (45.2%)
+  arg_spurious     243 条 (35.1%)
+  wrong_trigger    136 条 (19.6%)
+  exact              1 条 (0.1%)
+  触发词命中率（整句有事件的比例）：100.0%
