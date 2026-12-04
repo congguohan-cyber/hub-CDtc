@@ -1,0 +1,90 @@
+{
+  "method": "crossencoder_lcqmc2afqmc",
+  "argv": [
+    "crossencoder/train.py",
+    "--epochs",
+    "3",
+    "--num_hidden_layers",
+    "4",
+    "--batch_size",
+    "32",
+    "--seed",
+    "42",
+    "--train_file",
+    "data/lcqmc/train_sample_30k.jsonl",
+    "--val_file",
+    "data/afqmc/validation.jsonl",
+    "--tag",
+    "lcqmc2afqmc"
+  ],
+  "args": {
+    "bert_path": "C:\\Users\\UEW1WX\\PycharmProjects\\work_conda\\pretrain_models\\bert-base-chinese",
+    "data_dir": "C:\\Users\\UEW1WX\\PycharmProjects\\work_conda\\week8-文本匹配\\code\\data\\afqmc",
+    "train_file": "data/lcqmc/train_sample_30k.jsonl",
+    "val_file": "data/afqmc/validation.jsonl",
+    "num_hidden_layers": 4,
+    "epochs": 3,
+    "batch_size": 32,
+    "max_length": 128,
+    "lr": 2e-05,
+    "head_lr_mult": 5.0,
+    "warmup_ratio": 0.1,
+    "grad_accum": 1,
+    "balance_train": 0,
+    "tag": "lcqmc2afqmc",
+    "select_metric": "weighted_f1",
+    "seed": 42,
+    "log_every": 50
+  },
+  "env": {
+    "python": "3.12.15",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "time": "2026-12-03 20:57:00",
+    "torch": "2.14.1+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+    "transformers": "5.19.0"
+  },
+  "params": 45566210,
+  "log_every": 50,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.389297,
+      "epoch_time_s": 103.2,
+      "val_acc": 0.641798,
+      "val_f1_weighted": 0.622768,
+      "val_f1_pos": 0.326068,
+      "train_acc": 0.8149,
+      "lr": 1.481247532570075e-05
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.24272,
+      "epoch_time_s": 102.9,
+      "val_acc": 0.646664,
+      "val_f1_weighted": 0.629946,
+      "val_f1_pos": 0.34465,
+      "train_acc": 0.901567,
+      "lr": 7.406237662850375e-06
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.189266,
+      "epoch_time_s": 104.0,
+      "val_acc": 0.657322,
+      "val_f1_weighted": 0.627558,
+      "val_f1_pos": 0.304654,
+      "train_acc": 0.9254,
+      "lr": 0.0
+    }
+  ],
+  "total_elapsed_s": 311.0,
+  "finished": true,
+  "train_elapsed_s": 310.1,
+  "best_epoch": 2,
+  "best_select_metric": "weighted_f1",
+  "best_value": 0.6299,
+  "ckpt": "C:\\Users\\UEW1WX\\PycharmProjects\\work_conda\\week8-文本匹配\\code\\outputs\\checkpoints\\crossencoder_lcqmc2afqmc_best.pt",
+  "peak_gpu_mb": 1453.6
+}

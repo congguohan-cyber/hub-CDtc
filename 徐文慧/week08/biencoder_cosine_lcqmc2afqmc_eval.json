@@ -1,0 +1,46 @@
+{
+  "method": "biencoder_cosine_lcqmc2afqmc",
+  "argv": [
+    "biencoder/evaluate.py",
+    "--ckpt",
+    "outputs/checkpoints/biencoder_cosine_lcqmc2afqmc_best.pt",
+    "--data_dir",
+    "data/afqmc",
+    "--search_threshold"
+  ],
+  "args": {
+    "ckpt": "outputs/checkpoints/biencoder_cosine_lcqmc2afqmc_best.pt",
+    "data_dir": "data/afqmc",
+    "data_file": "",
+    "bert_path": "C:\\Users\\UEW1WX\\PycharmProjects\\work_conda\\pretrain_models\\bert-base-chinese",
+    "batch_size": 64,
+    "max_length": 64,
+    "split": "validation",
+    "search_threshold": true,
+    "tag": ""
+  },
+  "env": {
+    "python": "3.12.15",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "time": "2026-12-03 20:57:31",
+    "torch": "2.14.1+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA RTX 3500 Ada Generation Laptop GPU",
+    "transformers": "5.19.0"
+  },
+  "runtime_s": 7.29,
+  "metrics": {
+    "accuracy": 0.630677,
+    "f1_weighted": 0.620607,
+    "f1_pos": 0.350448,
+    "auc": 0.579075,
+    "threshold": 0.79,
+    "n_samples": 4316
+  },
+  "split": "validation",
+  "data_path": "C:\\Users\\UEW1WX\\PycharmProjects\\work_conda\\week8-文本匹配\\code\\data\\afqmc\\validation.jsonl",
+  "ckpt": "C:\\Users\\UEW1WX\\PycharmProjects\\work_conda\\week8-文本匹配\\code\\outputs\\checkpoints\\biencoder_cosine_lcqmc2afqmc_best.pt",
+  "loss": "cosine",
+  "tag": "lcqmc2afqmc",
+  "threshold_source": "searched_on_eval_set"
+}
