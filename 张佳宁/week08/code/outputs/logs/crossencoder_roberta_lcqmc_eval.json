@@ -1,0 +1,44 @@
+{
+  "method": "crossencoder_roberta_lcqmc",
+  "argv": [
+    ".\\crossencoder\\evaluate.py",
+    "--bert_path",
+    "D:\\1aSTUDY\\AI_Agent\\pretrain_models\\chinese-roberta-wwm-ext",
+    "--ckpt",
+    "D:\\1aSTUDY\\AI_Agent\\hub-CDtc\\张佳宁\\week08\\code\\outputs\\checkpoints\\crossencoder_roberta_lcqmc_best.pt",
+    "--data_dir",
+    ".\\data\\afqmc",
+    "--split",
+    "validation",
+    "--tag",
+    "roberta_lcqmc"
+  ],
+  "args": {
+    "ckpt": "D:\\1aSTUDY\\AI_Agent\\hub-CDtc\\张佳宁\\week08\\code\\outputs\\checkpoints\\crossencoder_roberta_lcqmc_best.pt",
+    "data_dir": ".\\data\\afqmc",
+    "bert_path": "D:\\1aSTUDY\\AI_Agent\\pretrain_models\\chinese-roberta-wwm-ext",
+    "batch_size": 64,
+    "max_length": 128,
+    "split": "validation",
+    "tag": "roberta_lcqmc"
+  },
+  "env": {
+    "python": "3.12.16",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-03 22:33:33",
+    "torch": "2.14.1+cu126",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "transformers": "4.55.0"
+  },
+  "runtime_s": 3.0,
+  "metrics": {
+    "accuracy": 0.67493,
+    "f1_weighted": 0.626985,
+    "f1_pos": 0.260411,
+    "n_samples": 4316
+  },
+  "split": "validation",
+  "ckpt": "D:\\1aSTUDY\\AI_Agent\\hub-CDtc\\张佳宁\\week08\\code\\outputs\\checkpoints\\crossencoder_roberta_lcqmc_best.pt",
+  "decision": "argmax"
+}

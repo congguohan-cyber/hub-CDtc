@@ -1,0 +1,46 @@
+{
+  "method": "biencoder_triplet_roberta",
+  "argv": [
+    "biencoder/evaluate.py",
+    "--bert_path",
+    "D:\\1aSTUDY\\AI_Agent\\pretrain_models\\chinese-roberta-wwm-ext",
+    "--ckpt",
+    "outputs/checkpoints/biencoder_triplet_roberta_best.pt",
+    "--split",
+    "validation",
+    "--tag",
+    "roberta"
+  ],
+  "args": {
+    "ckpt": "outputs/checkpoints/biencoder_triplet_roberta_best.pt",
+    "data_dir": "D:\\1aSTUDY\\AI_Agent\\hub-CDtc\\张佳宁\\week08\\code\\data\\afqmc",
+    "bert_path": "D:\\1aSTUDY\\AI_Agent\\pretrain_models\\chinese-roberta-wwm-ext",
+    "batch_size": 64,
+    "max_length": 64,
+    "split": "validation",
+    "search_threshold": false,
+    "tag": "roberta"
+  },
+  "env": {
+    "python": "3.12.16",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-03 21:52:11",
+    "torch": "2.14.1+cu126",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "transformers": "4.55.0"
+  },
+  "runtime_s": 6.61,
+  "metrics": {
+    "accuracy": 0.670992,
+    "f1_weighted": 0.666106,
+    "f1_pos": 0.442262,
+    "auc": 0.689246,
+    "threshold": 0.82,
+    "n_samples": 4316
+  },
+  "split": "validation",
+  "ckpt": "D:\\1aSTUDY\\AI_Agent\\hub-CDtc\\张佳宁\\week08\\code\\outputs\\checkpoints\\biencoder_triplet_roberta_best.pt",
+  "loss": "triplet",
+  "threshold_source": "checkpoint"
+}

@@ -1,0 +1,98 @@
+设备: cuda
+加载 checkpoint: D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\outputs\checkpoints\biencoder_triplet_roberta_lcqmc_best.pt
+训练信息: {'bert_path': 'D:\\1aSTUDY\\AI_Agent\\pretrain_models\\chinese-roberta-wwm-ext', 'data_dir': '.\\outputs\\data\\lcqmc_30k', 'loss': 'triplet', 'pool': 'mean', 'num_hidden_layers': 4, 'epochs': 3, 'batch_size': 32, 'max_length': 64, 'lr': 2e-05, 'head_lr_mult': 5.0, 'warmup_ratio': 0.1, 'grad_accum': 1, 'margin': 0.3, 'balance_train': 0, 'tag': 'roberta_lcqmc', 'seed': 42, 'log_every': 50}
+模型: BiEncoder (pool=mean, layers=4)
+参数量: 45.6M  (BERT 骨干: 45.6M)
+
+==========================================================
+BiEncoder（triplet）评估结果（validation，4,316 条）
+  阈值          : 0.9000（读自 checkpoint）
+  Accuracy      : 0.6768
+  F1 (weighted) : 0.5968
+  F1 (正例)     : 0.1426
+  AUC           : 0.5711
+
+  [口径对照] 若在本集重搜阈值 0.86：Acc 0.6469 / F1(w) 0.6158（偏乐观，仅作参考，不要拿去做方案对比）
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:184: UserWarning: Glyph 20313 (\N{CJK UNIFIED IDEOGRAPH-4F59}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:184: UserWarning: Glyph 24358 (\N{CJK UNIFIED IDEOGRAPH-5F26}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:184: UserWarning: Glyph 30456 (\N{CJK UNIFIED IDEOGRAPH-76F8}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:184: UserWarning: Glyph 20284 (\N{CJK UNIFIED IDEOGRAPH-4F3C}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:184: UserWarning: Glyph 24230 (\N{CJK UNIFIED IDEOGRAPH-5EA6}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:184: UserWarning: Glyph 23494 (\N{CJK UNIFIED IDEOGRAPH-5BC6}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:184: UserWarning: Glyph 65288 (\N{FULLWIDTH LEFT PARENTHESIS}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:184: UserWarning: Glyph 65289 (\N{FULLWIDTH RIGHT PARENTHESIS}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:184: UserWarning: Glyph 20998 (\N{CJK UNIFIED IDEOGRAPH-5206}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:184: UserWarning: Glyph 24067 (\N{CJK UNIFIED IDEOGRAPH-5E03}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:184: UserWarning: Glyph 27491 (\N{CJK UNIFIED IDEOGRAPH-6B63}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:184: UserWarning: Glyph 26679 (\N{CJK UNIFIED IDEOGRAPH-6837}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:184: UserWarning: Glyph 26412 (\N{CJK UNIFIED IDEOGRAPH-672C}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:184: UserWarning: Glyph 36127 (\N{CJK UNIFIED IDEOGRAPH-8D1F}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:184: UserWarning: Glyph 26368 (\N{CJK UNIFIED IDEOGRAPH-6700}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:184: UserWarning: Glyph 20248 (\N{CJK UNIFIED IDEOGRAPH-4F18}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:184: UserWarning: Glyph 38408 (\N{CJK UNIFIED IDEOGRAPH-9608}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:184: UserWarning: Glyph 20540 (\N{CJK UNIFIED IDEOGRAPH-503C}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:188: UserWarning: Glyph 23494 (\N{CJK UNIFIED IDEOGRAPH-5BC6}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:188: UserWarning: Glyph 24230 (\N{CJK UNIFIED IDEOGRAPH-5EA6}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:188: UserWarning: Glyph 65288 (\N{FULLWIDTH LEFT PARENTHESIS}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:188: UserWarning: Glyph 65289 (\N{FULLWIDTH RIGHT PARENTHESIS}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:188: UserWarning: Glyph 30456 (\N{CJK UNIFIED IDEOGRAPH-76F8}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:188: UserWarning: Glyph 20284 (\N{CJK UNIFIED IDEOGRAPH-4F3C}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:188: UserWarning: Glyph 20998 (\N{CJK UNIFIED IDEOGRAPH-5206}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:188: UserWarning: Glyph 24067 (\N{CJK UNIFIED IDEOGRAPH-5E03}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:188: UserWarning: Glyph 20313 (\N{CJK UNIFIED IDEOGRAPH-4F59}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:188: UserWarning: Glyph 24358 (\N{CJK UNIFIED IDEOGRAPH-5F26}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:188: UserWarning: Glyph 27491 (\N{CJK UNIFIED IDEOGRAPH-6B63}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:188: UserWarning: Glyph 26679 (\N{CJK UNIFIED IDEOGRAPH-6837}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:188: UserWarning: Glyph 26412 (\N{CJK UNIFIED IDEOGRAPH-672C}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:188: UserWarning: Glyph 36127 (\N{CJK UNIFIED IDEOGRAPH-8D1F}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:188: UserWarning: Glyph 26368 (\N{CJK UNIFIED IDEOGRAPH-6700}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:188: UserWarning: Glyph 20248 (\N{CJK UNIFIED IDEOGRAPH-4F18}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:188: UserWarning: Glyph 38408 (\N{CJK UNIFIED IDEOGRAPH-9608}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\common\metrics.py:188: UserWarning: Glyph 20540 (\N{CJK UNIFIED IDEOGRAPH-503C}) missing from font(s) DejaVu Sans.
+  fig.savefig(save_path, dpi=150)
+  图表已保存 → D:\1aSTUDY\AI_Agent\hub-CDtc\张佳宁\week08\code\outputs\figures\biencoder_validation_sim_dist.png
+
+              precision    recall  f1-score   support
+
+         不相似       0.70      0.94      0.80      2978
+          相似       0.40      0.09      0.14      1338
+
+    accuracy                           0.68      4316
+   macro avg       0.55      0.51      0.47      4316
+weighted avg       0.61      0.68      0.60      4316
+

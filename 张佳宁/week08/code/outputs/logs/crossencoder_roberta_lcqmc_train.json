@@ -1,0 +1,88 @@
+{
+  "method": "crossencoder_roberta_lcqmc",
+  "argv": [
+    ".\\crossencoder\\train.py",
+    "--bert_path",
+    "D:\\1aSTUDY\\AI_Agent\\pretrain_models\\chinese-roberta-wwm-ext",
+    "--data_dir",
+    ".\\outputs\\data\\lcqmc_30k",
+    "--epochs",
+    "3",
+    "--num_hidden_layers",
+    "4",
+    "--batch_size",
+    "32",
+    "--seed",
+    "42",
+    "--tag",
+    "roberta_lcqmc"
+  ],
+  "args": {
+    "bert_path": "D:\\1aSTUDY\\AI_Agent\\pretrain_models\\chinese-roberta-wwm-ext",
+    "data_dir": ".\\outputs\\data\\lcqmc_30k",
+    "num_hidden_layers": 4,
+    "epochs": 3,
+    "batch_size": 32,
+    "max_length": 128,
+    "lr": 2e-05,
+    "head_lr_mult": 5.0,
+    "warmup_ratio": 0.1,
+    "grad_accum": 1,
+    "balance_train": 0,
+    "tag": "roberta_lcqmc",
+    "select_metric": "weighted_f1",
+    "seed": 42,
+    "log_every": 50
+  },
+  "env": {
+    "python": "3.12.16",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-03 22:31:06",
+    "torch": "2.14.1+cu126",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "transformers": "4.55.0"
+  },
+  "params": 45566210,
+  "log_every": 50,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.399479,
+      "epoch_time_s": 49.9,
+      "val_acc": 0.779482,
+      "val_f1_weighted": 0.778983,
+      "val_f1_pos": 0.789502,
+      "train_acc": 0.799367,
+      "lr": 1.481247532570075e-05
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.235495,
+      "epoch_time_s": 50.0,
+      "val_acc": 0.794365,
+      "val_f1_weighted": 0.793248,
+      "val_f1_pos": 0.808466,
+      "train_acc": 0.905333,
+      "lr": 7.406237662850375e-06
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.188611,
+      "epoch_time_s": 49.6,
+      "val_acc": 0.804363,
+      "val_f1_weighted": 0.803923,
+      "val_f1_pos": 0.813232,
+      "train_acc": 0.9269,
+      "lr": 0.0
+    }
+  ],
+  "total_elapsed_s": 150.4,
+  "finished": true,
+  "train_elapsed_s": 149.5,
+  "best_epoch": 3,
+  "best_select_metric": "weighted_f1",
+  "best_value": 0.8039,
+  "ckpt": "D:\\1aSTUDY\\AI_Agent\\hub-CDtc\\张佳宁\\week08\\code\\outputs\\checkpoints\\crossencoder_roberta_lcqmc_best.pt",
+  "peak_gpu_mb": 1447.6
+}

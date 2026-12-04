@@ -1,0 +1,90 @@
+{
+  "method": "biencoder_triplet_roberta",
+  "argv": [
+    "biencoder/train.py",
+    "--bert_path",
+    "D:\\1aSTUDY\\AI_Agent\\pretrain_models\\chinese-roberta-wwm-ext",
+    "--loss",
+    "triplet",
+    "--epochs",
+    "3",
+    "--num_hidden_layers",
+    "4",
+    "--batch_size",
+    "32",
+    "--seed",
+    "42",
+    "--tag",
+    "roberta"
+  ],
+  "args": {
+    "bert_path": "D:\\1aSTUDY\\AI_Agent\\pretrain_models\\chinese-roberta-wwm-ext",
+    "data_dir": "D:\\1aSTUDY\\AI_Agent\\hub-CDtc\\张佳宁\\week08\\code\\data\\afqmc",
+    "loss": "triplet",
+    "pool": "mean",
+    "num_hidden_layers": 4,
+    "epochs": 3,
+    "batch_size": 32,
+    "max_length": 64,
+    "lr": 2e-05,
+    "head_lr_mult": 5.0,
+    "warmup_ratio": 0.1,
+    "grad_accum": 1,
+    "margin": 0.3,
+    "balance_train": 0,
+    "tag": "roberta",
+    "seed": 42,
+    "log_every": 50
+  },
+  "env": {
+    "python": "3.12.16",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-03 21:47:27",
+    "torch": "2.14.1+cu126",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "transformers": "4.55.0"
+  },
+  "params": 45564672,
+  "log_every": 50,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.067099,
+      "epoch_time_s": 27.8,
+      "val_acc": 0.664041,
+      "val_f1_weighted": 0.651636,
+      "val_f1_pos": 0.393305,
+      "threshold": 0.84,
+      "lr": 1.4809843400447427e-05
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.01459,
+      "epoch_time_s": 27.6,
+      "val_acc": 0.675857,
+      "val_f1_weighted": 0.66583,
+      "val_f1_pos": 0.424043,
+      "threshold": 0.83,
+      "lr": 7.404921700223714e-06
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.010032,
+      "epoch_time_s": 27.5,
+      "val_acc": 0.670992,
+      "val_f1_weighted": 0.666106,
+      "val_f1_pos": 0.442262,
+      "threshold": 0.82,
+      "lr": 0.0
+    }
+  ],
+  "total_elapsed_s": 83.9,
+  "finished": true,
+  "train_elapsed_s": 82.9,
+  "best_epoch": 3,
+  "best_val_f1": 0.6661,
+  "threshold": 0.82,
+  "ckpt": "D:\\1aSTUDY\\AI_Agent\\hub-CDtc\\张佳宁\\week08\\code\\outputs\\checkpoints\\biencoder_triplet_roberta_best.pt",
+  "peak_gpu_mb": 1811.9
+}

@@ -1,0 +1,92 @@
+{
+  "method": "biencoder_triplet_roberta_lcqmc",
+  "argv": [
+    ".\\biencoder\\train.py",
+    "--bert_path",
+    "D:\\1aSTUDY\\AI_Agent\\pretrain_models\\chinese-roberta-wwm-ext",
+    "--data_dir",
+    ".\\outputs\\data\\lcqmc_30k",
+    "--loss",
+    "triplet",
+    "--epochs",
+    "3",
+    "--num_hidden_layers",
+    "4",
+    "--batch_size",
+    "32",
+    "--seed",
+    "42",
+    "--tag",
+    "roberta_lcqmc"
+  ],
+  "args": {
+    "bert_path": "D:\\1aSTUDY\\AI_Agent\\pretrain_models\\chinese-roberta-wwm-ext",
+    "data_dir": ".\\outputs\\data\\lcqmc_30k",
+    "loss": "triplet",
+    "pool": "mean",
+    "num_hidden_layers": 4,
+    "epochs": 3,
+    "batch_size": 32,
+    "max_length": 64,
+    "lr": 2e-05,
+    "head_lr_mult": 5.0,
+    "warmup_ratio": 0.1,
+    "grad_accum": 1,
+    "margin": 0.3,
+    "balance_train": 0,
+    "tag": "roberta_lcqmc",
+    "seed": 42,
+    "log_every": 50
+  },
+  "env": {
+    "python": "3.12.16",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "time": "2026-12-03 22:27:39",
+    "torch": "2.14.1+cu126",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "transformers": "4.55.0"
+  },
+  "params": 45564672,
+  "log_every": 50,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.018493,
+      "epoch_time_s": 47.2,
+      "val_acc": 0.71586,
+      "val_f1_weighted": 0.715645,
+      "val_f1_pos": 0.707861,
+      "threshold": 0.92,
+      "lr": 1.4810810810810811e-05
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.005262,
+      "epoch_time_s": 46.6,
+      "val_acc": 0.727676,
+      "val_f1_weighted": 0.727535,
+      "val_f1_pos": 0.721376,
+      "threshold": 0.91,
+      "lr": 7.4054054054054055e-06
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.004048,
+      "epoch_time_s": 46.7,
+      "val_acc": 0.728925,
+      "val_f1_weighted": 0.728919,
+      "val_f1_pos": 0.727626,
+      "threshold": 0.9,
+      "lr": 0.0
+    }
+  ],
+  "total_elapsed_s": 141.5,
+  "finished": true,
+  "train_elapsed_s": 140.5,
+  "best_epoch": 3,
+  "best_val_f1": 0.7289,
+  "threshold": 0.9,
+  "ckpt": "D:\\1aSTUDY\\AI_Agent\\hub-CDtc\\张佳宁\\week08\\code\\outputs\\checkpoints\\biencoder_triplet_roberta_lcqmc_best.pt",
+  "peak_gpu_mb": 1811.9
+}
